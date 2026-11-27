@@ -12,4 +12,5 @@ git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 git add research
 git commit -q -m "Research: official agency page text for licence facts (temporary)"
-git push origin HEAD:${GITHUB_REF_NAME}
+# The branch may have moved while crawling: rebase onto it before pushing.
+for i in 1 2 3; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done
