@@ -95,8 +95,9 @@ owner**.
 /pipeline          layers/<id>.mjs build scripts, lib/ (county crosswalk, validate, write), test/
 /data              generated: <id>.<hash>.json per layer + manifest.json (commit these)
 /sites/<name>      site.config.ts (name, theme, layers, default view) + Vite entry
-/tiles             build.sh + tiles.json: Census 1:500k -> PMTiles (built in Actions, never committed)
-/scripts           build helpers (fetch-tiles.mjs)
+/tiles             build.sh + tiles.json: Census 1:500k -> PMTiles + find-a-place index (Gazetteer);
+                   built in Actions, published as a GitHub Release, never committed
+/scripts           build helpers: fetch-tiles.mjs (download + split geo assets), copy-data.mjs
 ```
 
 - **Stack:** TypeScript, Vite, React 18, MapLibre GL 4, `pmtiles`. npm workspaces. Node 22 (`.nvmrc`).
@@ -126,6 +127,13 @@ owner**.
   `/data/layers/` with a 1-year cache; `/data/manifest.json` has a 5-minute cache.
 - **Confidence cues on the map:** `regional` = diagonal hatch, `state` = dots + lighter tint,
   category `pattern: "hatch"` = crosshatch. Legend swatches use the same patterns.
+- **Find a place is fully static:** search reads `public/tiles/geo-<version>/` (counties.json with
+  bounding boxes; places/<letter>.json; zips/<2 digits>.json), split by `scripts/fetch-tiles.mjs`.
+  Pins and "my location" find their county by point-in-polygon on the rendered boundary tiles
+  (`MapHandle.countyAt`). Never add a geocoding API. ZIPs are Census ZCTAs (close to, not exactly,
+  USPS ZIPs). Saved pins live in localStorage only.
+- **Share links:** `?layer=<id>&lat=&lon=[&label=]` or `?layer=<id>&county=<fips>` (`find/url.ts`).
+  Keep old parameters working when adding new ones.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
 - **Icons are inline SVG** (`packages/core/src/icons.tsx`). Never icon fonts from a CDN. Every
@@ -146,7 +154,7 @@ Cloudflare Pages, Git-connected to this repo (no API tokens anywhere):
 1. Foundation — **built** (map, Census 1:500k PMTiles, county tap → panel, docs, deploy config); live deploy needs the owner's Cloudflare Pages setup (README)
 2. Layer engine + feral hogs end-to-end — **built** (hogs: Texas only, from the spec; rest of the U.S. waits for the prototype seed)
 3. Port all seed layers from `wildlife-map-prototype.html` (needs that file in the repo)
-4. Find a place (dropdowns, ZIP/town search, my location, pins, share links)
+4. Find a place (dropdowns, ZIP/town search, my location, pins, share links) — **built** (done before Phase 3, which waits for the prototype file)
 5. Pipeline automation (fire ant, CWD, drought, screwworm) + refresh PRs + admin diff page
 6. Multi-site (hunting + ranch)
 7. Links → real layers (ECOS, PAD-US, wildfire risk, hunting rules)

@@ -74,12 +74,25 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView(
     ready.current = { promise: new Promise<MlMap>((r) => (resolve = r)), resolve };
   }
 
+  // Space taken by the details panel: a bottom sheet (~55% height) on phones, a 372px side panel on desktop.
+  // Targets are framed in the part of the map the panel doesn't cover.
+  const panelSpace = (m: MlMap) => {
+    const c = m.getContainer();
+    return c.clientWidth < 768 ? { right: 0, bottom: Math.round(c.clientHeight * 0.55) } : { right: 372, bottom: 0 };
+  };
+
   useImperativeHandle(ref, () => ({
     flyTo(lon, lat, minZoom = 9) {
-      ready.current!.promise.then((m) => m.flyTo({ center: [lon, lat], zoom: Math.max(m.getZoom(), minZoom), essential: true }));
+      ready.current!.promise.then((m) => {
+        const sp = panelSpace(m);
+        m.flyTo({ center: [lon, lat], zoom: Math.max(m.getZoom(), minZoom), offset: [-sp.right / 2, -sp.bottom / 2], essential: true });
+      });
     },
     fitBounds(b) {
-      ready.current!.promise.then((m) => m.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: 40, maxZoom: 11, essential: true }));
+      ready.current!.promise.then((m) => {
+        const sp = panelSpace(m);
+        m.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: { top: 40, left: 40, right: 40 + sp.right, bottom: 40 + sp.bottom }, maxZoom: 11, essential: true });
+      });
     },
     async countyAt(lon, lat) {
       const m = await ready.current!.promise;
@@ -89,16 +102,19 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView(
         const c = m.getContainer();
         return p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
       };
+      const idle = () => new Promise<void>((r) => m.once("idle", () => r()));
+      // Let any flight in progress finish first (jumping now would cancel it).
+      if (m.isMoving()) await idle();
       if (!onScreen()) m.jumpTo({ center: [lon, lat] });
       if (!m.isMoving() && m.loaded()) {
         const hit = query();
         if (hit) return hit;
       }
       // Wait for the camera to settle and tiles to load, then look again.
-      await new Promise<void>((r) => m.once("idle", () => r()));
+      await idle();
       if (!onScreen()) {
         m.jumpTo({ center: [lon, lat] });
-        await new Promise<void>((r) => m.once("idle", () => r()));
+        await idle();
       }
       return query();
     },

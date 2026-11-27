@@ -13,6 +13,11 @@ PMTiles file with three layers:
 Max zoom is 10 (stepping down to 9 or 8 only if needed to stay under 25 MB). The map overzooms past
 that with no loss: z8–z10 tiles already hold more precision than the 1:500k source.
 
+It also builds the find-a-place index with `geo-index.mjs`: state and county bounding boxes, and
+towns/cities and ZIP Code Tabulation Areas from the Census Gazetteer, each assigned to the county
+that contains it. `scripts/fetch-tiles.mjs` splits those into small chunks at site build time.
+`fixtures/` holds tiny stand-ins for CI.
+
 ## Where it runs
 
 `.github/workflows/tiles.yml` runs the script on GitHub Actions (free for public repos) whenever

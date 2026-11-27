@@ -9,8 +9,17 @@ pests and disease, and land and risk. Tap any county to see its details.
 - **Open:** code under MIT ([`LICENSE`](LICENSE)); compiled data under CC BY 4.0
   ([`DATA_LICENSE`](DATA_LICENSE)).
 
-**Status:** Phase 2: the layer engine with a generated legend, layer picker and details panel,
-and the first layer (feral hogs, Texas). More layers come in Phase 3.
+**Status:** Phases 1, 2 and 4: map, layer engine with legend and details panel, the first layer
+(feral hogs, Texas), and find-a-place (town / ZIP / county search, State → County, my location,
+drop pin, saved pins, share links). Phase 3 (all prototype layers) waits for the prototype file.
+
+## Using the map
+
+- **Tap a county** to see every layer's status for it, with source, date and confidence.
+- **Find** (top bar on phones, sidebar on desktop): type a town, a ZIP code or a county; or pick a
+  State and County; or tap **Use my location**.
+- **Drop a pin:** press and hold the map (phones), right-click (desktop), or tap **Drop a pin**.
+  Pins can be **saved** on your device (no account) and **shared** as a link.
 
 ## Run it locally
 
@@ -57,7 +66,7 @@ stay free (see `CLAUDE.md`).
 | `pipeline` | Scripts that build each layer into `/data`, with county name → FIPS matching and checks |
 | `data` | Generated layer JSON + `manifest.json` |
 | `sites/<name>` | Per-site config: name, colors, layers, default view |
-| `tiles` | Builds the Census boundary PMTiles (in GitHub Actions) |
+| `tiles` | Builds the Census boundary PMTiles and the find-a-place index (in GitHub Actions) |
 
 ## Adding a new layer (about 30 minutes)
 
