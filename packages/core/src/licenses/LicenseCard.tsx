@@ -32,13 +32,13 @@ export function LicenseCard({ st, stateName }: { st: string; stateName: string }
     data.hunting && { label: need(data.hunting, "Hunting"), detail: data.hunting.summary, source: data.hunting.source },
     data.fishing && { label: need(data.fishing, "Fishing"), detail: data.fishing.summary, source: data.fishing.source },
     data.hunterEd && { label: "Hunter education", detail: data.hunterEd.summary, source: data.hunterEd.source },
+    data.licenseYear && { label: "Licence year", detail: data.licenseYear.text, source: data.licenseYear.source },
   ].filter((l): l is { label: string | null; detail: string; source: string } => !!l);
 
   return (
     <section className="wm-lic" aria-labelledby={`wm-lic-${st}`}>
       <h3 id={`wm-lic-${st}`} className="wm-lic-title">
         Licences in {stateName}
-        {data.licenseYear && <span className="wm-lic-year"> · {data.licenseYear.text}</span>}
       </h3>
       <ul className="wm-lic-list">
         {lines.map((l, i) => (

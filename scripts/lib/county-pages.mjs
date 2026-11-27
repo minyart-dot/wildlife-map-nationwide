@@ -236,11 +236,12 @@ export function renderLicenses(lic, stateName) {
     if (n) items.push(`<li><strong>${esc(need(n, what))}</strong><br>${esc(n.summary)}${src(n.source)}</li>`);
   }
   if (lic.hunterEd) items.push(`<li><strong>Hunter education</strong><br>${esc(lic.hunterEd.summary)}${src(lic.hunterEd.source)}</li>`);
+  if (lic.licenseYear) items.push(`<li><strong>Licence year</strong><br>${esc(lic.licenseYear.text)}${src(lic.licenseYear.source)}</li>`);
   for (const e of lic.exemptions ?? []) items.push(`<li>${esc(e.text)}${src(e.source)}</li>`);
   if (lic.freeFishingDays) items.push(`<li><strong>Free fishing days:</strong> ${esc(lic.freeFishingDays.text)}${src(lic.freeFishingDays.source)}</li>`);
   if (!items.length && !lic.buy) return "";
   return [
-    `<section aria-labelledby="h-lic"><h2 id="h-lic">Licences in ${esc(stateName)}${lic.licenseYear ? ` <small>(${esc(lic.licenseYear.text)})</small>` : ""}</h2>`,
+    `<section aria-labelledby="h-lic"><h2 id="h-lic">Licences in ${esc(stateName)}</h2>`,
     `<ul class="links">${items.join("\n")}</ul>`,
     lic.buy ? `<p><a class="cta" href="${esc(lic.buy.url)}" rel="noopener">Buy a licence (${esc(lic.agency)})</a></p>` : "",
     `<p class="meta">From ${esc(lic.agency)}'s website, checked ${esc(formatDate(lic.checked))}. Residents; rules change each licence year. Not legal advice: confirm with the agency.</p>`,
