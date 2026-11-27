@@ -84,7 +84,7 @@ for (const p of places) {
   byLetter.get(k).push(p);
 }
 for (const [k, list] of byLetter) {
-  list.sort((a, b) => a[5] - b[5] || a[0].localeCompare(b[0]));
+  list.sort((a, b) => a[5] - b[5] || (b[6] ?? 0) - (a[6] ?? 0) || a[0].localeCompare(b[0]));
   writeFileSync(join(geo, "places", `${k}.json`), JSON.stringify({ places: list }));
 }
 

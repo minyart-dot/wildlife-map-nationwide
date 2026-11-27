@@ -1,5 +1,5 @@
-import { useEffect, useRef } from "react";
-import maplibregl, { type Map as MlMap, type MapGeoJSONFeature, type StyleSpecification } from "maplibre-gl";
+import { forwardRef, useEffect, useImperativeHandle, useRef } from "react";
+import maplibregl, { type Map as MlMap, type MapGeoJSONFeature, type Marker, type StyleSpecification } from "maplibre-gl";
 import { Protocol } from "pmtiles";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { CountyProps } from "./types";
@@ -27,6 +27,20 @@ export interface MapViewProps {
   data: LayerFile | null;
   onSelectCounty: (county: CountyProps | null) => void;
   onBasemapStatus?: (ok: boolean) => void;
+  /** Where to draw the pin marker (null = none). */
+  pin: { lat: number; lon: number } | null;
+  /** When true, the next tap drops a pin instead of selecting a county. */
+  dropMode: boolean;
+  /** Called for a tap in drop mode, a press-and-hold (phones) or a right-click (desktop). */
+  onDropPin: (lon: number, lat: number) => void;
+}
+
+/** Imperative map commands used by search, dropdowns, pins and shared links. */
+export interface MapHandle {
+  flyTo(lon: number, lat: number, minZoom?: number): void;
+  fitBounds(bbox: [number, number, number, number]): void;
+  /** County under a point (point-in-polygon on the boundary tiles, in the browser). */
+  countyAt(lon: number, lat: number): Promise<CountyProps | null>;
 }
 
 function toCounty(f: MapGeoJSONFeature | undefined): CountyProps | null {
@@ -39,13 +53,56 @@ function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 }
 
-export function MapView({ center, zoom, bounds, scheme, accent, selectedFips, data, onSelectCounty, onBasemapStatus }: MapViewProps) {
+const PIN_SVG =
+  '<svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 43s14-14.3 14-26A14 14 0 0 0 3 17c0 11.7 14 26 14 26z" fill="var(--wm-accent)" stroke="#fff" stroke-width="2.5"/><circle cx="17" cy="17" r="5.5" fill="#fff"/></svg>';
+
+export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView(
+  { center, zoom, bounds, scheme, accent, selectedFips, data, onSelectCounty, onBasemapStatus, pin, dropMode, onDropPin },
+  ref
+) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MlMap | null>(null);
   const baseRef = useRef<StyleSpecification | null>(null);
   // Keep latest values reachable from map event handlers without re-binding them.
-  const latest = useRef({ onSelectCounty, onBasemapStatus, selectedFips, accent, data, scheme });
-  latest.current = { onSelectCounty, onBasemapStatus, selectedFips, accent, data, scheme };
+  const latest = useRef({ onSelectCounty, onBasemapStatus, selectedFips, accent, data, scheme, dropMode, onDropPin });
+  latest.current = { onSelectCounty, onBasemapStatus, selectedFips, accent, data, scheme, dropMode, onDropPin };
+  const markerRef = useRef<Marker | null>(null);
+  // Resolves once the map exists, so commands issued during startup (shared links) wait for it.
+  const ready = useRef<{ promise: Promise<MlMap>; resolve: (m: MlMap) => void } | null>(null);
+  if (!ready.current) {
+    let resolve!: (m: MlMap) => void;
+    ready.current = { promise: new Promise<MlMap>((r) => (resolve = r)), resolve };
+  }
+
+  useImperativeHandle(ref, () => ({
+    flyTo(lon, lat, minZoom = 9) {
+      ready.current!.promise.then((m) => m.flyTo({ center: [lon, lat], zoom: Math.max(m.getZoom(), minZoom), essential: true }));
+    },
+    fitBounds(b) {
+      ready.current!.promise.then((m) => m.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: 40, maxZoom: 11, essential: true }));
+    },
+    async countyAt(lon, lat) {
+      const m = await ready.current!.promise;
+      const query = () => toCounty(m.queryRenderedFeatures(m.project([lon, lat]), { layers: [LAYER.countyFill] })[0]);
+      const onScreen = () => {
+        const p = m.project([lon, lat]);
+        const c = m.getContainer();
+        return p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
+      };
+      if (!onScreen()) m.jumpTo({ center: [lon, lat] });
+      if (!m.isMoving() && m.loaded()) {
+        const hit = query();
+        if (hit) return hit;
+      }
+      // Wait for the camera to settle and tiles to load, then look again.
+      await new Promise<void>((r) => m.once("idle", () => r()));
+      if (!onScreen()) {
+        m.jumpTo({ center: [lon, lat] });
+        await new Promise<void>((r) => m.once("idle", () => r()));
+      }
+      return query();
+    },
+  }));
 
   const compose = () => {
     const l = latest.current;
@@ -86,7 +143,45 @@ export function MapView({ center, zoom, bounds, scheme, accent, selectedFips, da
         latest.current.onSelectCounty(toCounty(feats[0]));
       };
 
+      // Drop a pin: right-click on desktop, press-and-hold on phones.
+      let suppressClickUntil = 0;
+      map.on("contextmenu", (e) => {
+        e.preventDefault();
+        latest.current.onDropPin(e.lngLat.lng, e.lngLat.lat);
+      });
+      let hold: ReturnType<typeof setTimeout> | undefined;
+      let holdStart: { x: number; y: number } | null = null;
+      const cancelHold = () => {
+        clearTimeout(hold);
+        holdStart = null;
+      };
+      map.on("touchstart", (e) => {
+        cancelHold();
+        if (e.points.length !== 1) return;
+        holdStart = { x: e.point.x, y: e.point.y };
+        const ll = e.lngLat;
+        hold = setTimeout(() => {
+          holdStart = null;
+          suppressClickUntil = Date.now() + 700;
+          navigator.vibrate?.(15);
+          latest.current.onDropPin(ll.lng, ll.lat);
+        }, 550);
+      });
+      map.on("touchmove", (e) => {
+        if (holdStart && (Math.abs(e.point.x - holdStart.x) > 8 || Math.abs(e.point.y - holdStart.y) > 8 || e.points.length !== 1)) cancelHold();
+      });
+      map.on("touchend", cancelHold);
+      map.on("touchcancel", cancelHold);
+      map.on("movestart", (e) => {
+        if ((e as { originalEvent?: Event }).originalEvent) cancelHold();
+      });
+
       map.on("click", (e) => {
+        if (Date.now() < suppressClickUntil) return;
+        if (latest.current.dropMode) {
+          latest.current.onDropPin(e.lngLat.lng, e.lngLat.lat);
+          return;
+        }
         // Tapping a sighting point shows its label; the point is always labeled approximate.
         if (map!.getLayer(DATA_LAYER.points)) {
           const pts = map!.queryRenderedFeatures(
@@ -112,8 +207,8 @@ export function MapView({ center, zoom, bounds, scheme, accent, selectedFips, da
         }
         selectAt(e.point);
       });
-      map.on("mousemove", LAYER.countyFill, () => (map!.getCanvas().style.cursor = "pointer"));
-      map.on("mouseleave", LAYER.countyFill, () => (map!.getCanvas().style.cursor = ""));
+      map.on("mousemove", LAYER.countyFill, () => (map!.getCanvas().style.cursor = latest.current.dropMode ? "crosshair" : "pointer"));
+      map.on("mouseleave", LAYER.countyFill, () => (map!.getCanvas().style.cursor = latest.current.dropMode ? "crosshair" : ""));
 
       // Keyboard: arrow keys / +/- pan and zoom (built in). Enter selects the county at the map center.
       const canvas = map.getCanvas();
@@ -126,6 +221,7 @@ export function MapView({ center, zoom, bounds, scheme, accent, selectedFips, da
       });
 
       mapRef.current = map;
+      ready.current!.resolve(map);
     });
 
     return () => {
@@ -168,5 +264,30 @@ export function MapView({ center, zoom, bounds, scheme, accent, selectedFips, da
     if (map?.getLayer(LAYER.selected)) map.setFilter(LAYER.selected, selectedFilter(selectedFips));
   }, [selectedFips]);
 
-  return <div ref={container} className="wm-map" />;
-}
+  // Pin marker (a DOM element with an inline SVG; no icon fonts).
+  useEffect(() => {
+    let cancelled = false;
+    ready.current!.promise.then((m) => {
+      if (cancelled) return;
+      markerRef.current?.remove();
+      markerRef.current = null;
+      if (!pin) return;
+      const el = document.createElement("div");
+      el.className = "wm-pin";
+      el.innerHTML = PIN_SVG;
+      el.setAttribute("role", "img");
+      el.setAttribute("aria-label", `Pin at ${pin.lat.toFixed(5)}, ${pin.lon.toFixed(5)}`);
+      markerRef.current = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([pin.lon, pin.lat]).addTo(m);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [pin]);
+
+  useEffect(() => {
+    const c = mapRef.current?.getCanvas();
+    if (c) c.style.cursor = dropMode ? "crosshair" : "";
+  }, [dropMode]);
+
+  return <div ref={container} className={`wm-map${dropMode ? " wm-map-drop" : ""}`} />;
+});

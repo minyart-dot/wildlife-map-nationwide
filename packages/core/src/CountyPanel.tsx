@@ -1,12 +1,27 @@
 import { useEffect } from "react";
 import type { CountyProps } from "./types";
-import { CloseIcon } from "./icons";
+import { CloseIcon, ShareIcon, StarIcon, TrashIcon } from "./icons";
+import { fmtCoord } from "./find/url";
 import { CONFIDENCE_LABEL, formatDate, type LayerFile, type Manifest } from "./layers/contract";
 import { Swatch } from "./layers/Swatch";
 import type { Scheme } from "./layers/paint";
 
+export interface PanelPin {
+  lat: number;
+  lon: number;
+  label?: string;
+}
+
 export interface CountyPanelProps {
-  county: CountyProps;
+  /** null when a pin is outside every county we cover. */
+  county: CountyProps | null;
+  pin: PanelPin | null;
+  pinSaved: boolean;
+  onSavePin: () => void;
+  onClearPin: () => void;
+  onShare: () => void;
+  /** Short status line, e.g. "Link copied". */
+  message?: string | null;
   /** Every layer this site shows, in display order. */
   layerIds: string[];
   manifest: Manifest | null;
@@ -81,7 +96,8 @@ function LayerRow({ id, county, manifest, data, error, active, scheme }: {
 }
 
 /** Details panel: bottom sheet on phones, side panel on desktop. One row per layer the site shows. */
-export function CountyPanel({ county, layerIds, manifest, layerData, layerErrors, activeId, scheme, onClose }: CountyPanelProps) {
+export function CountyPanel(props: CountyPanelProps) {
+  const { county, pin, pinSaved, onSavePin, onClearPin, onShare, message, layerIds, manifest, layerData, layerErrors, activeId, scheme, onClose } = props;
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -93,17 +109,47 @@ export function CountyPanel({ county, layerIds, manifest, layerData, layerErrors
       <div className="wm-panel-grip" aria-hidden="true" />
       <header className="wm-panel-head">
         <div>
-          <h2 id="wm-panel-title">{county.full || county.name}</h2>
-          <p className="wm-panel-sub">
-            {county.state} · FIPS <code>{county.fips}</code>
-          </p>
+          <h2 id="wm-panel-title">{pin ? pin.label || "Dropped pin" : county?.full || county?.name}</h2>
+          {pin && (
+            <p className="wm-panel-sub">
+              <span className="wm-coords">{fmtCoord(pin.lat, pin.lon)}</span>
+            </p>
+          )}
+          {county && (
+            <p className="wm-panel-sub">
+              {pin ? `${county.full}, ` : ""}
+              {county.state} · FIPS <code>{county.fips}</code>
+            </p>
+          )}
         </div>
         <button className="wm-iconbtn" onClick={onClose} aria-label="Close details" title="Close">
           <CloseIcon />
           <span className="wm-iconbtn-text">Close</span>
         </button>
       </header>
-      {layerIds.length > 0 ? (
+      <div className="wm-panel-actions">
+        {pin && (
+          <button type="button" className="wm-textbtn wm-btn-icon" onClick={onSavePin} disabled={pinSaved} aria-pressed={pinSaved}>
+            <StarIcon /> {pinSaved ? "Saved" : "Save pin"}
+          </button>
+        )}
+        <button type="button" className="wm-textbtn wm-btn-icon" onClick={onShare}>
+          <ShareIcon /> Share
+        </button>
+        {pin && (
+          <button type="button" className="wm-textbtn wm-btn-icon" onClick={onClearPin}>
+            <TrashIcon /> Remove pin
+          </button>
+        )}
+      </div>
+      {message && (
+        <p className="wm-panel-msg" role="status">
+          {message}
+        </p>
+      )}
+      {!county ? (
+        <p className="wm-panel-note">This spot isn't inside a county this map covers (the 50 states and DC).</p>
+      ) : layerIds.length > 0 ? (
         <ul className="wm-rows">
           {layerIds.map((id) => (
             <LayerRow

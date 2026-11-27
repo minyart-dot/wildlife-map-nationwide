@@ -1,13 +1,19 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { LAYERS } from "@wildlife/layers";
 import type { CountyProps, SiteConfig } from "./types";
-import { MapView } from "./MapView";
-import { CountyPanel } from "./CountyPanel";
+import { MapView, type MapHandle } from "./MapView";
+import { CountyPanel, type PanelPin } from "./CountyPanel";
 import type { ColorScheme } from "./style";
 import type { LayerFile, Manifest } from "./layers/contract";
 import { loadLayer, loadManifest } from "./layers/data";
 import { Legend } from "./layers/Legend";
 import { LayerPicker } from "./layers/LayerPicker";
+import { FindPanel } from "./find/FindPanel";
+import { bboxOf, countyFromRow, loadGeoIndex } from "./find/geoData";
+import type { SearchResult } from "./find/search";
+import { loadPins, removePin, samePlace, savePin, type SavedPin } from "./find/pins";
+import { buildUrl, readUrl, shareLink, writeUrl } from "./find/url";
+import { SearchIcon } from "./icons";
 
 function useColorScheme(): ColorScheme {
   const query = "(prefers-color-scheme: dark)";
@@ -55,10 +61,27 @@ function useLayerData(ids: string[]) {
 
 export function App({ site }: { site: SiteConfig }) {
   const scheme = useColorScheme();
+  const mapRef = useRef<MapHandle>(null);
+  const initialUrl = useMemo(() => readUrl(), []);
   const [county, setCounty] = useState<CountyProps | null>(null);
+  const [pin, setPin] = useState<PanelPin | null>(null);
   const [basemapOk, setBasemapOk] = useState(true);
   const [legendOpen, setLegendOpen] = useState(false);
-  const close = useCallback(() => setCounty(null), []);
+  const [findOpen, setFindOpen] = useState(false);
+  const [dropMode, setDropMode] = useState(false);
+  const [locating, setLocating] = useState(false);
+  const [findMsg, setFindMsg] = useState<string | null>(null);
+  const [panelMsg, setPanelMsg] = useState<string | null>(null);
+  const [pins, setPins] = useState<SavedPin[]>(() => loadPins());
+  const panelOpen = Boolean(county || pin);
+  const pinRef = useRef(pin);
+  pinRef.current = pin;
+
+  const close = useCallback(() => {
+    setCounty(null);
+    setPin(null);
+    setPanelMsg(null);
+  }, []);
 
   // Layers this site shows that also exist in the registry.
   const layerIds = useMemo(() => site.layers.filter((id) => id in LAYERS), [site.layers]);
@@ -68,9 +91,10 @@ export function App({ site }: { site: SiteConfig }) {
   const [activeId, setActiveId] = useState<string | null>(null);
   useEffect(() => {
     if (!manifest || activeId) return;
-    const def = site.defaultLayer && published.includes(site.defaultLayer) ? site.defaultLayer : published[0];
+    const fromUrl = initialUrl.layer && published.includes(initialUrl.layer) ? initialUrl.layer : null;
+    const def = fromUrl ?? (site.defaultLayer && published.includes(site.defaultLayer) ? site.defaultLayer : published[0]);
     if (def) setActiveId(def);
-  }, [manifest, published, site.defaultLayer, activeId]);
+  }, [manifest, published, site.defaultLayer, activeId, initialUrl.layer]);
 
   // Load the active layer now; load every layer once a county is tapped (the panel lists them all).
   useEffect(() => {
@@ -87,12 +111,164 @@ export function App({ site }: { site: SiteConfig }) {
     document.title = site.name;
   }, [site, accent]);
 
+  // ---------- selection helpers ----------
+  const selectCounty = useCallback((c: CountyProps | null) => {
+    setPin(null);
+    setCounty(c);
+    setPanelMsg(null);
+  }, []);
+
+  /** Put a pin at a point, move there, and find its county in the browser. */
+  const placePin = useCallback(async (lon: number, lat: number, label?: string, knownCounty?: CountyProps | null) => {
+    setDropMode(false);
+    setPanelMsg(null);
+    setPin({ lat, lon, label });
+    setCounty(knownCounty ?? null);
+    mapRef.current?.flyTo(lon, lat, 9);
+    if (knownCounty) return;
+    const c = (await mapRef.current?.countyAt(lon, lat)) ?? null;
+    // Ignore the answer if the user has already moved the pin somewhere else.
+    if (pinRef.current && samePlace(pinRef.current, { lat, lon })) setCounty(c);
+  }, []);
+
+  const countyByFips = useCallback(async (fips: string | null | undefined) => {
+    if (!fips) return null;
+    const idx = await loadGeoIndex();
+    const row = idx.byFips.get(fips);
+    return row ? countyFromRow(row, idx) : null;
+  }, []);
+
+  const goCounty = useCallback(
+    async (fips: string) => {
+      const idx = await loadGeoIndex();
+      const row = idx.byFips.get(fips);
+      if (!row) return;
+      mapRef.current?.fitBounds(bboxOf(row));
+      selectCounty(countyFromRow(row, idx));
+    },
+    [selectCounty]
+  );
+
+  const onResult = useCallback(
+    async (r: SearchResult) => {
+      setFindOpen(false);
+      setFindMsg(null);
+      if (r.kind === "state" && r.bbox) {
+        mapRef.current?.fitBounds(r.bbox);
+        return;
+      }
+      if (r.kind === "county" && r.fips) return goCounty(r.fips);
+      if (r.lat !== undefined && r.lon !== undefined) placePin(r.lon, r.lat, r.label, await countyByFips(r.fips));
+    },
+    [goCounty, placePin, countyByFips]
+  );
+
+  const onState = useCallback(async (st: string) => {
+    const idx = await loadGeoIndex();
+    const row = idx.states.find((s) => s[0] === st);
+    if (row) mapRef.current?.fitBounds(bboxOf(row));
+  }, []);
+
+  const onLocate = useCallback(() => {
+    setFindMsg(null);
+    if (!("geolocation" in navigator)) {
+      setFindMsg("This browser can't share your location.");
+      return;
+    }
+    setLocating(true);
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setLocating(false);
+        setFindOpen(false);
+        placePin(pos.coords.longitude, pos.coords.latitude, "Your location");
+      },
+      (err) => {
+        setLocating(false);
+        setFindMsg(
+          err.code === err.PERMISSION_DENIED
+            ? "Location is turned off for this site. Allow it in your browser settings, or search instead."
+            : "Couldn't get your location. Try again, or search instead."
+        );
+      },
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 }
+    );
+  }, [placePin]);
+
+  const onDropPin = useCallback(
+    (lon: number, lat: number) => {
+      setFindOpen(false);
+      placePin(lon, lat);
+    },
+    [placePin]
+  );
+
+  const pinSaved = Boolean(pin && pins.some((p) => samePlace(p, pin)));
+  const onSavePin = useCallback(() => {
+    if (!pin) return;
+    const label = pin.label && pin.label !== "Your location" ? pin.label : county ? `Pin in ${county.full}, ${county.st}` : "Dropped pin";
+    const next = savePin(pin.lat, pin.lon, label);
+    if (next) {
+      setPins(next);
+      setPanelMsg("Saved on this device.");
+    } else setPanelMsg("This browser won't let the site save pins (private mode or blocked storage).");
+  }, [pin, county]);
+
+  const urlState = useMemo(
+    () => ({ layer: activeId ?? undefined, lat: pin?.lat, lon: pin?.lon, label: pin?.label === "Your location" ? undefined : pin?.label, county: county?.fips }),
+    [activeId, pin, county]
+  );
+  const onShare = useCallback(async () => {
+    const result = await shareLink(buildUrl(urlState), `${pin?.label ?? county?.full ?? "Map"} · ${site.name}`);
+    setPanelMsg(result === "copied" ? "Link copied." : null);
+  }, [urlState, pin, county, site.name]);
+
+  // Keep the address bar shareable as the user moves around (no reloads, no history spam).
+  const urlReady = useRef(false);
+  useEffect(() => {
+    if (urlReady.current) writeUrl(urlState);
+  }, [urlState]);
+
+  // Open a shared link: pin or county from the URL.
+  useEffect(() => {
+    (async () => {
+      const u = initialUrl;
+      if (u.lat !== undefined && u.lon !== undefined) await placePin(u.lon, u.lat, u.label);
+      else if (u.county) await goCounty(u.county);
+      urlReady.current = true;
+    })();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const active = activeId ? data[activeId] ?? null : null;
   const legend = active ? <Legend layer={active} config={LAYERS[active.id]} scheme={scheme} /> : null;
   const picker = (variant: "select" | "list") =>
     manifest && published.length > 0 ? (
       <LayerPicker ids={published} manifest={manifest} activeId={activeId} onChange={setActiveId} variant={variant} />
     ) : null;
+  const find = (
+    <FindPanel
+      onResult={onResult}
+      onState={onState}
+      onCounty={(f) => {
+        setFindOpen(false);
+        goCounty(f);
+      }}
+      onLocate={onLocate}
+      locating={locating}
+      dropMode={dropMode}
+      onToggleDrop={() => {
+        setDropMode((d) => !d);
+        setFindOpen(false);
+      }}
+      pins={pins}
+      onGoPin={(p) => {
+        setFindOpen(false);
+        placePin(p.lon, p.lat, p.label);
+      }}
+      onRemovePin={(id) => setPins(removePin(id))}
+      message={findMsg}
+    />
+  );
 
   return (
     <div className="wm-app">
@@ -100,21 +276,42 @@ export function App({ site }: { site: SiteConfig }) {
         <h1>{site.name}</h1>
       </header>
       <div className="wm-mobilebar">
+        <button
+          className="wm-textbtn wm-btn-icon"
+          aria-expanded={findOpen}
+          aria-controls="wm-find-pop"
+          onClick={() => {
+            setFindOpen((o) => !o);
+            setLegendOpen(false);
+          }}
+        >
+          <SearchIcon /> Find
+        </button>
         {picker("select")}
         {legend && (
-          <button className="wm-textbtn" aria-expanded={legendOpen} aria-controls="wm-legend-pop" onClick={() => setLegendOpen((o) => !o)}>
+          <button
+            className="wm-textbtn"
+            aria-expanded={legendOpen}
+            aria-controls="wm-legend-pop"
+            onClick={() => {
+              setLegendOpen((o) => !o);
+              setFindOpen(false);
+            }}
+          >
             {legendOpen ? "Hide legend" : "Legend"}
           </button>
         )}
       </div>
       <div className="wm-body">
-        <aside className="wm-sidebar" aria-label="Layers and legend">
+        <aside className="wm-sidebar" aria-label="Find a place, layers and legend">
+          <div className="wm-sidebar-find">{find}</div>
           {picker("list")}
           {legend}
           {manifestError && <p className="wm-stale">Layer list couldn't load. Boundaries still work.</p>}
         </aside>
         <main className="wm-main">
           <MapView
+            ref={mapRef}
             center={site.defaultView.center}
             zoom={site.defaultView.zoom}
             bounds={site.defaultView.bounds}
@@ -122,9 +319,16 @@ export function App({ site }: { site: SiteConfig }) {
             accent={accent}
             selectedFips={county?.fips ?? null}
             data={active}
-            onSelectCounty={setCounty}
+            onSelectCounty={selectCounty}
             onBasemapStatus={setBasemapOk}
+            pin={pin}
+            dropMode={dropMode}
+            onDropPin={onDropPin}
           />
+          {/* Stays mounted while hidden so the chosen state and search text survive closing it. */}
+          <div id="wm-find-pop" className="wm-legend-pop wm-find-pop" hidden={!findOpen}>
+            {find}
+          </div>
           {legendOpen && legend && (
             <div id="wm-legend-pop" className="wm-legend-pop">
               {legend}
@@ -135,10 +339,27 @@ export function App({ site }: { site: SiteConfig }) {
               Street map couldn't load. County boundaries still work.
             </div>
           )}
-          {!county && <div className="wm-hint">Tap a county for details</div>}
-          {county && (
+          {dropMode && (
+            <div className="wm-hint wm-hint-drop" role="status">
+              Tap the map to drop a pin ·{" "}
+              <button type="button" className="wm-linkbtn" onClick={() => setDropMode(false)}>
+                Cancel
+              </button>
+            </div>
+          )}
+          {!panelOpen && !dropMode && <div className="wm-hint">Tap a county for details</div>}
+          {panelOpen && (
             <CountyPanel
               county={county}
+              pin={pin}
+              pinSaved={pinSaved}
+              onSavePin={onSavePin}
+              onClearPin={() => {
+                setPin(null);
+                setPanelMsg(null);
+              }}
+              onShare={onShare}
+              message={panelMsg}
               layerIds={layerIds}
               manifest={manifest}
               layerData={data}

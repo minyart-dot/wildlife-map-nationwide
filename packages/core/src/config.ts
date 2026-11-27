@@ -21,3 +21,6 @@ export const BOUNDARIES_FILE = tiles.file;
 export const BOUNDARIES_URL = `pmtiles://${new URL(`tiles/${tiles.file}`, document.baseURI).href}`;
 export const BOUNDARIES_ATTRIBUTION =
   `<a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener">U.S. Census Bureau</a> (cb_${tiles.censusYear}, 1:500k)`;
+
+/** Find-a-place index files (built with the boundaries; see scripts/fetch-tiles.mjs). */
+export const GEO_BASE = new URL(`tiles/geo-${tiles.version}/`, document.baseURI);

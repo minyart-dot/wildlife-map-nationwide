@@ -204,4 +204,51 @@ body {
   .wm-stale { background: #3d3112; color: #ffe3a3; }
 }
 
+/* ---------- Find a place ---------- */
+.wm-btn-icon { display: inline-flex; align-items: center; gap: 6px; }
+.wm-btn-icon svg { width: 18px; height: 18px; flex: none; }
+.wm-textbtn[aria-pressed="true"] { border-color: var(--wm-accent); background: color-mix(in srgb, var(--wm-accent) 14%, var(--wm-panel)); }
+.wm-textbtn:disabled { opacity: 0.6; cursor: default; }
+.wm-find { display: grid; gap: 10px; }
+.wm-search { position: relative; }
+.wm-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--wm-muted); pointer-events: none; }
+.wm-search input {
+  width: 100%; min-height: 44px; padding: 0 12px 0 40px; font: inherit; font-size: 1rem;
+  border: 1px solid var(--wm-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
+}
+.wm-search input:focus-visible, .wm-field select:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 1px; }
+.wm-results, .wm-pins { list-style: none; margin: 0; padding: 0; border: 1px solid var(--wm-border); border-radius: 10px; overflow: hidden; }
+.wm-results li + li, .wm-pins li + li { border-top: 1px solid var(--wm-border); }
+.wm-results button, .wm-pin-go {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1px; width: 100%; min-height: 44px; padding: 8px 12px;
+  border: 0; background: var(--wm-panel); color: var(--wm-fg); font: inherit; text-align: left; cursor: pointer;
+}
+.wm-results button:hover, .wm-results button:focus-visible, .wm-pin-go:hover, .wm-pin-go:focus-visible { background: color-mix(in srgb, var(--wm-accent) 10%, var(--wm-panel)); outline: none; }
+.wm-result-label { font-weight: 600; }
+.wm-result-sub { font-size: 0.8rem; color: var(--wm-muted); }
+.wm-find-empty, .wm-find-tip { margin: 0; font-size: 0.82rem; color: var(--wm-muted); }
+.wm-find-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.wm-field { display: grid; gap: 4px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--wm-muted); min-width: 0; }
+.wm-field select {
+  min-height: 44px; padding: 0 8px; font: inherit; font-size: 0.95rem; text-transform: none; letter-spacing: 0; width: 100%;
+  border: 1px solid var(--wm-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
+}
+.wm-find-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.wm-find-actions .wm-textbtn { flex: 1 1 140px; justify-content: center; }
+.wm-pins li { display: flex; align-items: stretch; }
+.wm-pins .wm-pin-go { flex: 1; min-width: 0; }
+.wm-iconbtn-sm { min-height: 44px; border: 0; border-left: 1px solid var(--wm-border); border-radius: 0; }
+.wm-find-pop { z-index: 5; }
+.wm-find-pop[hidden] { display: none; }
+.wm-hint-drop { pointer-events: auto; }
+.wm-linkbtn { border: 0; background: none; padding: 0; font: inherit; color: var(--wm-accent); text-decoration: underline; cursor: pointer; }
+.wm-pin { width: 34px; height: 44px; cursor: default; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35)); }
+.wm-pin svg { display: block; }
+.wm-coords { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9rem; }
+.wm-panel-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.wm-panel-actions .wm-textbtn { min-height: 40px; padding: 0 12px; }
+.wm-panel-msg { margin: 8px 0 0; font-size: 0.85rem; color: var(--wm-muted); }
+.wm-sidebar-find { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--wm-border); }
+.wm-mobilebar .wm-textbtn { padding: 0 12px; }
+
 @media (prefers-reduced-motion: reduce) { .wm-panel { animation: none; } }

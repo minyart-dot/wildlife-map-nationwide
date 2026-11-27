@@ -121,7 +121,10 @@ for (const r of readTsv(join(work, "gaz_place.txt"))) {
   const fips = countyAt(lon, lat);
   if (!fips) unassigned++;
   // kind 0 = incorporated place (city/town/village), 1 = census-designated place (unincorporated)
-  places.push([cleanPlaceName(r.NAME), r.USPS, round(lat, 4), round(lon, 4), fips, r.LSAD === "57" || / CDP$/.test(r.NAME) ? 1 : 0]);
+  // Land area (sq mi) is the tiebreaker for same-named towns: the Gazetteer has no population,
+  // and area is a fair proxy (San Antonio, TX before San Antonio, FL).
+  const area = Math.round(Number(r.ALAND_SQMI) || 0);
+  places.push([cleanPlaceName(r.NAME), r.USPS, round(lat, 4), round(lon, 4), fips, r.LSAD === "57" || / CDP$/.test(r.NAME) ? 1 : 0, area]);
 }
 
 const zips = [];

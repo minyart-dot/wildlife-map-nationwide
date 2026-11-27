@@ -1,9 +1,9 @@
 {
   "censusYear": 2024,
-  "version": "2024-v2",
-  "file": "boundaries-2024-v2.pmtiles",
+  "version": "2024-v3",
+  "file": "boundaries-2024-v3.pmtiles",
   "indexFiles": ["counties-index.json", "places.json", "zips.json"],
-  "releaseTag": "tiles-2024-v2",
+  "releaseTag": "tiles-2024-v3",
   "repo": "minyart-dot/wildlife-map-nationwide",
   "maxBytes": 25000000
 }
