@@ -5,6 +5,7 @@ import drought from "./drought/config";
 import endangered from "./endangered/config";
 import feral_hogs from "./feral_hogs/config";
 import hunting_rules from "./hunting_rules/config";
+import lyme from "./lyme/config";
 import screwworm from "./screwworm/config";
 import wildfire from "./wildfire/config";
 
@@ -21,6 +22,7 @@ export const LAYERS: Record<string, LayerConfig> = {
   [endangered.id]: endangered,
   [feral_hogs.id]: feral_hogs,
   [hunting_rules.id]: hunting_rules,
+  [lyme.id]: lyme,
   [screwworm.id]: screwworm,
   [wildfire.id]: wildfire,
 };
