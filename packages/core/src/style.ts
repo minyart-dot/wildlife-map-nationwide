@@ -1,5 +1,7 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification } from "maplibre-gl";
 import { BASEMAP_STYLES, BASEMAP_TIMEOUT_MS, BOUNDARIES_URL, BOUNDARIES_ATTRIBUTION } from "./config";
+import type { LayerFile } from "./layers/contract";
+import { dataLayers, pointLayers } from "./layers/paint";
 
 export type ColorScheme = "light" | "dark";
 
@@ -52,8 +54,18 @@ export async function loadBaseStyle(scheme: ColorScheme): Promise<{ style: Style
   }
 }
 
-/** Return the base style with county/state boundary layers inserted under the basemap labels. */
-export function withBoundaries(base: StyleSpecification, scheme: ColorScheme, accent: string, selectedFips: string | null): StyleSpecification {
+/**
+ * Return the base style with the active data layer and county/state boundaries inserted under the
+ * basemap labels (so roads and town names stay readable on top of the colors).
+ */
+export function withBoundaries(
+  base: StyleSpecification,
+  scheme: ColorScheme,
+  accent: string,
+  selectedFips: string | null,
+  data: LayerFile | null = null
+): StyleSpecification {
+  const d = dataLayers(data, scheme);
   const c = PALETTE[scheme];
   const firstSymbol = base.layers.findIndex((l) => l.type === "symbol");
   const insertAt = firstSymbol === -1 ? base.layers.length : firstSymbol;
@@ -72,6 +84,7 @@ export function withBoundaries(base: StyleSpecification, scheme: ColorScheme, ac
       "source-layer": "counties",
       paint: { "fill-color": c.fill },
     },
+    ...d.layers,
     {
       id: LAYER.countyLine,
       type: "line",
@@ -127,12 +140,14 @@ export function withBoundaries(base: StyleSpecification, scheme: ColorScheme, ac
   const layers = [...base.layers];
   layers.splice(insertAt, 0, ...fillAndLines);
   layers.push(...labels); // county labels on top so they aren't hidden by basemap fills
+  layers.push(...pointLayers(data, scheme));
 
   return {
     ...base,
     sources: {
       ...base.sources,
       [BOUNDARY_SOURCE]: { type: "vector", url: BOUNDARIES_URL, attribution: BOUNDARIES_ATTRIBUTION, promoteId: "fips" },
+      ...d.sources,
     },
     layers,
   };

@@ -55,6 +55,9 @@ echo "Counties: $N"
 # 50 states + DC have ~3,144 county equivalents (CT planning regions since 2022). Guard against a bad download.
 if [ "$N" -lt 3100 ] || [ "$N" -gt 3200 ]; then echo "Unexpected county count $N" >&2; exit 1; fi
 
+# County reference list for the pipeline (copy to pipeline/reference/counties.json when the Census year changes).
+node "$ROOT/tiles/counties-ref.mjs" "$WORK/counties.geojson" "$OUT/counties.json" "cb_${YEAR}_us_county_500k"
+
 # Max zoom 10 at 4096 tile extent is ~10 m precision; z9 ~20 m; z8 ~40 m. All are finer than the
 # 1:500k source (generalized to hundreds of meters), so MapLibre overzooming past maxzoom loses nothing.
 # Try z10 first and step down only if the file would exceed the Cloudflare Pages per-file limit.

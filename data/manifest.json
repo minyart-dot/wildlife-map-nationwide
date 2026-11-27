@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "feral_hogs": {
+      "file": "feral_hogs.55012568.json",
+      "title": "Feral hogs",
+      "group": "Wildlife",
+      "asOf": "2026-11-27",
+      "refresh": "quarterly",
+      "counties": 254,
+      "points": 0,
+      "bytes": 52354
+    }
+  }
+}

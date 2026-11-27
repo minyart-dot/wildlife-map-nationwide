@@ -163,3 +163,5 @@ tiles/work/
 tiles/out/
 sites/*/public/tiles/
 *.pmtiles
+pipeline/last-run.json
+sites/*/public/data/

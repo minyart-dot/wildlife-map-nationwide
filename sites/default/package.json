@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node ../../scripts/fetch-tiles.mjs .",
+    "prebuild": "node ../../scripts/fetch-tiles.mjs . && node ../../scripts/copy-data.mjs .",
     "build": "tsc --noEmit -p . && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predev": "node ../../scripts/copy-data.mjs ."
   },
   "dependencies": {
     "@wildlife/core": "0.1.0",

@@ -1,16 +1,87 @@
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import type { CountyProps } from "./types";
 import { CloseIcon } from "./icons";
+import { CONFIDENCE_LABEL, formatDate, type LayerFile, type Manifest } from "./layers/contract";
+import { Swatch } from "./layers/Swatch";
+import type { Scheme } from "./layers/paint";
 
 export interface CountyPanelProps {
   county: CountyProps;
+  /** Every layer this site shows, in display order. */
+  layerIds: string[];
+  manifest: Manifest | null;
+  layerData: Record<string, LayerFile>;
+  layerErrors: Record<string, string>;
+  activeId: string | null;
+  scheme: Scheme;
   onClose: () => void;
 }
 
-/** Details panel: bottom sheet on phones, side panel on desktop. Layer rows arrive in Phase 2. */
-export function CountyPanel({ county, onClose }: CountyPanelProps) {
-  const closeBtn = useRef<HTMLButtonElement>(null);
+function LayerRow({ id, county, manifest, data, error, active, scheme }: {
+  id: string;
+  county: CountyProps;
+  manifest: Manifest | null;
+  data?: LayerFile;
+  error?: string;
+  active: boolean;
+  scheme: Scheme;
+}) {
+  const title = data?.title ?? manifest?.layers[id]?.title ?? id;
+  let body: JSX.Element;
 
+  if (!manifest?.layers[id]) {
+    body = <p className="wm-row-status">No data <span className="wm-muted">(layer not published yet)</span></p>;
+  } else if (error) {
+    body = <p className="wm-row-status">Couldn't load this layer. Check your connection and try again.</p>;
+  } else if (!data) {
+    body = <p className="wm-row-status wm-muted">Loading…</p>;
+  } else {
+    const rec = data.counties[county.fips];
+    const cat = rec && data.categories.find((c) => c.code === rec.code);
+    if (!rec || !cat) {
+      body = (
+        <p className="wm-row-status">
+          <Swatch scheme={scheme} /> No data
+          {data.coverageNote && <span className="wm-row-note">{data.coverageNote}</span>}
+        </p>
+      );
+    } else {
+      const src = data.sources[rec.source];
+      body = (
+        <>
+          <p className="wm-row-status">
+            <Swatch category={cat} scheme={scheme} confidence={rec.confidence} />
+            <strong>{cat.label}</strong>
+            <span className={`wm-badge wm-badge-${rec.confidence}`} title={CONFIDENCE_LABEL[rec.confidence].long}>
+              {CONFIDENCE_LABEL[rec.confidence].short}
+            </span>
+          </p>
+          {rec.note && <p className="wm-row-note">{rec.note}</p>}
+          <p className="wm-row-meta">
+            {src ? (
+              <a href={src.url} target="_blank" rel="noopener">
+                {src.title}
+              </a>
+            ) : (
+              "Source not listed"
+            )}
+            {" · "}updated <time dateTime={rec.updated}>{formatDate(rec.updated)}</time>
+          </p>
+        </>
+      );
+    }
+  }
+
+  return (
+    <li className={`wm-row${active ? " wm-row-active" : ""}`}>
+      <h3 className="wm-row-title">{title}</h3>
+      {body}
+    </li>
+  );
+}
+
+/** Details panel: bottom sheet on phones, side panel on desktop. One row per layer the site shows. */
+export function CountyPanel({ county, layerIds, manifest, layerData, layerErrors, activeId, scheme, onClose }: CountyPanelProps) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -23,28 +94,33 @@ export function CountyPanel({ county, onClose }: CountyPanelProps) {
       <header className="wm-panel-head">
         <div>
           <h2 id="wm-panel-title">{county.full || county.name}</h2>
-          <p className="wm-panel-sub">{county.state}</p>
+          <p className="wm-panel-sub">
+            {county.state} · FIPS <code>{county.fips}</code>
+          </p>
         </div>
-        <button ref={closeBtn} className="wm-iconbtn" onClick={onClose} aria-label="Close details" title="Close">
+        <button className="wm-iconbtn" onClick={onClose} aria-label="Close details" title="Close">
           <CloseIcon />
           <span className="wm-iconbtn-text">Close</span>
         </button>
       </header>
-      <dl className="wm-facts">
-        <div>
-          <dt>County FIPS</dt>
-          <dd>
-            <code>{county.fips}</code>
-          </dd>
-        </div>
-        <div>
-          <dt>State</dt>
-          <dd>
-            {county.state} ({county.st})
-          </dd>
-        </div>
-      </dl>
-      <p className="wm-panel-note">Wildlife, pest and risk layers will be listed here.</p>
+      {layerIds.length > 0 ? (
+        <ul className="wm-rows">
+          {layerIds.map((id) => (
+            <LayerRow
+              key={id}
+              id={id}
+              county={county}
+              manifest={manifest}
+              data={layerData[id]}
+              error={layerErrors[id]}
+              active={id === activeId}
+              scheme={scheme}
+            />
+          ))}
+        </ul>
+      ) : (
+        <p className="wm-panel-note">This site has no layers turned on.</p>
+      )}
     </aside>
   );
 }

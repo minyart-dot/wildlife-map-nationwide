@@ -90,17 +90,18 @@ owner**.
 ## 3. Repo layout and conventions
 
 ```
-/packages/core     React + MapLibre: map, (Phase 2+) layer engine, details panel, search, pins
-/packages/layers   one folder per layer: config.ts + legend + loader (Phase 2+)
-/pipeline          fetch/clean scripts per source -> /data/*.json (Phase 2+)
-/data              generated layer files (fips -> record) + manifest.json
+/packages/core     React + MapLibre: map, layer engine (src/layers), legend, picker, details panel
+/packages/layers   layer registry: src/<id>/config.ts per layer, listed in src/index.ts
+/pipeline          layers/<id>.mjs build scripts, lib/ (county crosswalk, validate, write), test/
+/data              generated: <id>.<hash>.json per layer + manifest.json (commit these)
 /sites/<name>      site.config.ts (name, theme, layers, default view) + Vite entry
 /tiles             build.sh + tiles.json: Census 1:500k -> PMTiles (built in Actions, never committed)
 /scripts           build helpers (fetch-tiles.mjs)
 ```
 
 - **Stack:** TypeScript, Vite, React 18, MapLibre GL 4, `pmtiles`. npm workspaces. Node 22 (`.nvmrc`).
-- **Commands:** `npm run dev` (default site), `npm run build`, `npm run typecheck`.
+- **Commands:** `npm run dev` (default site), `npm run build`, `npm run typecheck`, `npm test`
+  (pipeline tests), `npm run pipeline` (rebuild `/data`; CI fails if `/data` is out of date).
   For a local build without the release asset: `TILES_LOCAL=/path/to/file.pmtiles npm run build`.
 - **Counties are keyed by 5-digit FIPS strings** (Census GEOID, e.g. `"48029"`). Never numbers
   (leading zeros). Boundary features carry `fips, name, full, st, state` (see `CountyProps`).
@@ -110,9 +111,21 @@ owner**.
 - **Tile versioning:** to rebuild tiles, bump `version`, `file` and `releaseTag` together in
   `tiles/tiles.json` and push; `.github/workflows/tiles.yml` publishes a new Release asset.
   Never overwrite an existing tile file name.
-- **Layer data contract** (Phase 2): one JSON per layer (`id, title, group, asOf, refresh,
-  categories, counties{fips: {code, note, confidence, source, updated}}, points, sources`). The UI
-  must never need layer-specific code — a new layer = a JSON file + a small config entry.
+- **Layer data contract:** one JSON per layer (`id, title, group, asOf, refresh, description?,
+  coverageNote?, categories[{code,label,color,pattern?}], counties{fips: {code, note?, confidence,
+  source, updated}}, points[{lat,lon,label,date,confirmed,approx:true,source}], sources{key:
+  {title,url,retrieved}}`). Types: `packages/core/src/layers/contract.ts`; checks:
+  `pipeline/lib/validate.mjs`. The UI never has layer-specific code — a new layer = a pipeline
+  script + `packages/layers/src/<id>/config.ts` (README "Adding a new layer").
+- **County name → FIPS:** always use `fipsFor` / `fipsForAll` from `pipeline/lib/counties.mjs`
+  (reference list: `pipeline/reference/counties.json`). It throws on unknown or ambiguous names —
+  fix the input, never silence it.
+- **Pipeline output is deterministic:** layer scripts use a fixed compile date, not "today", so
+  re-running without new source data changes nothing.
+- **Data files are content-hashed** (`feral_hogs.55012568.json`) and served from
+  `/data/layers/` with a 1-year cache; `/data/manifest.json` has a 5-minute cache.
+- **Confidence cues on the map:** `regional` = diagonal hatch, `state` = dots + lighter tint,
+  category `pattern: "hatch"` = crosshatch. Legend swatches use the same patterns.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
 - **Icons are inline SVG** (`packages/core/src/icons.tsx`). Never icon fonts from a CDN. Every
@@ -131,7 +144,7 @@ Cloudflare Pages, Git-connected to this repo (no API tokens anywhere):
 ## 5. Phase status
 
 1. Foundation — **built** (map, Census 1:500k PMTiles, county tap → panel, docs, deploy config); live deploy needs the owner's Cloudflare Pages setup (README)
-2. Layer engine + feral hogs end-to-end
+2. Layer engine + feral hogs end-to-end — **built** (hogs: Texas only, from the spec; rest of the U.S. waits for the prototype seed)
 3. Port all seed layers from `wildlife-map-prototype.html` (needs that file in the repo)
 4. Find a place (dropdowns, ZIP/town search, my location, pins, share links)
 5. Pipeline automation (fire ant, CWD, drought, screwworm) + refresh PRs + admin diff page

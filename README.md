@@ -9,14 +9,16 @@ pests and disease, and land and risk. Tap any county to see its details.
 - **Open:** code under MIT ([`LICENSE`](LICENSE)); compiled data under CC BY 4.0
   ([`DATA_LICENSE`](DATA_LICENSE)).
 
-**Status:** Phase 1 (foundation): the map, county boundaries, and tap-a-county details.
-Wildlife and risk layers come next.
+**Status:** Phase 2: the layer engine with a generated legend, layer picker and details panel,
+and the first layer (feral hogs, Texas). More layers come in Phase 3.
 
 ## Run it locally
 
 ```bash
 npm install
 npm run dev          # http://localhost:5173
+npm test             # pipeline tests
+npm run pipeline     # rebuild /data from pipeline/layers/*.mjs
 ```
 
 The first run downloads the boundary tile file from this repo's GitHub Releases. To use a local
@@ -50,14 +52,72 @@ stay free (see `CLAUDE.md`).
 
 | Path | What it holds |
 |---|---|
-| `packages/core` | Map component, details panel (later: layer engine, search, pins) |
-| `packages/layers` | One folder per layer (Phase 2+) |
-| `pipeline` | Scripts that fetch and clean agency data into `/data` (Phase 2+) |
+| `packages/core` | Map, layer engine, legend, layer picker, details panel |
+| `packages/layers` | Layer registry: one small `config.ts` per layer |
+| `pipeline` | Scripts that build each layer into `/data`, with county name → FIPS matching and checks |
 | `data` | Generated layer JSON + `manifest.json` |
 | `sites/<name>` | Per-site config: name, colors, layers, default view |
 | `tiles` | Builds the Census boundary PMTiles (in GitHub Actions) |
 
-## Adding a new layer
+## Adding a new layer (about 30 minutes)
 
-Coming in Phase 2: a layer is one JSON file in `/data` following the shared contract, plus a
-small config entry. This section will walk through it step by step.
+A layer is **one pipeline script** (writes the data) and **one tiny config file** (registers it).
+The map, legend and details panel are generated from the data, so no UI code is needed.
+
+**1. Write the pipeline script** `pipeline/layers/<id>.mjs` (copy `feral_hogs.mjs`). It default-exports
+a function returning the layer object:
+
+```js
+import { fipsForAll, countiesInState } from "../lib/counties.mjs";
+const COMPILED = "2026-12-01"; // date you compiled it; fixed so re-runs are reproducible
+
+export default function build() {
+  const counties = {};
+  // Name → FIPS handles parishes, boroughs, VA cities, "St."/"Saint", "DeWitt"/"De Witt", accents.
+  for (const fips of fipsForAll("MO", ["Carter", "Reynolds", "Shannon"])) {
+    counties[fips] = { code: "l", confidence: "official", source: "mdc-2025", updated: COMPILED,
+                       note: "Optional one-line note shown in the details panel" };
+  }
+  return {
+    id: "my_layer",                 // snake_case, must match the file name
+    title: "My layer",
+    group: "Wildlife",              // or "Pests and disease" / "Land, rules and risk"
+    asOf: COMPILED,
+    refresh: "annual",              // daily | weekly | monthly | quarterly | annual
+    description: "One sentence for the legend.",
+    coverageNote: "Optional: what's not covered yet.",
+    categories: [
+      { code: "l", label: "Localized", color: "#9FE1CB" },
+      { code: "x", label: "Eliminated / monitoring", color: "#E1F5EE", pattern: "hatch" },
+      { code: "0", label: "None reported", color: "neutral" },
+    ],
+    counties,
+    points: [],                     // news-report locations: { lat, lon, label, date, confirmed, approx: true, source }
+    sources: { "mdc-2025": { title: "Missouri Dept. of Conservation ...", url: "https://...", retrieved: COMPILED } },
+  };
+}
+```
+
+Rules (see `CLAUDE.md`): every county record needs a `source`, an `updated` date and a
+`confidence` (`official` = agency county list, `regional` = agency region we assigned to counties,
+`state` = one status for the whole state). Counties you leave out show **No data**. Never fill
+gaps with guesses.
+
+**2. Run it:** `npm run pipeline` (or `node pipeline/run.mjs my_layer`). It checks every FIPS,
+category, source and date, then writes `data/my_layer.<hash>.json` and updates
+`data/manifest.json`. Fix anything it reports.
+
+**3. Register it:** create `packages/layers/src/my_layer/config.ts`:
+
+```ts
+import type { LayerConfig } from "../types";
+const config: LayerConfig = { id: "my_layer", kind: "fill" /*, legendNote: "Range estimates, not sightings." */ };
+export default config;
+```
+
+and add it to `packages/layers/src/index.ts`.
+
+**4. Turn it on for a site:** add `"my_layer"` to `layers` in `sites/<site>/site.config.ts`.
+
+**5. Check it:** `npm run dev`, pick the layer, tap a few counties. Then `npm test` and
+`npm run typecheck`, and commit `data/` together with your script.

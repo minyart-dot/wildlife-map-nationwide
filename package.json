@@ -3,15 +3,22 @@
   "private": true,
   "description": "Free, open, mobile-first county map of U.S. wildlife, pests, disease and land risk.",
   "license": "MIT",
-  "workspaces": ["packages/*", "sites/*"],
-  "engines": { "node": ">=20" },
+  "workspaces": [
+    "packages/*",
+    "sites/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "npm run dev -w sites/default",
     "build": "npm run build -w sites/default",
     "build:default": "npm run build -w sites/default",
-    "typecheck": "tsc -p packages/core --noEmit && tsc -p sites/default --noEmit",
+    "typecheck": "tsc -p packages/layers --noEmit && tsc -p packages/core --noEmit && tsc -p sites/default --noEmit",
     "fetch-tiles": "node scripts/fetch-tiles.mjs sites/default",
-    "tiles": "bash tiles/build.sh"
+    "tiles": "bash tiles/build.sh",
+    "pipeline": "node pipeline/run.mjs",
+    "test": "node --test pipeline/test/*.test.mjs"
   },
   "devDependencies": {
     "mapshaper": "^0.6.102",
