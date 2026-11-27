@@ -2,7 +2,7 @@
 // Build layer files into /data.
 //   node pipeline/run.mjs                  build every layer in pipeline/layers/
 //   node pipeline/run.mjs drought cwd      build some layers
-//   node pipeline/run.mjs drought --review also write data/review.json (shown on /admin.html) and
+//   node pipeline/run.mjs drought --review also write data/review/<id>.json (shown on /admin.html) and
 //                                          pipeline/last-run.md (the refresh pull request text)
 // Fails (exit 1) on any validation error. Flags large changes for human review.
 // Layers with an automated source build from their latest snapshot in pipeline/raw/; a layer
@@ -62,6 +62,7 @@ for (const id of ids) {
   }
   const prev = readPublished(dataDir, id);
   const d = diffLayer(prev, layer);
+  for (const k of ["added", "removed", "changed"]) d[k].sort();
   const { file, bytes } = writeLayer(dataDir, layer);
   console.log(
     `${d.flagged ? "⚠" : "✓"} ${id}: ${Object.keys(layer.counties).length} counties, ${bytes} bytes → data/${file}` +
@@ -88,8 +89,12 @@ for (const id of ids) {
 writeFileSync(join(here, "last-run.json"), JSON.stringify(report, null, 2) + "\n");
 
 if (review) {
-  // Shown by the static review page (sites/_template/admin.html) in the pull request's preview deploy.
-  writeFileSync(join(dataDir, "review.json"), JSON.stringify({ generated: new Date().toISOString(), layers: report }, null, 2) + "\n");
+  // One file per layer (so two refresh PRs never conflict), shown by the static review page
+  // (sites/_template/admin.html) in the pull request's preview deploy and, after merge, as the
+  // layer's latest refresh.
+  mkdirSync(join(dataDir, "review"), { recursive: true });
+  const generated = new Date().toISOString();
+  for (const r of report) writeFileSync(join(dataDir, "review", `${r.id}.json`), JSON.stringify({ generated, ...r }, null, 2) + "\n");
   // Pull request text.
   const md = [];
   const flagged = report.some((r) => r.flagged);

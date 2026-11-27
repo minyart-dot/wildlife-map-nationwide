@@ -138,6 +138,19 @@ owner**.
   Keep old parameters working when adding new ones.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
+  `.github/workflows/refresh.yml` (screwworm daily, drought Thursdays) runs `pipeline/fetch.mjs`
+  → `pipeline/run.mjs <ids> --review` → pushes `refresh/<ids>` and opens/updates a PR whose body
+  lists every changed county. The PR's Cloudflare preview shows the same diff at `/admin.html`
+  (reads `data/review/<id>.json`; one file per layer so PRs never conflict).
+- **Automated layers** export `fetchSource()` (download → `saveRaw()` into
+  `pipeline/raw/<id>/<date>.<ext>.gz` + `index.json` with url/sha256) and a default build that
+  reads ONLY `latestRaw(id)`. Never read the network in the build step. Store the smallest raw
+  form that still proves the data (e.g. the TAHC notice text, not the whole page).
+- **Source licensing:** only use sources we may republish under CC BY 4.0 (U.S. government
+  publications are public domain). Do NOT use APHIS/USDA ArcGIS items whose license says
+  "restricted government purposes / need-to-know" (e.g. the PPQ Federal Quarantine feature
+  service) unless the owner approves. Never bypass bot checks or access controls (ScienceBase's
+  Cloudflare challenge blocks automation; CWD needs a manual download).
 - **Icons are inline SVG** (`packages/core/src/icons.tsx`). Never icon fonts from a CDN. Every
   icon-only button has an `aria-label`, a `title`, and visible text where space allows.
 - **Accessibility:** WCAG AA contrast, keyboard-navigable controls, patterns not just color.
@@ -162,7 +175,7 @@ all from the same repo:
 2. Layer engine + feral hogs end-to-end — **built** (hogs: Texas only, from the spec; rest of the U.S. waits for the prototype seed)
 3. Port all seed layers from `wildlife-map-prototype.html` (needs that file in the repo)
 4. Find a place (dropdowns, ZIP/town search, my location, pins, share links) — **built** (done before Phase 3, which waits for the prototype file)
-5. Pipeline automation (fire ant, CWD, drought, screwworm) + refresh PRs + admin diff page
+5. Pipeline automation + refresh PRs + admin diff page — **built** for drought (USDM) and screwworm (TAHC). Fire ant blocked on a licensing decision; CWD blocked (ScienceBase bot check, needs manual download)
 6. Multi-site (hunting + ranch) — **built** (placeholder names/colors/logos)
 7. Links → real layers (ECOS, PAD-US, wildfire risk, hunting rules)
 

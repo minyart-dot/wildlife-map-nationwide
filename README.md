@@ -33,6 +33,20 @@ npm run pipeline     # rebuild /data from pipeline/layers/*.mjs
 The first run downloads the boundary tiles and search index from this repo's GitHub Releases
 (cached in `.geo-cache/`). Offline: `TILES_LOCAL=/path/to/file.pmtiles GEO_LOCAL_DIR=tiles/fixtures npm run build`.
 
+## Data refreshes (automatic, reviewed by you)
+
+`.github/workflows/refresh.yml` checks sources on a schedule: **screwworm daily** (Texas Animal
+Health Commission) and **drought every Thursday** (U.S. Drought Monitor). When a source changes,
+it opens a pull request listing every county that changed. Cloudflare builds a preview of that
+pull request; open `/admin.html` on the preview to see the same changes on a page. **Merge to
+publish, close to discard.** If a source changes its format, the run fails and GitHub emails you.
+
+**One-time setting (needed for the pull requests):** GitHub → this repo → **Settings → Actions →
+General → Workflow permissions** → tick **"Allow GitHub Actions to create and approve pull
+requests"** → Save. You can also run a refresh by hand: **Actions → Refresh data → Run workflow**.
+
+Scheduled runs only start once this code is on the default branch (`main`).
+
 ## Sites
 
 Every site is built from the same code and data; a site is just a config file.

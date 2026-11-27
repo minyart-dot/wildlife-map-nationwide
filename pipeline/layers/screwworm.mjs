@@ -10,7 +10,8 @@ import { countiesInState, fipsForAll } from "../lib/counties.mjs";
 import { download, latestRaw, saveRaw, today } from "../lib/raw.mjs";
 
 const PAGE = "https://www.tahc.texas.gov/emergency/nws.html";
-const ZONE_MAP = "https://tahc.maps.arcgis.com/apps/instant/nearby/index.html?appid=8455917e956b474f995cc3b94d3ef54b";
+// TAHC's interactive zone map (exact zone lines) is linked from PAGE; a zone-outline overlay can be
+// built later from TAHC's public "NWS Zones and Areas" feature service.
 
 const text = (html) =>
   html
@@ -92,7 +93,7 @@ export default function build() {
     group: "Pests and disease",
     asOf,
     refresh: "weekly",
-    description: `Texas counties with a TAHC Infested Zone (usually only part of the county). Checked daily; the date is TAHC's latest order. Exact zone lines: TAHC zone map.`,
+    description: "Texas counties with a TAHC Infested Zone (usually only part of the county). Checked daily; the date shown is TAHC's latest order.",
     coverageNote: "Texas only (Texas Animal Health Commission). Other states show No data; check your state animal health agency and USDA APHIS.",
     categories: [
       { code: "z", label: "Infested zone in part of county", color: "#B4235A", pattern: "hatch" },
@@ -102,7 +103,7 @@ export default function build() {
     points: [],
     sources: {
       [src]: {
-        title: `Texas Animal Health Commission, New World Screwworm: infested-zone notice and Executive Director Orders (zone map: ${ZONE_MAP})`,
+        title: "Texas Animal Health Commission, New World Screwworm: infested-zone notice and Executive Director Orders",
         url: PAGE,
         retrieved: raw.retrieved ?? raw.date,
       },

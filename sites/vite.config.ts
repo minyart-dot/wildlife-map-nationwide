@@ -67,7 +67,11 @@ export default defineConfig({
     // Hashed filenames under /assets/ are cached for a year (see _template/public/_headers).
     assetsDir: "assets",
     chunkSizeWarningLimit: 1200,
-    rollupOptions: { output: { manualChunks: { maplibre: ["maplibre-gl"] } } },
+    rollupOptions: {
+      // The map, plus the static data-review page (see _template/admin.ts).
+      input: { main: join(here, "_template", "index.html"), admin: join(here, "_template", "admin.html") },
+      output: { manualChunks: { maplibre: ["maplibre-gl"] } },
+    },
   },
   server: { fs: { allow: [join(here, "..")] } },
 });

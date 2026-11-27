@@ -78,10 +78,10 @@ export default function build() {
       cum[l] = Math.min(100, run);
     }
     const level = [...LEVELS].reverse().find((l) => cum[l] >= 50);
-    const fmt = (n) => (n >= 99.95 ? "100" : n < 0.05 && n > 0 ? "<0.1" : n.toFixed(n >= 10 ? 0 : 1));
+    const fmt = (n) => (n === 0 ? "0" : n >= 99.95 ? "100" : n < 0.05 ? "<0.1" : n.toFixed(n >= 10 ? 0 : 1));
     counties[fips] = {
       code: level ? level.toLowerCase() : "none",
-      note: `Share of county area — D0 or worse: ${fmt(cum.D0)}%, D1+: ${fmt(cum.D1)}%, D2+: ${fmt(cum.D2)}%, D3+: ${fmt(cum.D3)}%, D4: ${fmt(cum.D4)}%.`,
+      note: `Area in D0+ ${fmt(cum.D0)}% · D1+ ${fmt(cum.D1)}% · D2+ ${fmt(cum.D2)}% · D3+ ${fmt(cum.D3)}% · D4 ${fmt(cum.D4)}%`,
       confidence: "official",
       source: src,
       updated: mapDate,
@@ -102,7 +102,7 @@ export default function build() {
     group: "Land, rules and risk",
     asOf: mapDate,
     refresh: "weekly",
-    description: "U.S. Drought Monitor, weekly. Each county shows the most severe level covering at least half its area (that level or worse).",
+    description: "U.S. Drought Monitor, weekly. Each county shows the most severe level covering at least half its area (that level or worse). Tap a county for the share of its area at each level (D0+ = abnormally dry or worse).",
     coverageNote: ctOld.length
       ? "Connecticut shows No data: the Drought Monitor still reports its 8 former counties, which don't match the 9 planning regions used since 2022."
       : undefined,

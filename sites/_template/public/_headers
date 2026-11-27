@@ -17,6 +17,13 @@
 /data/manifest.json
   Cache-Control: public, max-age=300, must-revalidate
 
+# Review page and its report: never indexed, never cached.
+/admin.html
+  X-Robots-Tag: noindex, nofollow
+/data/review/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
