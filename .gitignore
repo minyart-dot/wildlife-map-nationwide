@@ -169,3 +169,6 @@ sites/*/.geo-cache/
 sites/*/.public/
 .geo-cache/
 pipeline/last-run.md
+
+# Agent worktrees (local only)
+.claude/worktrees/
