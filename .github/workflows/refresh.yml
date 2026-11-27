@@ -3,6 +3,7 @@
 #
 #   Daily  14:17 UTC  screwworm (TAHC infested-zone list)
 #   Weekly Thu 18:23 UTC  drought (U.S. Drought Monitor, released Thursdays 8:30 ET)
+#                         + wildfire (USFS Wildfire Risk to Communities; yearly release, unchanged files skipped)
 #
 # Manual run: Actions → "Refresh data" → Run workflow → layer ids.
 # One-time repo setting needed for the PR step: Settings → Actions → General → Workflow
@@ -44,7 +45,7 @@ jobs:
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then L="${{ inputs.layers }}"
-          elif [ "${{ github.event.schedule }}" = "23 18 * * 4" ]; then L="drought"
+          elif [ "${{ github.event.schedule }}" = "23 18 * * 4" ]; then L="drought wildfire"
           else L="screwworm"; fi
           echo "layers=$L" >> "$GITHUB_OUTPUT"
 

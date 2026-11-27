@@ -5,6 +5,7 @@ import drought from "./drought/config";
 import feral_hogs from "./feral_hogs/config";
 import hunting_rules from "./hunting_rules/config";
 import screwworm from "./screwworm/config";
+import wildfire from "./wildfire/config";
 
 export type { LayerConfig } from "./types";
 // Outside links for the details panel (and the state wildlife agency table behind them).
@@ -15,4 +16,5 @@ export const LAYERS: Record<string, LayerConfig> = {
   [feral_hogs.id]: feral_hogs,
   [hunting_rules.id]: hunting_rules,
   [screwworm.id]: screwworm,
+  [wildfire.id]: wildfire,
 };

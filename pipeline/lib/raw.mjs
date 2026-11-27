@@ -10,6 +10,8 @@ import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const RAW_ROOT = join(here, "..", "raw");
+// Tests point this at a temp folder with PIPELINE_RAW_ROOT; unset (always, outside tests) = RAW_ROOT.
+const rawRoot = () => process.env.PIPELINE_RAW_ROOT || RAW_ROOT;
 
 const UA = "wildlife-map-pipeline/1.0 (open data project; https://github.com/minyart-dot/wildlife-map-nationwide)";
 
@@ -33,7 +35,7 @@ export async function download(url, { accept, tries = 4 } = {}) {
 }
 
 function readIndex(id) {
-  const p = join(RAW_ROOT, id, "index.json");
+  const p = join(rawRoot(), id, "index.json");
   return existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : { snapshots: [] };
 }
 
@@ -42,7 +44,7 @@ function readIndex(id) {
  * @returns {{ changed: boolean, file: string }}
  */
 export function saveRaw(id, buf, { ext, url, date = today(), keep = 60, meta = {} }) {
-  const dir = join(RAW_ROOT, id);
+  const dir = join(rawRoot(), id);
   mkdirSync(dir, { recursive: true });
   const sha256 = createHash("sha256").update(buf).digest("hex");
   const index = readIndex(id);
@@ -68,7 +70,7 @@ export class NoSnapshotError extends Error {}
 export function latestRaw(id) {
   const s = readIndex(id).snapshots[0];
   if (!s) throw new NoSnapshotError(`No raw snapshot for ${id} yet. Run: node pipeline/fetch.mjs ${id}`);
-  const buf = gunzipSync(readFileSync(join(RAW_ROOT, id, s.file)));
+  const buf = gunzipSync(readFileSync(join(rawRoot(), id, s.file)));
   return { ...s, buf, text: buf.toString("utf8") };
 }
 
