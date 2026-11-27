@@ -90,7 +90,7 @@ export function FindPanel(props: FindPanelProps) {
         />
       </form>
       <p id={`${uid}-status`} className="wm-visually-hidden" aria-live="polite">
-        {searching ? "Searching" : q ? `${results.length} results` : ""}
+        {searching ? "Searching" : q ? `${results.length} ${results.length === 1 ? "result" : "results"}` : ""}
       </p>
       {q && !searching && results.length === 0 && idx && <p className="wm-find-empty">No matches. Try a town name, a 5-digit ZIP or a county.</p>}
       {results.length > 0 && (
@@ -163,7 +163,7 @@ export function FindPanel(props: FindPanelProps) {
 
       {pins.length > 0 && (
         <>
-          <h3 className="wm-legend-sub">Saved pins (this device)</h3>
+          <h2 className="wm-legend-sub">Saved pins (this device)</h2>
           <ul className="wm-pins">
             {pins.map((p) => (
               <li key={p.id}>

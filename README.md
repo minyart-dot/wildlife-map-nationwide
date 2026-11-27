@@ -26,7 +26,7 @@ drop pin, saved pins, share links). Phase 3 (all prototype layers) waits for the
 ```bash
 npm install
 npm run dev          # default site at http://localhost:5173  (npm run dev -- hunting  for another site)
-npm test             # pipeline tests
+npm test             # pipeline tests + browser-logic unit tests (Vitest, packages/core)
 npm run pipeline     # rebuild /data from pipeline/layers/*.mjs
 ```
 

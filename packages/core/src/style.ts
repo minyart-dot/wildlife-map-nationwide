@@ -1,5 +1,5 @@
 import type { StyleSpecification, LayerSpecification, ExpressionSpecification } from "maplibre-gl";
-import { BASEMAP_STYLES, BASEMAP_TIMEOUT_MS, BOUNDARIES_URL, BOUNDARIES_ATTRIBUTION } from "./config";
+import { BASEMAP_STYLES, BASEMAP_TIMEOUT_MS, boundariesUrl, BOUNDARIES_ATTRIBUTION } from "./config";
 import type { LayerFile } from "./layers/contract";
 import { dataLayers, pointLayers } from "./layers/paint";
 
@@ -146,7 +146,7 @@ export function withBoundaries(
     ...base,
     sources: {
       ...base.sources,
-      [BOUNDARY_SOURCE]: { type: "vector", url: BOUNDARIES_URL, attribution: BOUNDARIES_ATTRIBUTION, promoteId: "fips" },
+      [BOUNDARY_SOURCE]: { type: "vector", url: boundariesUrl(), attribution: BOUNDARIES_ATTRIBUTION, promoteId: "fips" },
       ...d.sources,
     },
     layers,

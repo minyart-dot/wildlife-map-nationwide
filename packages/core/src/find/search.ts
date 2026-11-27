@@ -25,20 +25,19 @@ export function normalize(s: string): string {
     .trim();
 }
 
-/** Split "san antonio, tx" / "san antonio texas" into name + state filter. */
-function splitState(q: string, idx: GeoIndex): { name: string; st: string | null } {
+/**
+ * Split "san antonio, tx" / "san antonio texas" / "las cruces new mexico" into name + state filter.
+ * The state is the last 1–3 words (longest match first, so "west virginia" beats "virginia");
+ * a query that is only a state name ("west virginia") is not split.
+ */
+export function splitState(q: string, idx: GeoIndex): { name: string; st: string | null } {
   const byName = new Map([...idx.stateName].map(([st, name]) => [normalize(name), st]));
-  const m = /^(.*?)[,\s]+([a-z ]+)$/.exec(q);
-  if (m) {
-    const tail = m[2].trim();
-    if (tail.length === 2 && idx.stateName.has(tail.toUpperCase()) && m[1].trim()) return { name: m[1].trim(), st: tail.toUpperCase() };
-    for (const [n, st] of byName) if (tail === n && m[1].trim()) return { name: m[1].trim(), st };
-    // two-word state names ("new mexico")
-    const words = q.split(" ");
-    for (let k = 2; k <= 3 && k < words.length; k++) {
-      const t = words.slice(-k).join(" ");
-      if (byName.has(t)) return { name: words.slice(0, -k).join(" ").replace(/,$/, ""), st: byName.get(t)! };
-    }
+  const words = q.replace(/,/g, " ").split(" ").filter(Boolean);
+  if (byName.has(words.join(" "))) return { name: q, st: null };
+  for (let k = Math.min(3, words.length - 1); k >= 1; k--) {
+    const tail = words.slice(-k).join(" ");
+    const st = k === 1 && tail.length === 2 && idx.stateName.has(tail.toUpperCase()) ? tail.toUpperCase() : byName.get(tail);
+    if (st) return { name: words.slice(0, -k).join(" "), st };
   }
   return { name: q, st: null };
 }

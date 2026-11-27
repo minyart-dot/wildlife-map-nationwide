@@ -41,6 +41,8 @@ export interface MapHandle {
   fitBounds(bbox: [number, number, number, number]): void;
   /** County under a point (point-in-polygon on the boundary tiles, in the browser). */
   countyAt(lon: number, lat: number): Promise<CountyProps | null>;
+  /** Move keyboard focus to the map (e.g. after the details panel closes). */
+  focus(): void;
 }
 
 function toCounty(f: MapGeoJSONFeature | undefined): CountyProps | null {
@@ -93,6 +95,9 @@ export const MapView = forwardRef<MapHandle, MapViewProps>(function MapView(
         const sp = panelSpace(m);
         m.fitBounds([[b[0], b[1]], [b[2], b[3]]], { padding: { top: 40, left: 40, right: 40 + sp.right, bottom: 40 + sp.bottom }, maxZoom: 11, essential: true });
       });
+    },
+    focus() {
+      ready.current!.promise.then((m) => m.getCanvas().focus());
     },
     async countyAt(lon, lat) {
       const m = await ready.current!.promise;

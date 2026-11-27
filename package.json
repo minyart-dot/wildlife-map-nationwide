@@ -16,7 +16,9 @@
     "build:all": "node scripts/site.mjs build --all",
     "preview": "node scripts/site.mjs preview",
     "typecheck": "tsc -p packages/layers --noEmit && tsc -p packages/core --noEmit && tsc -p sites --noEmit",
-    "test": "node --test pipeline/test/*.test.mjs",
+    "test": "npm run test:pipeline && npm run test:core",
+    "test:pipeline": "node --test pipeline/test/*.test.mjs",
+    "test:core": "npm run test -w @wildlife/core",
     "pipeline": "node pipeline/run.mjs",
     "tiles": "bash tiles/build.sh"
   },

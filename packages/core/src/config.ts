@@ -18,9 +18,11 @@ export const BASEMAP_TIMEOUT_MS = 6000;
  * fetched with HTTP range requests. The version in the filename busts caches when rebuilt.
  */
 export const BOUNDARIES_FILE = tiles.file;
-export const BOUNDARIES_URL = `pmtiles://${new URL(`tiles/${tiles.file}`, document.baseURI).href}`;
+// Functions, not constants, so importing this module never touches `document` (keeps the
+// pure find/layer modules testable in Node). Same values as before: resolved against the page URL.
+export const boundariesUrl = () => `pmtiles://${new URL(`tiles/${tiles.file}`, document.baseURI).href}`;
 export const BOUNDARIES_ATTRIBUTION =
   `<a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html" target="_blank" rel="noopener">U.S. Census Bureau</a> (cb_${tiles.censusYear}, 1:500k)`;
 
 /** Find-a-place index files (built with the boundaries; see scripts/fetch-tiles.mjs). */
-export const GEO_BASE = new URL(`tiles/geo-${tiles.version}/`, document.baseURI);
+export const geoBase = () => new URL(`tiles/geo-${tiles.version}/`, document.baseURI);

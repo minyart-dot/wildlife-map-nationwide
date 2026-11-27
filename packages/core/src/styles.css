@@ -5,6 +5,8 @@
   --wm-fg: #1b1f24;
   --wm-muted: #545d66;
   --wm-border: #d9dee3;
+  /* Outline of buttons, inputs and selects: needs 3:1 against the panel (WCAG 1.4.11). */
+  --wm-control-border: #838c96;
   --wm-panel: #ffffff;
   --wm-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
   color-scheme: light dark;
@@ -15,6 +17,7 @@
     --wm-fg: #e8ecef;
     --wm-muted: #a9b3bc;
     --wm-border: #2e353d;
+    --wm-control-border: #6b7580;
     --wm-panel: #1c2128;
     --wm-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
   }
@@ -45,7 +48,6 @@ body {
 .wm-footer {
   flex: none; padding: 6px 16px; padding-bottom: max(6px, env(safe-area-inset-bottom));
   font-size: 0.72rem; color: var(--wm-muted); border-top: 1px solid var(--wm-border); background: var(--wm-bg);
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
 .wm-hint, .wm-banner {
@@ -77,8 +79,8 @@ body {
 
 .wm-iconbtn {
   display: inline-flex; align-items: center; gap: 4px; flex: none;
-  min-height: 44px; padding: 0 10px; border-radius: 10px;
-  border: 1px solid var(--wm-border); background: transparent; color: var(--wm-fg);
+  min-height: 44px; min-width: 44px; padding: 0 10px; border-radius: 10px;
+  border: 1px solid var(--wm-control-border); background: transparent; color: var(--wm-fg);
   font: inherit; font-size: 0.85rem; cursor: pointer;
 }
 .wm-iconbtn:hover { background: color-mix(in srgb, var(--wm-fg) 6%, transparent); }
@@ -119,11 +121,11 @@ body {
 .wm-picker-select { flex: 1; min-width: 0; }
 .wm-picker-select select {
   width: 100%; min-height: 44px; padding: 0 10px; font: inherit; font-size: 1rem;
-  border: 1px solid var(--wm-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
+  border: 1px solid var(--wm-control-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
 }
 .wm-textbtn {
   flex: none; min-height: 44px; padding: 0 14px; border-radius: 10px; font: inherit; font-size: 0.9rem; cursor: pointer;
-  border: 1px solid var(--wm-border); background: var(--wm-panel); color: var(--wm-fg);
+  border: 1px solid var(--wm-control-border); background: var(--wm-panel); color: var(--wm-fg);
 }
 .wm-textbtn:focus-visible, .wm-picker-select select:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
 
@@ -164,7 +166,7 @@ body {
 .wm-picker-list > legend { padding: 0; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--wm-muted); }
 .wm-picker-group { margin-top: 8px; }
 .wm-picker-group-title { font-weight: 650; font-size: 0.85rem; margin-bottom: 2px; }
-.wm-picker-item { display: flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 6px; border-radius: 8px; cursor: pointer; }
+.wm-picker-item { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 6px; border-radius: 8px; cursor: pointer; }
 .wm-picker-item:hover { background: color-mix(in srgb, var(--wm-fg) 6%, transparent); }
 .wm-picker-item input { width: 18px; height: 18px; accent-color: var(--wm-accent); }
 
@@ -215,7 +217,7 @@ body {
 .wm-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--wm-muted); pointer-events: none; }
 .wm-search input {
   width: 100%; min-height: 44px; padding: 0 12px 0 40px; font: inherit; font-size: 1rem;
-  border: 1px solid var(--wm-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
+  border: 1px solid var(--wm-control-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
 }
 .wm-search input:focus-visible, .wm-field select:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 1px; }
 .wm-results, .wm-pins { list-style: none; margin: 0; padding: 0; border: 1px solid var(--wm-border); border-radius: 10px; overflow: hidden; }
@@ -224,7 +226,9 @@ body {
   display: flex; flex-direction: column; align-items: flex-start; gap: 1px; width: 100%; min-height: 44px; padding: 8px 12px;
   border: 0; background: var(--wm-panel); color: var(--wm-fg); font: inherit; text-align: left; cursor: pointer;
 }
-.wm-results button:hover, .wm-results button:focus-visible, .wm-pin-go:hover, .wm-pin-go:focus-visible { background: color-mix(in srgb, var(--wm-accent) 10%, var(--wm-panel)); outline: none; }
+.wm-results button:hover, .wm-results button:focus-visible, .wm-pin-go:hover, .wm-pin-go:focus-visible { background: color-mix(in srgb, var(--wm-accent) 10%, var(--wm-panel)); }
+/* A tinted background alone is too faint to show focus; draw the same ring as other controls (inset: the list clips overflow). */
+.wm-results button:focus-visible, .wm-pin-go:focus-visible, .wm-iconbtn-sm:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: -3px; }
 .wm-result-label { font-weight: 600; }
 .wm-result-sub { font-size: 0.8rem; color: var(--wm-muted); }
 .wm-find-empty, .wm-find-tip { margin: 0; font-size: 0.82rem; color: var(--wm-muted); }
@@ -232,22 +236,26 @@ body {
 .wm-field { display: grid; gap: 4px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--wm-muted); min-width: 0; }
 .wm-field select {
   min-height: 44px; padding: 0 8px; font: inherit; font-size: 0.95rem; text-transform: none; letter-spacing: 0; width: 100%;
-  border: 1px solid var(--wm-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
+  border: 1px solid var(--wm-control-border); border-radius: 10px; background: var(--wm-panel); color: var(--wm-fg);
 }
 .wm-find-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .wm-find-actions .wm-textbtn { flex: 1 1 140px; justify-content: center; }
 .wm-pins li { display: flex; align-items: stretch; }
 .wm-pins .wm-pin-go { flex: 1; min-width: 0; }
-.wm-iconbtn-sm { min-height: 44px; border: 0; border-left: 1px solid var(--wm-border); border-radius: 0; }
+.wm-iconbtn-sm { min-height: 44px; border: 0; border-left: 1px solid var(--wm-border); border-radius: 0; justify-content: center; }
 .wm-find-pop { z-index: 5; }
-.wm-find-pop[hidden] { display: none; }
-.wm-hint-drop { pointer-events: auto; }
-.wm-linkbtn { border: 0; background: none; padding: 0; font: inherit; color: var(--wm-accent); text-decoration: underline; cursor: pointer; }
+.wm-legend-pop[hidden] { display: none; }
+.wm-hint-drop { pointer-events: auto; padding-top: 0; padding-bottom: 0; }
+.wm-linkbtn {
+  border: 0; background: none; padding: 0 6px; font: inherit; color: var(--wm-accent); text-decoration: underline; cursor: pointer;
+  min-height: 44px; vertical-align: middle; border-radius: 6px;
+}
+.wm-linkbtn:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: -3px; }
 .wm-pin { width: 34px; height: 44px; cursor: default; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35)); }
 .wm-pin svg { display: block; }
 .wm-coords { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9rem; }
 .wm-panel-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.wm-panel-actions .wm-textbtn { min-height: 40px; padding: 0 12px; }
+.wm-panel-actions .wm-textbtn { padding: 0 12px; }
 .wm-panel-msg { margin: 8px 0 0; font-size: 0.85rem; color: var(--wm-muted); }
 .wm-sidebar-find { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--wm-border); }
 .wm-mobilebar .wm-textbtn { padding: 0 12px; }
