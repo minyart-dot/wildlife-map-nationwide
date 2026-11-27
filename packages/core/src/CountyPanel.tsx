@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import type { LinkDef } from "@wildlife/layers";
 import type { CountyProps } from "./types";
 import { CloseIcon, ShareIcon, StarIcon, TrashIcon } from "./icons";
 import { fmtCoord } from "./find/url";
@@ -29,7 +30,38 @@ export interface CountyPanelProps {
   layerErrors: Record<string, string>;
   activeId: string | null;
   scheme: Scheme;
+  /** Outside links this site shows (from the links registry), in display order. */
+  links: LinkDef[];
   onClose: () => void;
+}
+
+/** "Links" list: every link that can be built for this county. Nothing at all if none can. */
+function CountyLinks({ county, links }: { county: CountyProps; links: LinkDef[] }) {
+  const items = links.flatMap((l) => {
+    const href = l.url(county);
+    if (!href) return [];
+    const description = typeof l.description === "function" ? l.description(county) : l.description;
+    return [{ id: l.id, label: l.label, href, description }];
+  });
+  if (items.length === 0) return null;
+  return (
+    <section className="wm-links" aria-labelledby="wm-links-title">
+      <h3 id="wm-links-title" className="wm-links-title">
+        Links
+      </h3>
+      <ul className="wm-links-list">
+        {items.map((it) => (
+          <li key={it.id}>
+            <a href={it.href} target="_blank" rel="noopener">
+              {it.label}
+              <span className="wm-visually-hidden"> (opens in a new tab)</span>
+            </a>
+            {it.description && <p className="wm-links-desc">{it.description}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }
 
 function LayerRow({ id, county, manifest, data, error, active, scheme }: {
@@ -97,7 +129,7 @@ function LayerRow({ id, county, manifest, data, error, active, scheme }: {
 
 /** Details panel: bottom sheet on phones, side panel on desktop. One row per layer the site shows. */
 export function CountyPanel(props: CountyPanelProps) {
-  const { county, pin, pinSaved, onSavePin, onClearPin, onShare, message, layerIds, manifest, layerData, layerErrors, activeId, scheme, onClose } = props;
+  const { county, pin, pinSaved, onSavePin, onClearPin, onShare, message, layerIds, manifest, layerData, layerErrors, activeId, scheme, links, onClose } = props;
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -167,6 +199,7 @@ export function CountyPanel(props: CountyPanelProps) {
       ) : (
         <p className="wm-panel-note">This site has no layers turned on.</p>
       )}
+      {county && <CountyLinks county={county} links={links} />}
     </aside>
   );
 }

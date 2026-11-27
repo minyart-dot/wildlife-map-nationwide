@@ -20,6 +20,16 @@
       "points": 0,
       "bytes": 52354
     },
+    "hunting_rules": {
+      "file": "hunting_rules.854f559a.json",
+      "title": "Hunting rules",
+      "group": "Land, rules and risk",
+      "asOf": "2026-11-27",
+      "refresh": "annual",
+      "counties": 3143,
+      "points": 0,
+      "bytes": 757191
+    },
     "screwworm": {
       "file": "screwworm.232a40b0.json",
       "title": "New World screwworm",
