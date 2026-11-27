@@ -62,10 +62,12 @@ export function saveRaw(id, buf, { ext, url, date = today(), keep = 60, meta = {
   return { changed: true, file };
 }
 
-/** Latest snapshot: { file, date, url, sha256, text, buf, ...meta }. Throws if none. */
+export class NoSnapshotError extends Error {}
+
+/** Latest snapshot: { file, date, url, sha256, text, buf, ...meta }. Throws NoSnapshotError if none. */
 export function latestRaw(id) {
   const s = readIndex(id).snapshots[0];
-  if (!s) throw new Error(`No raw snapshot for ${id}. Run: node pipeline/fetch.mjs ${id}`);
+  if (!s) throw new NoSnapshotError(`No raw snapshot for ${id} yet. Run: node pipeline/fetch.mjs ${id}`);
   const buf = gunzipSync(readFileSync(join(RAW_ROOT, id, s.file)));
   return { ...s, buf, text: buf.toString("utf8") };
 }

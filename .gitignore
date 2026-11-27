@@ -168,3 +168,4 @@ sites/*/public/data/
 sites/*/.geo-cache/
 sites/*/.public/
 .geo-cache/
+pipeline/last-run.md
