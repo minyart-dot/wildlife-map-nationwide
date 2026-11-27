@@ -186,6 +186,28 @@ credit. **Print / Save as PDF** uses the browser's own print dialog. It prints i
 Both pages only fetch static files from the same site (the manifest, the layer files, the county
 index or one boundary tile), so embeds on other sites cost nothing extra.
 
+## County pages & share images
+
+Every build also writes plain, fast HTML pages (no map, no JavaScript) for search engines and link
+previews, from the same layer data (`scripts/county-pages.mjs`, run by `scripts/site.mjs`):
+
+- `/county/<st>/<county-slug>/` for all 3,144 counties, e.g. `/county/tx/bexar-county/`: each of the
+  site's layers with status, confidence, "as of" date and source link ("No data" where there is no
+  record), the county's Links, and **Open this county on the map** (`?layer=…&county=<fips>`).
+  Slugs come from the full Census name (`richmond-city` vs `richmond-county`).
+- `/county/<st>/` (counties in a state) and `/county/` (states).
+- `/og/<fips>.png` and `/og/site.png`: 1200×630 share images (site name, county, the default
+  layer's status). Rendered from SVG with `@resvg/resvg-js` (no browser) in the Inter font
+  (SIL Open Font License 1.1, from `@expo-google-fonts/inter`), saved as palette PNGs
+  (~20–30 KB each). About 35–45 s per site; `OG_IMAGES=0 npm run build` skips them (`npm run dev`
+  skips them unless `OG_IMAGES=1`).
+- `robots.txt`, and `sitemap.xml` plus canonical / `og:url` links once the site's public address is
+  known: set `url: "https://<project>.pages.dev"` in `site.config.ts` (or the `SITE_URL`
+  environment variable in the Pages project). Without it the build prints a note and skips them.
+
+About 6,500 files per site, well under Cloudflare Pages' 20,000-file limit (the build warns
+above 15,000). County pages are cached for an hour and images for a day (`_headers`).
+
 ## Deploy to Cloudflare Pages (free)
 
 You need a free Cloudflare account. You never need to give anyone your password or an API key.

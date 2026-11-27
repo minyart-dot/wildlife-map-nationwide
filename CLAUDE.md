@@ -145,6 +145,15 @@ owner**.
   Swatch/pattern/badge CSS is shared via `layers/swatch.css` + `layers/swatchClass.ts`.
   `/embed.html` must stay frameable: no `X-Frame-Options`/`frame-ancestors` that apply to it.
   The report must fit one US Letter page and stay black-and-white safe.
+
+- **County pages & share images** are generated at build time (`scripts/county-pages.mjs`, pure
+  builders in `scripts/lib/`, tests in `scripts/test/`): `/county/<st>/<slug>/` for every county in
+  `pipeline/reference/counties.json`, `/og/<fips>.png` via `@resvg/resvg-js` (Inter TTF, no browser,
+  palette PNG), `robots.txt`, `sitemap.xml` (needs `url` in site.config.ts or `SITE_URL`). Plain
+  HTML, no scripts, relative links, everything through `esc()`, same "No data" / confidence rules
+  as the panel. Never change an existing slug (URLs are indexed). Site configs load via
+  `scripts/lib/load-ts.mjs` (also used by `sites/vite.config.ts`). Keep each `dist` under 15,000
+  files (Pages limit 20,000; `site.mjs` warns). `OG_IMAGES=0` skips images.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
   `.github/workflows/refresh.yml` (screwworm daily, drought Thursdays) runs `pipeline/fetch.mjs`

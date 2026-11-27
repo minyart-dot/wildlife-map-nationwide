@@ -31,14 +31,14 @@
       "bytes": 52354
     },
     "hunting_rules": {
-      "file": "hunting_rules.b33546e1.json",
+      "file": "hunting_rules.602f9a5a.json",
       "title": "Hunting rules",
       "group": "Land, rules and risk",
       "asOf": "2026-11-27",
       "refresh": "annual",
       "counties": 3143,
       "points": 0,
-      "bytes": 756838
+      "bytes": 756820
     },
     "lyme": {
       "file": "lyme.d602694c.json",

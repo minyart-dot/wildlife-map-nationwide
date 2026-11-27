@@ -47,7 +47,7 @@ export default function build() {
     description:
       "Which state wildlife agency sets the hunting rules for each county, with a link to its official regulations. This is a pointer to the official rules, not the rules themselves: no seasons or limits are shown here.",
     coverageNote: "Areas without a state hunting regulations page listed (such as Washington, DC) show No data.",
-    categories: [{ code: "regs", label: "See state regulations (link in details)", color: "neutral" }],
+    categories: [{ code: "regs", label: "See state regulations", color: "neutral" }],
     counties,
     points: [],
     sources,
