@@ -1,0 +1,8 @@
+{
+  "censusYear": 2024,
+  "version": "2024-v1",
+  "file": "boundaries-2024-v1.pmtiles",
+  "releaseTag": "tiles-2024-v1",
+  "repo": "minyart-dot/wildlife-map-nationwide",
+  "maxBytes": 25000000
+}

@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# --- project ---
+dist/
+# Boundary tiles are built in GitHub Actions and published as a Release asset, never committed
+tiles/work/
+tiles/out/
+sites/*/public/tiles/
+*.pmtiles

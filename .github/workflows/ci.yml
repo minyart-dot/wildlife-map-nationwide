@@ -1,0 +1,27 @@
+# Typecheck and build the site on every push and PR. Uses a tiny stand-in tile file so CI
+# doesn't depend on the release asset; Cloudflare Pages does the real build.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Build site
+        run: |
+          printf 'stand-in' > /tmp/stand-in.pmtiles
+          TILES_LOCAL=/tmp/stand-in.pmtiles npm run build

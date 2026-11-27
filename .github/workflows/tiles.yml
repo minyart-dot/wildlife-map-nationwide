@@ -1,0 +1,73 @@
+# Builds the county/state boundary PMTiles from Census 1:500k files and publishes them as a
+# GitHub Release asset (free for public repos). The site build downloads the asset
+# (scripts/fetch-tiles.mjs). No secrets are used: GITHUB_TOKEN is provided by Actions.
+#
+# To rebuild: bump "version", "file" and "releaseTag" in tiles/tiles.json and push.
+# An existing release tag is never overwritten (cached copies of the old file stay valid).
+name: Build boundary tiles
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "tiles/**"
+      - ".github/workflows/tiles.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiles
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Read tile config
+        id: conf
+        run: |
+          echo "tag=$(node -p "require('./tiles/tiles.json').releaseTag")" >> "$GITHUB_OUTPUT"
+          echo "file=$(node -p "require('./tiles/tiles.json').file")" >> "$GITHUB_OUTPUT"
+
+      - name: Skip if this tile version is already published
+        id: exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "${{ steps.conf.outputs.tag }}" >/dev/null 2>&1; then
+            echo "Release ${{ steps.conf.outputs.tag }} already exists; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install tippecanoe
+        if: steps.exists.outputs.skip != 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tippecanoe && tippecanoe --version
+
+      - name: Install npm dependencies
+        if: steps.exists.outputs.skip != 'true'
+        run: npm ci
+
+      - name: Build tiles
+        if: steps.exists.outputs.skip != 'true'
+        run: bash tiles/build.sh
+
+      - name: Publish release asset
+        if: steps.exists.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ steps.conf.outputs.tag }}" "tiles/out/${{ steps.conf.outputs.file }}" \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "Boundary tiles ${{ steps.conf.outputs.tag }}" \
+            --notes "County and state boundaries from U.S. Census Bureau Cartographic Boundary Files (1:500k), 50 states + DC, as PMTiles. Built by .github/workflows/tiles.yml. Data asset for the site build; not a software release."
