@@ -1,0 +1,13 @@
+{
+  "snapshots": [
+    {
+      "file": "2026-11-27.txt.gz",
+      "date": "2026-11-27",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "sha256": "e143b1ea552bb72eb671daf21408a86c5c3d70b2983877692a44a8a267a512a3",
+      "bytes": 5124,
+      "latestOrder": "2026-11-25",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

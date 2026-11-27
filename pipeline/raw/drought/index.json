@@ -1,0 +1,13 @@
+{
+  "snapshots": [
+    {
+      "file": "2026-11-24.csv.gz",
+      "date": "2026-11-24",
+      "url": "https://usdmdataservices.unl.edu/api/CountyStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=<each state>&statisticsType=2",
+      "sha256": "f04462f7c88f56e20f59698f579497593514e499aca478ddb173651f7c19ce6d",
+      "bytes": 279927,
+      "mapDate": "2026-11-24",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}
