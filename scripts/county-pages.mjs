@@ -47,6 +47,8 @@ const layerTitles = layers.map((l) => l.data.title);
 const ref = JSON.parse(readFileSync(join(root, "pipeline", "reference", "counties.json"), "utf8"));
 const counties = ref.counties.map(([fips, name, full, st, state]) => ({ fips, name, full, st, state }));
 const slugs = assignSlugs(counties);
+// State licence basics (sourced per state); shown unless the site turns them off.
+const stateLicenses = site.licenses === false ? {} : JSON.parse(readFileSync(join(root, "packages", "layers", "src", "state-licenses.json"), "utf8")).states;
 
 const t0 = Date.now();
 const outDir = join(pub, "county");
@@ -60,7 +62,7 @@ const write = (rel, content) => {
 const byState = new Map();
 for (const c of counties) {
   const slug = slugs.get(c.fips);
-  write(`county/${c.st.toLowerCase()}/${slug}/index.html`, renderCountyPage({ site, county: c, layers, links, slug, mapLayer, baseUrl, ogImages }));
+  write(`county/${c.st.toLowerCase()}/${slug}/index.html`, renderCountyPage({ site, county: c, layers, links, slug, mapLayer, baseUrl, ogImages, licenses: stateLicenses[c.st] ?? null }));
   if (!byState.has(c.st)) byState.set(c.st, { st: c.st, state: c.state, counties: [] });
   byState.get(c.st).counties.push({ fips: c.fips, full: c.full, slug });
 }

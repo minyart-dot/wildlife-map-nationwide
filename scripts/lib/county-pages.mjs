@@ -222,7 +222,33 @@ ${credit}<p>Compiled data licensed <a href="https://creativecommons.org/licenses
  * @param {boolean} [o.ogImages]
  * @param {Date} [o.now]  for the "may be out of date" check
  */
-export function renderCountyPage({ site, county, layers, links, slug, mapLayer, baseUrl, ogImages = true, now = new Date() }) {
+/**
+ * "Licences in <state>" section from packages/layers/src/state-licenses.json (one state entry).
+ * Every line links to the agency page it came from; returns "" when there is no entry.
+ */
+export function renderLicenses(lic, stateName) {
+  if (!lic) return "";
+  const src = (u) => (u ? ` <a href="${esc(u)}" rel="noopener">Source</a>` : "");
+  const need = (n, what) =>
+    !n || n.required === null ? "" : n.required ? `${what} licence: required${n.minAge ? ` from age ${n.minAge}` : ""}` : `${what} licence: not required for residents`;
+  const items = [];
+  for (const [n, what] of [[lic.hunting, "Hunting"], [lic.fishing, "Fishing"]]) {
+    if (n) items.push(`<li><strong>${esc(need(n, what))}</strong><br>${esc(n.summary)}${src(n.source)}</li>`);
+  }
+  if (lic.hunterEd) items.push(`<li><strong>Hunter education</strong><br>${esc(lic.hunterEd.summary)}${src(lic.hunterEd.source)}</li>`);
+  for (const e of lic.exemptions ?? []) items.push(`<li>${esc(e.text)}${src(e.source)}</li>`);
+  if (lic.freeFishingDays) items.push(`<li><strong>Free fishing days:</strong> ${esc(lic.freeFishingDays.text)}${src(lic.freeFishingDays.source)}</li>`);
+  if (!items.length && !lic.buy) return "";
+  return [
+    `<section aria-labelledby="h-lic"><h2 id="h-lic">Licences in ${esc(stateName)}${lic.licenseYear ? ` <small>(${esc(lic.licenseYear.text)})</small>` : ""}</h2>`,
+    `<ul class="links">${items.join("\n")}</ul>`,
+    lic.buy ? `<p><a class="cta" href="${esc(lic.buy.url)}" rel="noopener">Buy a licence (${esc(lic.agency)})</a></p>` : "",
+    `<p class="meta">From ${esc(lic.agency)}'s website, checked ${esc(formatDate(lic.checked))}. Residents; rules change each licence year. Not legal advice: confirm with the agency.</p>`,
+    `</section>`,
+  ].join("\n");
+}
+
+export function renderCountyPage({ site, county, layers, links, slug, mapLayer, baseUrl, ogImages = true, now = new Date(), licenses = null }) {
   const st = county.st.toLowerCase();
   const where = `${county.full}, ${county.state}`;
   const title = `${topicList(layers.map((l) => l.data.title))} in ${where} | ${site.name}`;
@@ -278,6 +304,7 @@ export function renderCountyPage({ site, county, layers, links, slug, mapLayer, 
     `<section aria-labelledby="h-layers"><h2 id="h-layers">Status by layer</h2>`,
     rows.length ? `<ul class="layers">\n${rows.join("\n")}\n</ul>` : `<p>No data layers are published for this site yet.</p>`,
     `</section>`,
+    renderLicenses(licenses, county.state),
     linkItems.length ? `<section aria-labelledby="h-links"><h2 id="h-links">Links</h2>\n<ul class="links">${linkItems.join("\n")}</ul>\n</section>` : "",
     `<p><a href="../">Other counties in ${esc(county.state)}</a></p>`,
     footer(site, [...used.values()]),
