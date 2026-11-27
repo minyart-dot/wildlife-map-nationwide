@@ -72,6 +72,85 @@ which also feeds the `hunting_rules` layer. Add only URL patterns you have check
 layers, default view) and replace `public/logo.svg`. Then `npm run dev -- <new-name>`.
 Colors must keep white header text readable (WCAG AA contrast, 4.5:1).
 
+## Sponsors and affiliate links (how to add one)
+
+The details panel has room for one **sponsor card** per county and a **"Helpful products"** row
+(affiliate links) under the active layer. Both are plain static JSON files you edit by hand. They
+ship empty, and nothing shows until you add an entry.
+
+| What | File | Who sees it |
+|---|---|---|
+| Sponsor slots | `sites/<site>/sponsors.json` (optional; missing or `[]` = no slot) | that site only |
+| Sponsor logos | `sites/<site>/public/sponsors/<file>.svg` or `.png` | that site only |
+| Helpful products | `packages/layers/src/products.json` | every site |
+
+### Add a sponsor
+
+1. Open `sites/<site>/sponsors.json` (e.g. `sites/ranch/sponsors.json`).
+2. Add one object to the `"sponsors"` list. **Example only (not a real business, never commit it as is):**
+
+   ```json
+   {
+     "id": "example-hog-control-2027",
+     "name": "Example Hog Control",
+     "tagline": "Trapping and removal across Bexar County",
+     "url": "https://example.com/",
+     "category": "Hog control",
+     "counties": ["48029"],
+     "layers": ["feral_hogs"],
+     "start": "2027-01-01",
+     "end": "2027-12-31",
+     "logo": "sponsors/example-hog-control.svg"
+   }
+   ```
+
+   - `id`: unique, lowercase, letters/digits/`-`/`_`.
+   - `name` (required), `tagline` and `category` (optional). `category` becomes the heading,
+     e.g. "Hog control in this county" (or "Hog control in Texas" for a state-wide sponsor).
+   - `url`: full `https://` link. Clicks go straight there; we add nothing to it.
+   - `counties` (5-digit FIPS strings, as text, e.g. `"48029"`) **or** `states` (`["TX"]`), not both.
+   - `layers` (optional): only show while one of these layers is selected. Leave it out for all layers.
+   - `start` / `end`: first and last day shown (inclusive, the visitor's own date).
+   - `logo` (optional): put the file in `sites/<site>/public/sponsors/`. Use a new file name for a
+     new logo (logos are cached for a day). It's shown at 48 × 48 px with the name as alt text.
+3. Run `npm test`. It rejects bad FIPS codes, unknown states or layers, non-https links,
+   impossible dates, missing logo files and unknown fields.
+4. Commit and push. The site redeploys; `/sponsors.json` is cached for 5 minutes.
+
+**Which sponsor wins** when several match a county (only one is shown): a county match beats a
+state match; then one aimed at the selected layer beats an all-layers one; then the earliest
+`start`; then `id` alphabetically. Expired or not-yet-started entries are ignored, so you can
+book future slots ahead of time and leave old ones in the file as a record.
+
+### Add a helpful product
+
+In `packages/layers/src/products.json`, add up to **3** products under a layer id:
+
+```json
+"products": {
+  "feral_hogs": [
+    { "name": "Example corral trap", "url": "https://example.com/trap", "note": "Example only" }
+  ]
+}
+```
+
+(Example only: use real products and your real affiliate links.) Products appear under the
+**active layer's** row only, with the `disclosure` text beside them. `npm test` checks the file.
+
+### Guardrails (do not change these)
+
+- **Always labelled.** The sponsor card says "Sponsored"; the products row says "Affiliate links"
+  and shows the disclosure. Links carry `rel="sponsored noopener"` and open in a new tab.
+- **Never changes data.** Sponsors and products are separate cards below the data. They are never
+  placed inside a layer row's status, note or source, never change a county's color, category,
+  confidence or order, and nobody can pay to change map data.
+- **No tracking.** No tracking pixels, third-party scripts, redirects or click counting. The only
+  network requests are our own static files (`/sponsors.json`, the logo, a small products chunk).
+  If you want click counts, ask the sponsor to use their own tagged `https` link.
+- **Disclosure stays.** `products.json` must keep a `disclosure`; without it no products show.
+- Schemas for editor autocomplete: `packages/core/src/commerce/sponsors.schema.json` and
+  `products.schema.json`. The tests in `packages/core/src/commerce/` are the real check.
+
 ## Deploy to Cloudflare Pages (free)
 
 You need a free Cloudflare account. You never need to give anyone your password or an API key.

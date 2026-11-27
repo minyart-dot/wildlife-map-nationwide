@@ -1,0 +1,5 @@
+{
+  "$schema": "../../packages/core/src/commerce/sponsors.schema.json",
+  "_about": "Sponsor slots for this site. Empty list = none shown. How to add one: README section \"Sponsors and affiliate links (how to add one)\".",
+  "sponsors": []
+}

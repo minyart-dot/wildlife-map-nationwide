@@ -1,0 +1,6 @@
+{
+  "$schema": "../../core/src/commerce/products.schema.json",
+  "_about": "Helpful products (affiliate links) per layer id, shared by every site; max 3 per layer. Empty = none shown. How to add one: README section \"Sponsors and affiliate links (how to add one)\".",
+  "disclosure": "We may earn a commission from purchases made through these links. It never affects the map data.",
+  "products": {}
+}

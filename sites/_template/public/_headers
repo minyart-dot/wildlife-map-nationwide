@@ -17,6 +17,13 @@
 /data/manifest.json
   Cache-Control: public, max-age=300, must-revalidate
 
+# Sponsor slots (sites/<site>/sponsors.json): short cache so edits show up within minutes.
+/sponsors.json
+  Cache-Control: public, max-age=300, must-revalidate
+# Sponsor logos: put a new file name on a new logo rather than overwriting one.
+/sponsors/*
+  Cache-Control: public, max-age=86400
+
 # Review page and its report: never indexed, never cached.
 /admin.html
   X-Robots-Tag: noindex, nofollow

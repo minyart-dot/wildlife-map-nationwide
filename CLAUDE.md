@@ -151,6 +151,13 @@ owner**.
   "restricted government purposes / need-to-know" (e.g. the PPQ Federal Quarantine feature
   service) unless the owner approves. Never bypass bot checks or access controls (ScienceBase's
   Cloudflare challenge blocks automation; CWD needs a manual download).
+- **Sponsors and affiliate links** (`packages/core/src/commerce/`): per-site `sites/<site>/sponsors.json`
+  (copied to `/sponsors.json` by `scripts/site.mjs`; logos in `sites/<site>/public/sponsors/`) and shared
+  `packages/layers/src/products.json` (max 3 per layer, lazy chunk). Both ship empty; never add real or
+  made-up entries without the owner. `npm test` validates them (FIPS, layers, https, dates, logo files).
+- They are always visibly labelled ("Sponsored" / "Affiliate links" + disclosure), use `rel="sponsored
+  noopener"`, sit BELOW the layer rows (products only under the active layer), and never alter, reorder or
+  sit inside layer data. No tracking pixels, third-party scripts or redirects: clicks go straight out.
 - **Icons are inline SVG** (`packages/core/src/icons.tsx`). Never icon fonts from a CDN. Every
   icon-only button has an `aria-label`, a `title`, and visible text where space allows.
 - **Accessibility:** WCAG AA contrast, keyboard-navigable controls, patterns not just color.

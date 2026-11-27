@@ -7,8 +7,8 @@
 //   SITE=ranch npm run build         same as "npm run build -- ranch" (handy in Cloudflare Pages)
 //
 // Before Vite runs, it assembles sites/<site>/.public from the shared template's public files,
-// the site's own public/ folder, the boundary tiles + search index, and the layer data.
-import { cpSync, existsSync, readdirSync, rmSync, mkdirSync, statSync } from "node:fs";
+// the site's own public/ folder, its sponsors.json, the boundary tiles + search index, and the layer data.
+import { cpSync, existsSync, readdirSync, rmSync, mkdirSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { spawnSync } from "node:child_process";
@@ -39,6 +39,10 @@ for (const site of sites) {
     cpSync(join(sitesDir, "_template", "public"), pub, { recursive: true });
     const own = join(siteDir, "public");
     if (existsSync(own) && statSync(own).isDirectory()) cpSync(own, pub, { recursive: true });
+    // Sponsor slots (optional per site). Always write the file so the app's fetch never 404s.
+    const sponsors = join(siteDir, "sponsors.json");
+    if (existsSync(sponsors)) cpSync(sponsors, join(pub, "sponsors.json"));
+    else writeFileSync(join(pub, "sponsors.json"), '{ "sponsors": [] }\n');
     run(process.execPath, [join(root, "scripts", "fetch-tiles.mjs"), pub]);
     run(process.execPath, [join(root, "scripts", "copy-data.mjs"), pub]);
   }

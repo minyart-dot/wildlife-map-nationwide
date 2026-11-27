@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Helpful products (packages/layers/src/products.json)",
+  "description": "Editor hints only. The real check is validateProductsFile in products.ts, run by `npm test` (it also checks layer ids).",
+  "type": "object",
+  "required": ["disclosure", "products"],
+  "properties": {
+    "disclosure": { "type": "string", "minLength": 1, "maxLength": 300, "description": "Shown beside every product row." },
+    "products": {
+      "type": "object",
+      "description": "Layer id -> up to 3 products.",
+      "additionalProperties": {
+        "type": "array",
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "required": ["name", "url"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+            "url": { "type": "string", "pattern": "^https://" },
+            "note": { "type": "string", "minLength": 1, "maxLength": 140 }
+          },
+          "patternProperties": { "^[$_]": {} },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "patternProperties": { "^[$_]": {} },
+  "additionalProperties": false
+}

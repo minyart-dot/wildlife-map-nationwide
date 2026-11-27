@@ -1,0 +1,40 @@
+/* Sponsor card and "Helpful products" row. Deliberately unlike the data rows: dashed border,
+   tinted background and a visible "Sponsored" / "Affiliate links" label. Text colors are the
+   panel's own --wm-fg / --wm-muted, which keep AA contrast on these light tints in both modes. */
+.wm-sponsor {
+  margin: 14px 0 0; padding: 10px 12px 12px; border: 1px dashed var(--wm-control-border); border-radius: 10px;
+  background: color-mix(in srgb, var(--wm-fg) 4%, var(--wm-panel));
+}
+.wm-sponsor-label, .wm-products-tag {
+  display: inline-block; margin: 0; padding: 1px 8px; border: 1px solid var(--wm-control-border); border-radius: 999px;
+  font-size: 0.7rem; font-weight: 650; text-transform: uppercase; letter-spacing: 0.05em; color: var(--wm-muted);
+}
+.wm-sponsor-title { margin: 8px 0 0; font-size: 0.95rem; }
+.wm-sponsor-body { display: flex; gap: 10px; align-items: center; margin-top: 6px; }
+.wm-sponsor-logo { flex: none; width: 48px; height: 48px; object-fit: contain; border-radius: 6px; background: #fff; }
+.wm-sponsor-text { min-width: 0; }
+.wm-sponsor-name { margin: 0; font-weight: 650; overflow-wrap: anywhere; }
+.wm-sponsor-tagline { margin: 2px 0 0; font-size: 0.85rem; color: var(--wm-muted); }
+.wm-sponsor-link {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--wm-control-border); background: var(--wm-panel); color: var(--wm-fg);
+  font-weight: 600; font-size: 0.9rem; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere;
+}
+.wm-sponsor-link:hover { text-decoration-thickness: 2px; }
+.wm-sponsor-link:focus-visible, .wm-products-list a:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
+.wm-sponsor-note { margin: 6px 0 0; font-size: 0.75rem; color: var(--wm-muted); }
+
+.wm-products {
+  margin: 10px 0 0; padding: 8px 10px; border: 1px dashed var(--wm-control-border); border-radius: 8px;
+  background: color-mix(in srgb, var(--wm-fg) 4%, var(--wm-panel));
+}
+.wm-products-head { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.wm-products-title { font-size: 0.85rem; font-weight: 650; }
+.wm-products-disclosure { margin: 4px 0 0; font-size: 0.75rem; color: var(--wm-muted); }
+.wm-products-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.wm-products-list li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 6px; }
+.wm-products-list a {
+  display: inline-flex; align-items: center; min-height: 44px; color: var(--wm-fg); font-weight: 600; font-size: 0.9rem;
+  text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; border-radius: 2px;
+}
+.wm-products-note { font-size: 0.8rem; color: var(--wm-muted); }

@@ -12,6 +12,10 @@ export type { LayerConfig } from "./types";
 // Outside links for the details panel (and the state wildlife agency table behind them).
 export { LINKS, STATE_AGENCIES, linksFor, type LinkCounty, type LinkDef, type StateAgency } from "./links";
 
+// "Helpful products" (affiliate links) per layer, shared by every site. Loaded lazily as its own
+// small chunk so it never weighs on the main bundle. Shape: packages/core/src/commerce/products.ts.
+export const loadProducts = (): Promise<unknown> => import("./products.json").then((m) => m.default);
+
 export const LAYERS: Record<string, LayerConfig> = {
   [drought.id]: drought,
   [endangered.id]: endangered,

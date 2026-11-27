@@ -6,6 +6,8 @@ import { fmtCoord } from "./find/url";
 import { CONFIDENCE_LABEL, formatDate, type LayerFile, type Manifest } from "./layers/contract";
 import { Swatch } from "./layers/Swatch";
 import type { Scheme } from "./layers/paint";
+import { SponsorSlot } from "./commerce/SponsorSlot";
+import { HelpfulProducts } from "./commerce/HelpfulProducts";
 
 export interface PanelPin {
   lat: number;
@@ -123,6 +125,7 @@ function LayerRow({ id, county, manifest, data, error, active, scheme }: {
     <li className={`wm-row${active ? " wm-row-active" : ""}`}>
       <h3 className="wm-row-title">{title}</h3>
       {body}
+      {active && <HelpfulProducts layerId={id} />}
     </li>
   );
 }
@@ -199,6 +202,7 @@ export function CountyPanel(props: CountyPanelProps) {
       ) : (
         <p className="wm-panel-note">This site has no layers turned on.</p>
       )}
+      {county && <SponsorSlot county={county} activeId={activeId} />}
       {county && <CountyLinks county={county} links={links} />}
     </aside>
   );
