@@ -7,6 +7,9 @@ import feral_hogs from "./feral_hogs/config";
 import hunting_rules from "./hunting_rules/config";
 import lyme from "./lyme/config";
 import screwworm from "./screwworm/config";
+import tx_deer from "./tx_deer/config";
+import tx_dove from "./tx_dove/config";
+import tx_turkey from "./tx_turkey/config";
 import wildfire from "./wildfire/config";
 
 export type { LayerConfig } from "./types";
@@ -25,5 +28,8 @@ export const LAYERS: Record<string, LayerConfig> = {
   [hunting_rules.id]: hunting_rules,
   [lyme.id]: lyme,
   [screwworm.id]: screwworm,
+  [tx_deer.id]: tx_deer,
+  [tx_dove.id]: tx_dove,
+  [tx_turkey.id]: tx_turkey,
   [wildfire.id]: wildfire,
 };

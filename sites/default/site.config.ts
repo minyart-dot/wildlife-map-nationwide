@@ -14,7 +14,7 @@ const site: SiteConfig = {
     // Pests and disease
     "fire_ants", "cwd", "screwworm", "lyme", "hpai",
     // Land, rules and risk
-    "endangered", "hunting_rules", "drought", "wildfire", "public_land", "invasive",
+    "endangered", "hunting_rules", "tx_deer", "tx_turkey", "tx_dove", "drought", "wildfire", "public_land", "invasive",
   ],
   defaultLayer: "feral_hogs",
   disclaimer: "Informational only. Not legal advice. Confirm regulations and wildlife status with your state agency.",
