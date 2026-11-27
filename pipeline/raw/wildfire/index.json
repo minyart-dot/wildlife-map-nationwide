@@ -1,0 +1,15 @@
+{
+  "snapshots": [
+    {
+      "file": "2026-04-15.csv.gz",
+      "date": "2026-04-15",
+      "url": "https://wildfirerisk.org/wp-content/uploads/2026/04/wrc_download_20260415.xlsx",
+      "sha256": "aa324a77184223ee1d0a09b5df9940be9d2b28beba8a7481280c5f4fc31950af",
+      "bytes": 413385,
+      "sourceFile": "wrc_download_20260415.xlsx",
+      "sourceSha256": "437c25429eb2a1cfe755832c5a02f01f2707ffa4238712dd7ef1c4cccc76bdbd",
+      "sourceDate": "2026-04-15",
+      "retrieved": "2026-11-27"
+    }
+  ]
+}

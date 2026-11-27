@@ -1,0 +1,17 @@
+{
+  "snapshots": [
+    {
+      "file": "2026-11-27.csv.gz",
+      "date": "2026-11-27",
+      "url": "https://ecos.fws.gov/ecp/pullreports/catalog/species/report/species/export?format=json&columns=%2Fspecies%40cn%2Csn%2Cstatus%2Clisting_date%3B%2Fspecies%2Fcurrent_range_county%40fips&filter=%2Fspecies%40status+in+%28%27Endangered%27%2C%27Threatened%27%29",
+      "sha256": "b73d91353d90085564858fe40931ec457d88bb461341230b0b16b2f32dc082f1",
+      "bytes": 2163972,
+      "retrieved": "2026-11-27",
+      "totalCount": 23577,
+      "rowsReceived": 23577,
+      "rowsKept": 22744,
+      "droppedNoFips": 810,
+      "droppedStatus": 0
+    }
+  ]
+}
