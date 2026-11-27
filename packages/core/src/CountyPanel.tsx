@@ -6,6 +6,7 @@ import { fmtCoord } from "./find/url";
 import { CONFIDENCE_LABEL, formatDate, type LayerFile, type Manifest } from "./layers/contract";
 import { Swatch } from "./layers/Swatch";
 import type { Scheme } from "./layers/paint";
+import { EmbedAction, ReportLink } from "./card/PanelActions";
 
 export interface PanelPin {
   lat: number;
@@ -168,11 +169,13 @@ export function CountyPanel(props: CountyPanelProps) {
         <button type="button" className="wm-textbtn wm-btn-icon" onClick={onShare}>
           <ShareIcon /> Share
         </button>
+        {county && <ReportLink county={county} pin={pin} />}
         {pin && (
           <button type="button" className="wm-textbtn wm-btn-icon" onClick={onClearPin}>
             <TrashIcon /> Remove pin
           </button>
         )}
+        {county && <EmbedAction county={county} />}
       </div>
       {message && (
         <p className="wm-panel-msg" role="status">

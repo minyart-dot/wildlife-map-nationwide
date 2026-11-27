@@ -136,6 +136,15 @@ owner**.
   USPS ZIPs). Saved pins live in localStorage only.
 - **Share links:** `?layer=<id>&lat=&lon=[&label=]` or `?layer=<id>&county=<fips>` (`find/url.ts`).
   Keep old parameters working when adding new ones.
+- **Embed card + printable report:** `embed.html` / `report.html` (`sites/_template/*.html|ts`,
+  extra Vite inputs) are lightweight plain-TS pages: never import MapLibre, React or the
+  `@wildlife/core` index there (deep-import `@wildlife/core/src/...`). Shared logic lives in
+  `packages/core/src/card/` (`params.ts` URL parsing, `resolve.ts` county → status rows,
+  `load.ts` fetching, `links.ts` URLs + iframe snippet). Point → county without a map:
+  `find/pointToCounty.ts` (one z8–z10 tile from the PMTiles + MVT decode + point-in-polygon).
+  Swatch/pattern/badge CSS is shared via `layers/swatch.css` + `layers/swatchClass.ts`.
+  `/embed.html` must stay frameable: no `X-Frame-Options`/`frame-ancestors` that apply to it.
+  The report must fit one US Letter page and stay black-and-white safe.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
   `.github/workflows/refresh.yml` (screwworm daily, drought Thursdays) runs `pipeline/fetch.mjs`
