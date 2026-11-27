@@ -86,7 +86,7 @@ export const LINKS: LinkDef[] = [
     id: "drought",
     label: "State drought map (U.S. Drought Monitor)",
     description: "This week's drought map for the whole state.",
-    url: (c) => (/^[A-Z]{2}$/.test(c.st) && c.st !== "DC" ? `https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?${c.st}` : null),
+    url: (c) => (/^[A-Z]{2}$/.test(c.st) ? `https://droughtmonitor.unl.edu/CurrentMap/StateDroughtMonitor.aspx?${c.st}` : null),
   },
   {
     id: "invasive",
