@@ -5,25 +5,35 @@ UA="wildlife-map-pipeline (open data project; github.com/minyart-dot/wildlife-ma
 get() { curl -sSL -A "$UA" -m 60 "$@"; }
 hdr() { echo; echo "======== $1"; }
 
-hdr "ScienceBase item json"
-get -o /tmp/sb.json -w "status=%{http_code}\n" "https://www.sciencebase.gov/catalog/item/58068050e4b0824b2d1d415d?format=json"; head -c 300 /tmp/sb.json; echo
+hdr "PPQ IFA web map item + data"
+get "https://www.arcgis.com/sharing/rest/content/items/0b45a3cc214c4abf9be8a783a477a568?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print({k:d.get(k) for k in ['title','owner','modified','snippet','accessInformation','licenseInfo']})"
+get "https://www.arcgis.com/sharing/rest/content/items/0b45a3cc214c4abf9be8a783a477a568/data?f=json" > /tmp/wm.json
+python3 - <<'PY'
+import json
+d=json.load(open('/tmp/wm.json'))
+def walk(layers, depth=0):
+    for l in layers:
+        print('  '*depth, '-', l.get('title'), '|', l.get('url'), '|', l.get('itemId'))
+        walk(l.get('layers',[]), depth+1)
+walk(d.get('operationalLayers',[]))
+PY
+for u in $(python3 -c "import json; d=json.load(open('/tmp/wm.json')); print(' '.join(l['url'] for l in d.get('operationalLayers',[]) if l.get('url')))"); do
+  hdr "layer $u"
+  get "$u?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print('name:',d.get('name'),'| type:',d.get('type'),'| geom:',d.get('geometryType')); print('fields:',[ (f['name'],f['type']) for f in d.get('fields',[])]); print('layers:',[(l['id'],l['name']) for l in d.get('layers',[])])"
+  get "$u/query?where=1%3D1&returnCountOnly=true&f=json"; echo
+  get "$u/query?where=1%3D1&outFields=*&returnGeometry=false&resultRecordCount=5&f=json" | head -c 2500; echo
+done
 
-hdr "ArcGIS Online search: CWD county"
-get "https://www.arcgis.com/sharing/rest/search?f=json&num=15&q=chronic%20wasting%20disease%20county" | python3 -c "import sys,json; d=json.load(sys.stdin); [print(r['type'],'|',r['title'],'|',r['owner'],'|',r.get('url'),'|',r['id'],'|',r.get('modified')) for r in d.get('results',[])]"
+hdr "APHIS IFA page links"
+get "https://www.aphis.usda.gov/plant-pests-diseases/ifa" | grep -o -i -E 'href="[^"]*"' | grep -i -E 'quarantin|regulat|map|list|pdf|xlsx|csv|federal-order|county' | sort -u | head -40
+get "https://www.aphis.usda.gov/plant-pests-diseases/ifa" | sed -e 's/<[^>]*>/ /g' | tr -s ' \t\n' ' ' | grep -o -i -E '.{200}quarantin.{300}' | head -5
 
-hdr "ArcGIS Online search: imported fire ant quarantine"
-get "https://www.arcgis.com/sharing/rest/search?f=json&num=15&q=imported%20fire%20ant%20quarantine" | python3 -c "import sys,json; d=json.load(sys.stdin); [print(r['type'],'|',r['title'],'|',r['owner'],'|',r.get('url'),'|',r['id']) for r in d.get('results',[])]"
+hdr "TAHC NWS feature service"
+S=https://services1.arcgis.com/9Astik9VqLUMFtxK/arcgis/rest/services/NWS_Zones_and_Areas_PUBLIC_VIEW/FeatureServer
+get "$S?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print([(l['id'],l['name']) for l in d.get('layers',[])])"
+get "$S/0?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print('fields:',[(f['name'],f['type']) for f in d.get('fields',[])])"
+get "$S/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=json" | head -c 2000; echo
 
-hdr "ArcGIS Online search: screwworm"
-get "https://www.arcgis.com/sharing/rest/search?f=json&num=15&q=screwworm" | python3 -c "import sys,json; d=json.load(sys.stdin); [print(r['type'],'|',r['title'],'|',r['owner'],'|',r.get('url'),'|',r['id']) for r in d.get('results',[])]"
-
-hdr "APHIS old IFA URL"
-get -o /dev/null -w "status=%{http_code} final=%{url_effective}\n" "http://www.aphis.usda.gov/aphis/ourfocus/planthealth/plant-pest-and-disease-programs/pests-and-diseases/imported-fire-ants/ct_imported_fire_ants"
-hdr "APHIS sitemap fire-ant links"
-for i in 1 2 3 4; do get "https://www.aphis.usda.gov/sitemap.xml?page=$i"; done | grep -o -i '<loc>[^<]*fire-ant[^<]*</loc>' | sort -u | head -20
-for u in https://www.aphis.usda.gov/plant-pests-diseases/imported-fire-ant https://www.aphis.usda.gov/plant-pests-diseases/fire-ants https://www.aphis.usda.gov/plant-pests-diseases/imported-fire-ant/quarantine; do echo "$u -> $(get -o /dev/null -w '%{http_code}' "$u")"; done
-
-hdr "TAHC NWS page"
-get "https://www.tahc.texas.gov/emergency/nws.html" | sed -e 's/<[^>]*>/ /g' | tr -s ' \t' ' ' | grep -v '^\s*$' | head -120
-get "https://www.tahc.texas.gov/emergency/nws.html" | grep -o -i -E 'href="[^"]*"' | grep -i -E 'nws|screw|pdf|map|zone|county' | sort -u | head -40
+hdr "USGS data catalog search CWD"
+get "https://data.usgs.gov/datacatalog/api/search?q=chronic%20wasting%20disease%20county" | head -c 1500; echo
 exit 0
