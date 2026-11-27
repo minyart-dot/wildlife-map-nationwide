@@ -1,11 +1,18 @@
 #!/usr/bin/env node
-// Download the boundary PMTiles (built by .github/workflows/tiles.yml and published as a
-// GitHub Release asset) into <site>/public/tiles/ so it ships as a static file on Cloudflare Pages.
+// Download the geo assets built by .github/workflows/tiles.yml (GitHub Release) and place them in
+// <site>/public/tiles/ as static files for Cloudflare Pages:
+//
+//   public/tiles/boundaries-<version>.pmtiles          county/state boundaries (range requests)
+//   public/tiles/geo-<version>/counties.json            states + counties with bounding boxes
+//   public/tiles/geo-<version>/places/<a-z|0>.json      towns, split by first letter of the name
+//   public/tiles/geo-<version>/zips/<00-99>.json        ZIP points, split by first two digits
+//
+// Search files are split so a search only downloads one small chunk.
+// The version is in every path, so all of it can be cached for a year.
 //
 // Usage: node scripts/fetch-tiles.mjs <siteDir>
-// Skips the download when the file is already present (local dev, or a cached build).
-// Set TILES_LOCAL=/path/to/file.pmtiles to copy a local file instead (offline testing).
-import { createWriteStream, existsSync, mkdirSync, statSync, copyFileSync, readFileSync, renameSync } from "node:fs";
+// Offline/CI: TILES_LOCAL=<file.pmtiles> and GEO_LOCAL_DIR=<dir with the index files>.
+import { copyFileSync, createWriteStream, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Readable } from "node:stream";
@@ -14,38 +21,80 @@ import { pipeline } from "node:stream/promises";
 const here = dirname(fileURLToPath(import.meta.url));
 const conf = JSON.parse(readFileSync(join(here, "..", "tiles", "tiles.json"), "utf8"));
 const siteDir = resolve(process.argv[2] ?? ".");
-const outDir = join(siteDir, "public", "tiles");
-const outFile = join(outDir, conf.file);
+const cache = join(siteDir, ".geo-cache", conf.version);
+const pub = join(siteDir, "public", "tiles");
+mkdirSync(cache, { recursive: true });
+mkdirSync(pub, { recursive: true });
 
-mkdirSync(outDir, { recursive: true });
-
-function checkSize(path) {
-  const size = statSync(path).size;
-  if (size > conf.maxBytes) {
-    console.error(`${conf.file} is ${size} bytes, over the Cloudflare Pages per-file limit (${conf.maxBytes}).`);
-    process.exit(1);
+async function obtain(name, localPath) {
+  const dest = join(cache, name);
+  if (localPath) {
+    copyFileSync(localPath, dest);
+    return dest;
   }
-  console.log(`Tiles ready: ${path} (${size} bytes)`);
-}
-
-if (process.env.TILES_LOCAL) {
-  copyFileSync(process.env.TILES_LOCAL, outFile);
-  checkSize(outFile);
-} else if (existsSync(outFile)) {
-  checkSize(outFile);
-} else {
-  const url = `https://github.com/${conf.repo}/releases/download/${conf.releaseTag}/${conf.file}`;
+  if (existsSync(dest)) return dest;
+  const url = `https://github.com/${conf.repo}/releases/download/${conf.releaseTag}/${name}`;
   console.log(`Downloading ${url}`);
   const res = await fetch(url, { redirect: "follow" });
   if (!res.ok || !res.body) {
-    console.error(
-      `Could not download boundary tiles (HTTP ${res.status}).\n` +
-        `Run the "Build boundary tiles" GitHub Action first, or set TILES_LOCAL to a local .pmtiles file.`
-    );
+    console.error(`Could not download ${name} (HTTP ${res.status}).\nRun the "Build boundary tiles" GitHub Action first, or set TILES_LOCAL / GEO_LOCAL_DIR.`);
     process.exit(1);
   }
-  const tmp = outFile + ".part";
-  await pipeline(Readable.fromWeb(res.body), createWriteStream(tmp));
-  renameSync(tmp, outFile);
-  checkSize(outFile);
+  await pipeline(Readable.fromWeb(res.body), createWriteStream(dest + ".part"));
+  renameSync(dest + ".part", dest);
+  return dest;
 }
+
+// Remove assets from older versions so they don't ship.
+for (const f of readdirSync(pub)) {
+  if ((f.startsWith("boundaries-") && f !== conf.file) || (f.startsWith("geo-") && f !== `geo-${conf.version}`)) {
+    rmSync(join(pub, f), { recursive: true, force: true });
+  }
+}
+
+// 1. Boundaries
+const tiles = await obtain(conf.file, process.env.TILES_LOCAL);
+const size = statSync(tiles).size;
+if (size > conf.maxBytes) {
+  console.error(`${conf.file} is ${size} bytes, over the Cloudflare Pages per-file limit (${conf.maxBytes}).`);
+  process.exit(1);
+}
+copyFileSync(tiles, join(pub, conf.file));
+
+// 2. Find-a-place index, split into chunks
+const local = (f) => (process.env.GEO_LOCAL_DIR ? join(process.env.GEO_LOCAL_DIR, f) : undefined);
+const geo = join(pub, `geo-${conf.version}`);
+rmSync(geo, { recursive: true, force: true });
+mkdirSync(join(geo, "places"), { recursive: true });
+mkdirSync(join(geo, "zips"), { recursive: true });
+
+copyFileSync(await obtain("counties-index.json", local("counties-index.json")), join(geo, "counties.json"));
+
+/** Chunk key for a place name. Must match placeKey() in packages/core/src/find/geoData.ts. */
+const placeKey = (name) => {
+  const c = name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()[0] ?? "";
+  return c >= "a" && c <= "z" ? c : "0";
+};
+
+const places = JSON.parse(readFileSync(await obtain("places.json", local("places.json")), "utf8")).places;
+const byLetter = new Map();
+for (const p of places) {
+  const k = placeKey(p[0]);
+  if (!byLetter.has(k)) byLetter.set(k, []);
+  byLetter.get(k).push(p);
+}
+for (const [k, list] of byLetter) {
+  list.sort((a, b) => a[5] - b[5] || a[0].localeCompare(b[0]));
+  writeFileSync(join(geo, "places", `${k}.json`), JSON.stringify({ places: list }));
+}
+
+const zips = JSON.parse(readFileSync(await obtain("zips.json", local("zips.json")), "utf8")).zips;
+const byPrefix = new Map();
+for (const z of zips) {
+  const k = z[0].slice(0, 2);
+  if (!byPrefix.has(k)) byPrefix.set(k, []);
+  byPrefix.get(k).push(z);
+}
+for (const [k, list] of byPrefix) writeFileSync(join(geo, "zips", `${k}.json`), JSON.stringify({ zips: list.sort((a, b) => a[0].localeCompare(b[0])) }));
+
+console.log(`Geo assets ready in ${pub}: ${conf.file} (${size} bytes), ${places.length} places in ${byLetter.size} files, ${zips.length} ZIPs in ${byPrefix.size} files`);

@@ -50,6 +50,17 @@ echo "Converting states"
   -proj wgs84 \
   -o format=geojson "$WORK/states.geojson"
 
+# Census Gazetteer: internal points of places (towns/cities/CDPs) and ZIP Code Tabulation Areas.
+GAZ="https://www2.census.gov/geo/docs/maps-data/data/gazetteer/${YEAR}_Gazetteer"
+for kind in place zcta; do
+  if [ ! -f "$WORK/gaz_$kind.txt" ]; then
+    echo "Downloading Gazetteer $kind"
+    curl -fsSL --retry 4 --retry-delay 5 "$GAZ/${YEAR}_Gaz_${kind}_national.zip" -o "$WORK/gaz_$kind.zip"
+    unzip -o -q "$WORK/gaz_$kind.zip" -d "$WORK/gaz_$kind"
+    mv "$(find "$WORK/gaz_$kind" -name '*.txt' | head -1)" "$WORK/gaz_$kind.txt"
+  fi
+done
+
 N=$(node -e "console.log(JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')).features.length)" "$WORK/counties.geojson")
 echo "Counties: $N"
 # 50 states + DC have ~3,144 county equivalents (CT planning regions since 2022). Guard against a bad download.
@@ -57,6 +68,9 @@ if [ "$N" -lt 3100 ] || [ "$N" -gt 3200 ]; then echo "Unexpected county count $N
 
 # County reference list for the pipeline (copy to pipeline/reference/counties.json when the Census year changes).
 node "$ROOT/tiles/counties-ref.mjs" "$WORK/counties.geojson" "$OUT/counties.json" "cb_${YEAR}_us_county_500k"
+
+echo "Building find-a-place index"
+node "$ROOT/tiles/geo-index.mjs" "$WORK" "$OUT"
 
 # Max zoom 10 at 4096 tile extent is ~10 m precision; z9 ~20 m; z8 ~40 m. All are finer than the
 # 1:500k source (generalized to hundreds of meters), so MapLibre overzooming past maxzoom loses nothing.
@@ -77,6 +91,7 @@ for MAXZ in 10 9 8; do
   echo "maxzoom $MAXZ -> $SIZE bytes"
   if [ "$SIZE" -le "$MAX_BYTES" ]; then
     echo "Built $OUT/$FILE ($SIZE bytes, maxzoom $MAXZ)"
+    ls -la "$OUT"
     exit 0
   fi
 done

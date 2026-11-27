@@ -165,3 +165,4 @@ sites/*/public/tiles/
 *.pmtiles
 pipeline/last-run.json
 sites/*/public/data/
+sites/*/.geo-cache/

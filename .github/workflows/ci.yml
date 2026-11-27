@@ -29,4 +29,4 @@ jobs:
       - name: Build site
         run: |
           printf 'stand-in' > /tmp/stand-in.pmtiles
-          TILES_LOCAL=/tmp/stand-in.pmtiles npm run build
+          TILES_LOCAL=/tmp/stand-in.pmtiles GEO_LOCAL_DIR=tiles/fixtures npm run build

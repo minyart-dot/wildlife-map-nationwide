@@ -1,5 +1,5 @@
-# Builds the county/state boundary PMTiles from Census 1:500k files and publishes them as a
-# GitHub Release asset (free for public repos). The site build downloads the asset
+# Builds the county/state boundary PMTiles and the find-a-place index (Census 1:500k files +
+# Census Gazetteer) and publishes them as GitHub Release assets (free for public repos). The site build downloads the asset
 # (scripts/fetch-tiles.mjs). No secrets are used: GITHUB_TOKEN is provided by Actions.
 #
 # To rebuild: bump "version", "file" and "releaseTag" in tiles/tiles.json and push.
@@ -37,6 +37,7 @@ jobs:
         run: |
           echo "tag=$(node -p "require('./tiles/tiles.json').releaseTag")" >> "$GITHUB_OUTPUT"
           echo "file=$(node -p "require('./tiles/tiles.json').file")" >> "$GITHUB_OUTPUT"
+          echo "index=$(node -p "require('./tiles/tiles.json').indexFiles.map(f => 'tiles/out/' + f).join(' ')")" >> "$GITHUB_OUTPUT"
 
       - name: Skip if this tile version is already published
         id: exists
@@ -67,7 +68,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${{ steps.conf.outputs.tag }}" "tiles/out/${{ steps.conf.outputs.file }}" \
+          gh release create "${{ steps.conf.outputs.tag }}" "tiles/out/${{ steps.conf.outputs.file }}" ${{ steps.conf.outputs.index }} tiles/out/counties.json \
             --target "$GITHUB_SHA" --prerelease \
             --title "Boundary tiles ${{ steps.conf.outputs.tag }}" \
-            --notes "County and state boundaries from U.S. Census Bureau Cartographic Boundary Files (1:500k), 50 states + DC, as PMTiles. Built by .github/workflows/tiles.yml. Data asset for the site build; not a software release."
+            --notes "County and state boundaries from U.S. Census Bureau Cartographic Boundary Files (1:500k), 50 states + DC, as PMTiles, plus find-a-place index files built from the Census Gazetteer (places and ZIP Code Tabulation Areas). Built by .github/workflows/tiles.yml. Data asset for the site build; not a software release."
