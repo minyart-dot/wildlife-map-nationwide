@@ -19,6 +19,11 @@ export interface SiteConfig {
   /** Layer ids this site shows (layer engine arrives in Phase 2). */
   layers: string[];
   defaultLayer?: string;
+  /**
+   * Outside links shown in the details panel, by id from packages/layers/src/links.ts, in this
+   * order. Leave out to show every link; [] shows none. Unknown ids are skipped.
+   */
+  links?: string[];
   disclaimer: string;
 }
 

@@ -60,6 +60,13 @@ Every site is built from the same code and data; a site is just a config file.
 Layers that aren't built yet are listed in the configs and stay hidden until they exist.
 Names, colors and logos are placeholders.
 
+**Links in the details panel.** Below the layer rows, the panel lists outside links for the tapped
+county (USFWS endangered species, state hunting regulations, PAD-US, wildfire risk, Drought
+Monitor, EDDMapS). They come from `packages/layers/src/links.ts`; a site picks them with an
+optional `links: [...]` in `site.config.ts` (default: all). State agency names and regulation URLs
+live in `packages/layers/src/state-agencies.json` (`"verified": false` = URL not checked yet),
+which also feeds the `hunting_rules` layer. Add only URL patterns you have checked work.
+
 **To add a site:** copy `sites/hunting` to `sites/<new-name>`, edit `site.config.ts` (name, colors,
 layers, default view) and replace `public/logo.svg`. Then `npm run dev -- <new-name>`.
 Colors must keep white header text readable (WCAG AA contrast, 4.5:1).

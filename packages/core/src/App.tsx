@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { LAYERS } from "@wildlife/layers";
+import { LAYERS, linksFor } from "@wildlife/layers";
 import type { CountyProps, SiteConfig } from "./types";
 import { MapView, type MapHandle } from "./MapView";
 import { CountyPanel, type PanelPin } from "./CountyPanel";
@@ -85,6 +85,7 @@ export function App({ site }: { site: SiteConfig }) {
 
   // Layers this site shows that also exist in the registry.
   const layerIds = useMemo(() => site.layers.filter((id) => id in LAYERS), [site.layers]);
+  const links = useMemo(() => linksFor(site.links), [site.links]);
   const { manifest, manifestError, data, errors, ensure } = useLayerData(layerIds);
 
   const published = useMemo(() => layerIds.filter((id) => manifest?.layers[id]), [layerIds, manifest]);
@@ -367,6 +368,7 @@ export function App({ site }: { site: SiteConfig }) {
               layerErrors={errors}
               activeId={activeId}
               scheme={scheme}
+              links={links}
               onClose={close}
             />
           )}

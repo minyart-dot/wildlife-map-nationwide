@@ -1,0 +1,309 @@
+{
+  "AK": {
+    "agency": "Alaska Department of Fish and Game",
+    "home": "https://www.adfg.alaska.gov/",
+    "regulations": "https://www.adfg.alaska.gov/index.cfm?adfg=wildliferegulations.main",
+    "verified": false
+  },
+  "AL": {
+    "agency": "Alabama Department of Conservation and Natural Resources",
+    "home": "https://www.outdooralabama.com/",
+    "regulations": "https://www.outdooralabama.com/hunting",
+    "verified": false
+  },
+  "AR": {
+    "agency": "Arkansas Game and Fish Commission",
+    "home": "https://www.agfc.com/",
+    "regulations": "https://www.agfc.com/hunting/",
+    "verified": false
+  },
+  "AZ": {
+    "agency": "Arizona Game and Fish Department",
+    "home": "https://www.azgfd.com/",
+    "regulations": "https://www.azgfd.com/hunting/regulations/",
+    "verified": false
+  },
+  "CA": {
+    "agency": "California Department of Fish and Wildlife",
+    "home": "https://wildlife.ca.gov/",
+    "regulations": "https://wildlife.ca.gov/Regulations",
+    "verified": "2026-11-27"
+  },
+  "CO": {
+    "agency": "Colorado Parks and Wildlife",
+    "home": "https://cpw.state.co.us/",
+    "regulations": "https://cpw.state.co.us/hunting",
+    "verified": false
+  },
+  "CT": {
+    "agency": "Connecticut Department of Energy and Environmental Protection",
+    "home": "https://portal.ct.gov/deep",
+    "regulations": "https://portal.ct.gov/deep/hunting/hunting-and-trapping-guide",
+    "verified": false
+  },
+  "DC": {
+    "agency": "District of Columbia Department of Energy and Environment",
+    "home": "https://doee.dc.gov/",
+    "verified": false,
+    "note": "No hunting regulations page listed, so DC is left out of the hunting rules layer."
+  },
+  "DE": {
+    "agency": "Delaware Division of Fish and Wildlife",
+    "home": "https://dnrec.delaware.gov/fish-wildlife/",
+    "regulations": "https://dnrec.delaware.gov/fish-wildlife/hunting/",
+    "verified": false
+  },
+  "FL": {
+    "agency": "Florida Fish and Wildlife Conservation Commission",
+    "home": "https://myfwc.com/",
+    "regulations": "https://myfwc.com/hunting/regulations/",
+    "verified": "2026-11-27"
+  },
+  "GA": {
+    "agency": "Georgia Department of Natural Resources, Wildlife Resources Division",
+    "home": "https://georgiawildlife.com/",
+    "regulations": "https://georgiawildlife.com/hunting/regulations",
+    "verified": false
+  },
+  "HI": {
+    "agency": "Hawaii Department of Land and Natural Resources, Division of Forestry and Wildlife",
+    "home": "https://dlnr.hawaii.gov/dofaw/",
+    "regulations": "https://dlnr.hawaii.gov/recreation/hunting/",
+    "verified": false
+  },
+  "IA": {
+    "agency": "Iowa Department of Natural Resources",
+    "home": "https://www.iowadnr.gov/",
+    "regulations": "https://www.iowadnr.gov/hunting",
+    "verified": false
+  },
+  "ID": {
+    "agency": "Idaho Department of Fish and Game",
+    "home": "https://idfg.idaho.gov/",
+    "regulations": "https://idfg.idaho.gov/rules/hunting",
+    "verified": false
+  },
+  "IL": {
+    "agency": "Illinois Department of Natural Resources",
+    "home": "https://dnr.illinois.gov/",
+    "regulations": "https://dnr.illinois.gov/hunting.html",
+    "verified": false
+  },
+  "IN": {
+    "agency": "Indiana Department of Natural Resources, Division of Fish and Wildlife",
+    "home": "https://www.in.gov/dnr/fish-and-wildlife/",
+    "regulations": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/",
+    "verified": false
+  },
+  "KS": {
+    "agency": "Kansas Department of Wildlife and Parks",
+    "home": "https://ksoutdoors.com/",
+    "regulations": "https://ksoutdoors.com/Hunting",
+    "verified": false
+  },
+  "KY": {
+    "agency": "Kentucky Department of Fish and Wildlife Resources",
+    "home": "https://fw.ky.gov/",
+    "regulations": "https://fw.ky.gov/Hunt/Pages/default.aspx",
+    "verified": false
+  },
+  "LA": {
+    "agency": "Louisiana Department of Wildlife and Fisheries",
+    "home": "https://www.wlf.louisiana.gov/",
+    "regulations": "https://www.wlf.louisiana.gov/page/seasons-and-regulations",
+    "verified": false
+  },
+  "MA": {
+    "agency": "Massachusetts Division of Fisheries and Wildlife (MassWildlife)",
+    "home": "https://www.mass.gov/orgs/division-of-fisheries-and-wildlife",
+    "regulations": "https://www.mass.gov/hunting-regulations",
+    "verified": false
+  },
+  "MD": {
+    "agency": "Maryland Department of Natural Resources, Wildlife and Heritage Service",
+    "home": "https://dnr.maryland.gov/wildlife/",
+    "regulations": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/default.aspx",
+    "verified": false
+  },
+  "ME": {
+    "agency": "Maine Department of Inland Fisheries and Wildlife",
+    "home": "https://www.maine.gov/ifw/",
+    "regulations": "https://www.maine.gov/ifw/hunting-trapping/hunting-laws/",
+    "verified": false
+  },
+  "MI": {
+    "agency": "Michigan Department of Natural Resources",
+    "home": "https://www.michigan.gov/dnr",
+    "regulations": "https://www.michigan.gov/dnr/things-to-do/hunting",
+    "verified": false
+  },
+  "MN": {
+    "agency": "Minnesota Department of Natural Resources",
+    "home": "https://www.dnr.state.mn.us/",
+    "regulations": "https://www.dnr.state.mn.us/regulations/hunting/index.html",
+    "verified": false
+  },
+  "MO": {
+    "agency": "Missouri Department of Conservation",
+    "home": "https://mdc.mo.gov/",
+    "regulations": "https://huntfish.mdc.mo.gov/hunting-trapping/regulations",
+    "verified": "2026-11-27"
+  },
+  "MS": {
+    "agency": "Mississippi Department of Wildlife, Fisheries, and Parks",
+    "home": "https://www.mdwfp.com/",
+    "regulations": "https://www.mdwfp.com/hunting/",
+    "verified": false
+  },
+  "MT": {
+    "agency": "Montana Fish, Wildlife and Parks",
+    "home": "https://fwp.mt.gov/",
+    "regulations": "https://fwp.mt.gov/hunt/regulations",
+    "verified": false
+  },
+  "NC": {
+    "agency": "North Carolina Wildlife Resources Commission",
+    "home": "https://www.ncwildlife.gov/",
+    "regulations": "https://www.ncwildlife.gov/hunting",
+    "verified": false
+  },
+  "ND": {
+    "agency": "North Dakota Game and Fish Department",
+    "home": "https://gf.nd.gov/",
+    "regulations": "https://gf.nd.gov/hunting",
+    "verified": false
+  },
+  "NE": {
+    "agency": "Nebraska Game and Parks Commission",
+    "home": "https://outdoornebraska.gov/",
+    "regulations": "https://outdoornebraska.gov/hunt/",
+    "verified": false
+  },
+  "NH": {
+    "agency": "New Hampshire Fish and Game Department",
+    "home": "https://www.wildlife.nh.gov/",
+    "regulations": "https://www.wildlife.nh.gov/hunting-nh",
+    "verified": false
+  },
+  "NJ": {
+    "agency": "New Jersey Division of Fish and Wildlife",
+    "home": "https://dep.nj.gov/njfw/",
+    "regulations": "https://dep.nj.gov/njfw/hunting/",
+    "verified": false
+  },
+  "NM": {
+    "agency": "New Mexico Department of Game and Fish",
+    "home": "https://www.wildlife.state.nm.us/",
+    "regulations": "https://www.wildlife.state.nm.us/hunting/",
+    "verified": false,
+    "note": "This agency may have been renamed (New Mexico Department of Wildlife) in 2025; confirm the current name and site when verifying."
+  },
+  "NV": {
+    "agency": "Nevada Department of Wildlife",
+    "home": "https://www.ndow.org/",
+    "regulations": "https://www.ndow.org/hunt/",
+    "verified": false
+  },
+  "NY": {
+    "agency": "New York State Department of Environmental Conservation",
+    "home": "https://dec.ny.gov/",
+    "regulations": "https://dec.ny.gov/things-to-do/hunting",
+    "verified": false
+  },
+  "OH": {
+    "agency": "Ohio Department of Natural Resources, Division of Wildlife",
+    "home": "https://ohiodnr.gov/",
+    "regulations": "https://ohiodnr.gov/buy-and-apply/hunting-fishing-boating/hunting-resources",
+    "verified": false
+  },
+  "OK": {
+    "agency": "Oklahoma Department of Wildlife Conservation",
+    "home": "https://www.wildlifedepartment.com/",
+    "regulations": "https://www.wildlifedepartment.com/hunting/regulations",
+    "verified": false
+  },
+  "OR": {
+    "agency": "Oregon Department of Fish and Wildlife",
+    "home": "https://www.dfw.state.or.us/",
+    "regulations": "https://www.dfw.state.or.us/resources/hunting/",
+    "verified": false
+  },
+  "PA": {
+    "agency": "Pennsylvania Game Commission",
+    "home": "https://www.pa.gov/agencies/pgc",
+    "regulations": "https://www.pa.gov/agencies/pgc/hunting-and-trapping",
+    "verified": false
+  },
+  "RI": {
+    "agency": "Rhode Island Department of Environmental Management, Division of Fish and Wildlife",
+    "home": "https://dem.ri.gov/natural-resources-bureau/fish-wildlife",
+    "regulations": "https://dem.ri.gov/natural-resources-bureau/fish-wildlife/hunting-and-trapping",
+    "verified": false
+  },
+  "SC": {
+    "agency": "South Carolina Department of Natural Resources",
+    "home": "https://www.dnr.sc.gov/",
+    "regulations": "https://www.dnr.sc.gov/hunting.html",
+    "verified": false
+  },
+  "SD": {
+    "agency": "South Dakota Game, Fish and Parks",
+    "home": "https://gfp.sd.gov/",
+    "regulations": "https://gfp.sd.gov/hunting/",
+    "verified": false
+  },
+  "TN": {
+    "agency": "Tennessee Wildlife Resources Agency",
+    "home": "https://www.tn.gov/twra.html",
+    "regulations": "https://www.tn.gov/twra/hunting.html",
+    "verified": false
+  },
+  "TX": {
+    "agency": "Texas Parks and Wildlife Department",
+    "home": "https://tpwd.texas.gov/",
+    "regulations": "https://tpwd.texas.gov/regulations/outdoor-annual/",
+    "verified": "2026-11-27"
+  },
+  "UT": {
+    "agency": "Utah Division of Wildlife Resources",
+    "home": "https://wildlife.utah.gov/",
+    "regulations": "https://wildlife.utah.gov/guidebooks.html",
+    "verified": false
+  },
+  "VA": {
+    "agency": "Virginia Department of Wildlife Resources",
+    "home": "https://dwr.virginia.gov/",
+    "regulations": "https://dwr.virginia.gov/hunting/regulations/",
+    "verified": false
+  },
+  "VT": {
+    "agency": "Vermont Fish and Wildlife Department",
+    "home": "https://vtfishandwildlife.com/",
+    "regulations": "https://vtfishandwildlife.com/hunt",
+    "verified": false
+  },
+  "WA": {
+    "agency": "Washington Department of Fish and Wildlife",
+    "home": "https://wdfw.wa.gov/",
+    "regulations": "https://wdfw.wa.gov/hunting/regulations",
+    "verified": false
+  },
+  "WI": {
+    "agency": "Wisconsin Department of Natural Resources",
+    "home": "https://dnr.wisconsin.gov/",
+    "regulations": "https://dnr.wisconsin.gov/topic/hunt/regs",
+    "verified": false
+  },
+  "WV": {
+    "agency": "West Virginia Division of Natural Resources",
+    "home": "https://wvdnr.gov/",
+    "regulations": "https://wvdnr.gov/hunting/",
+    "verified": false
+  },
+  "WY": {
+    "agency": "Wyoming Game and Fish Department",
+    "home": "https://wgfd.wyo.gov/",
+    "regulations": "https://wgfd.wyo.gov/regulations",
+    "verified": false
+  }
+}
