@@ -10,8 +10,8 @@ export interface UrlState {
   county?: string;
 }
 
-export function readUrl(): UrlState {
-  const p = new URLSearchParams(location.search);
+export function readUrl(search: string = location.search): UrlState {
+  const p = new URLSearchParams(search);
   const num = (k: string) => {
     const raw = p.get(k)?.trim();
     const v = Number(raw);

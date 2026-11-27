@@ -1,0 +1,37 @@
+/* Swatches (with the map's pattern cues) and confidence badges. Shared by the map (imported from
+   styles.css) and the lightweight embed card and printable report, so they all look the same.
+   Dark mode follows prefers-color-scheme; a page can force a theme with
+   <html data-theme="light|dark"> (the embed's ?theme=). */
+.wm-swatch {
+  --wm-ink: rgba(20, 24, 28, 0.65);
+  --wm-dot: rgba(20, 24, 28, 0.8);
+  flex: none; display: inline-block; width: 20px; height: 14px; border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.25); vertical-align: middle;
+}
+.wm-swatch-nodata { background: var(--wm-panel); border-style: dashed; }
+.wm-swatch-light { opacity: 0.55; }
+.wm-pat-hatch { background-image: repeating-linear-gradient(135deg, var(--wm-ink) 0 1.5px, transparent 1.5px 5px); }
+.wm-pat-cross {
+  background-image:
+    repeating-linear-gradient(45deg, var(--wm-ink) 0 1.5px, transparent 1.5px 5px),
+    repeating-linear-gradient(135deg, var(--wm-ink) 0 1.5px, transparent 1.5px 5px);
+}
+.wm-pat-dots { background-image: radial-gradient(var(--wm-dot) 1px, transparent 1.3px); background-size: 4px 4px; }
+
+.wm-badge {
+  font-size: 0.72rem; font-weight: 650; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap;
+}
+.wm-badge-official { color: #1a6b3c; }
+.wm-badge-regional { color: #7a4d00; border-style: dashed; }
+.wm-badge-state { color: #5a4a8a; border-style: dotted; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .wm-swatch { --wm-ink: rgba(255, 255, 255, 0.7); --wm-dot: rgba(255, 255, 255, 0.85); border-color: rgba(255, 255, 255, 0.3); }
+  :root:not([data-theme="light"]) .wm-badge-official { color: #7fd8a4; }
+  :root:not([data-theme="light"]) .wm-badge-regional { color: #f0c26b; }
+  :root:not([data-theme="light"]) .wm-badge-state { color: #c3b4f0; }
+}
+:root[data-theme="dark"] .wm-swatch { --wm-ink: rgba(255, 255, 255, 0.7); --wm-dot: rgba(255, 255, 255, 0.85); border-color: rgba(255, 255, 255, 0.3); }
+:root[data-theme="dark"] .wm-badge-official { color: #7fd8a4; }
+:root[data-theme="dark"] .wm-badge-regional { color: #f0c26b; }
+:root[data-theme="dark"] .wm-badge-state { color: #c3b4f0; }

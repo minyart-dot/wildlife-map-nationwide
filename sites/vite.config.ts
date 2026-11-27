@@ -69,7 +69,13 @@ export default defineConfig({
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
       // The map, plus the static data-review page (see _template/admin.ts).
-      input: { main: join(here, "_template", "index.html"), admin: join(here, "_template", "admin.html") },
+      input: {
+        main: join(here, "_template", "index.html"),
+        admin: join(here, "_template", "admin.html"),
+        // Lightweight pages without the map or React: embeddable county card + printable report.
+        embed: join(here, "_template", "embed.html"),
+        report: join(here, "_template", "report.html"),
+      },
       output: { manualChunks: { maplibre: ["maplibre-gl"] } },
     },
   },

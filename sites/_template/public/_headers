@@ -31,6 +31,20 @@
   Cache-Control: no-cache
   X-Robots-Tag: noindex
 
+# Embeddable county card: other sites put it in an <iframe>, so it must stay frameable.
+# Never add X-Frame-Options or a CSP frame-ancestors rule that applies to it. If other pages ever
+# get frame restrictions, add them per path (not under /*), or detach them here with "! Header".
+# Pages serves /embed.html at /embed too, so both paths are listed.
+/embed.html
+  X-Robots-Tag: noindex
+/embed
+  X-Robots-Tag: noindex
+# Printable report: one page per county or pin, not worth indexing (the map is).
+/report.html
+  X-Robots-Tag: noindex
+/report
+  X-Robots-Tag: noindex
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

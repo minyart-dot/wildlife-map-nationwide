@@ -151,6 +151,41 @@ In `packages/layers/src/products.json`, add up to **3** products under a layer i
 - Schemas for editor autocomplete: `packages/core/src/commerce/sponsors.schema.json` and
   `products.schema.json`. The tests in `packages/core/src/commerce/` are the real check.
 
+## Embed a county card / print a report
+
+Every site also has two small static pages (no map library, ~18–22 KB of gzipped JS):
+
+**Embeddable county card** (`/embed.html`). Anyone can put a county's statuses on their own site
+(an extension office, a county newspaper, a feed store). Tap a county on the map, then **Embed**
+to copy the code, or write it by hand:
+
+```html
+<iframe src="https://<your-site>/embed.html?county=48029" width="360" height="420"
+        loading="lazy" title="County risk card" style="border:0;max-width:100%"></iframe>
+```
+
+| Parameter | Meaning |
+|---|---|
+| `county=48029` | 5-digit county FIPS |
+| `lat=29.42&lon=-98.49` | a point instead; the county is found from the boundary tiles in the browser |
+| `layers=feral_hogs,drought` | optional: which of the site's layers to show (default: all of them) |
+| `theme=light` / `dark` / `auto` | optional: colors (default `auto` follows the visitor's device) |
+
+The card shows the county and state, then one row per layer: the same color swatch and pattern as
+the map legend, the status, its confidence (Official / Regional / Statewide), the "as of" date
+("No data" when no source covers the county), a **View on map** link and the data credit.
+`/embed.html` must stay frameable: never add `X-Frame-Options` or `frame-ancestors` for it (see
+`sites/_template/public/_headers`).
+
+**Printable report** (`/report.html?county=48029`, or `?lat=&lon=&label=` for a pin). Opened by
+**Print report** in the details panel. One US Letter page with every layer's status, confidence,
+note, source title and full URL, dates, the Links list with URLs, the disclaimer and the data
+credit. **Print / Save as PDF** uses the browser's own print dialog. It prints in black and white
+(statuses are words, confidence is a word, swatches keep their patterns).
+
+Both pages only fetch static files from the same site (the manifest, the layer files, the county
+index or one boundary tile), so embeds on other sites cost nothing extra.
+
 ## Deploy to Cloudflare Pages (free)
 
 You need a free Cloudflare account. You never need to give anyone your password or an API key.
