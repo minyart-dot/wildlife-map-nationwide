@@ -1,0 +1,13 @@
+{
+  "snapshots": [
+    {
+      "file": "2025-08-19.json.gz",
+      "date": "2025-08-19",
+      "url": "https://data.cdc.gov/resource/x5j9-wybp.csv + https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+      "sha256": "470662f514f968eff53dff3d5de8eaba0e9d7bbd248fd0b55e1d34a28c2d40a5",
+      "bytes": 152003,
+      "retrieved": "2026-11-27",
+      "cdcUpdated": "2025-08-19"
+    }
+  ]
+}
