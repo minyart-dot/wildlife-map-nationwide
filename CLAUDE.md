@@ -94,14 +94,16 @@ owner**.
 /packages/layers   layer registry: src/<id>/config.ts per layer, listed in src/index.ts
 /pipeline          layers/<id>.mjs build scripts, lib/ (county crosswalk, validate, write), test/
 /data              generated: <id>.<hash>.json per layer + manifest.json (commit these)
-/sites/<name>      site.config.ts (name, theme, layers, default view) + Vite entry
+/sites             _template/ (shared index.html, main.tsx, public/_headers), vite.config.ts (one config,
+                   SITE env picks the site), <name>/site.config.ts (+ optional <name>/public/ for logo)
 /tiles             build.sh + tiles.json: Census 1:500k -> PMTiles + find-a-place index (Gazetteer);
                    built in Actions, published as a GitHub Release, never committed
 /scripts           build helpers: fetch-tiles.mjs (download + split geo assets), copy-data.mjs
 ```
 
 - **Stack:** TypeScript, Vite, React 18, MapLibre GL 4, `pmtiles`. npm workspaces. Node 22 (`.nvmrc`).
-- **Commands:** `npm run dev` (default site), `npm run build`, `npm run typecheck`, `npm test`
+- **Commands:** `npm run dev [-- <site>]`, `npm run build [-- <site>]`, `npm run build:all`,
+  `npm run preview [-- <site>]` (all via `scripts/site.mjs`), `npm run typecheck`, `npm test`
   (pipeline tests), `npm run pipeline` (rebuild `/data`; CI fails if `/data` is out of date).
   For a local build without the release asset: `TILES_LOCAL=/path/to/file.pmtiles npm run build`.
 - **Counties are keyed by 5-digit FIPS strings** (Census GEOID, e.g. `"48029"`). Never numbers
@@ -141,13 +143,18 @@ owner**.
 - **Accessibility:** WCAG AA contrast, keyboard-navigable controls, patterns not just color.
 - **Performance:** initial load < 2 s on 4G; lazy-load layer JSON; keep the main bundle lean.
 - **Dark mode** follows `prefers-color-scheme`.
-- **Multi-site:** sites differ only by `site.config.ts` (and assets). No site-specific code in core.
+- **Multi-site:** sites differ only by `site.config.ts` (and assets in `sites/<name>/public/`). No
+  site-specific code anywhere. A site may list layers that aren't built yet; they stay hidden
+  until they exist (the build prints which). Sites: `default` (all layers), `hunting`, `ranch`.
+  Names, colors and logos are placeholders until the owner decides.
 
 ## 4. Deploy
 
-Cloudflare Pages, Git-connected to this repo (no API tokens anywhere):
-- Build command: `npm run build` · Output directory: `sites/default/dist` · Env: `NODE_VERSION=22`
-- The build downloads the boundary tiles from the GitHub Release named in `tiles/tiles.json`.
+Cloudflare Pages, Git-connected to this repo (no API tokens anywhere). One Pages project per site,
+all from the same repo:
+- Build command: `npm run build -- <site>` · Output directory: `sites/<site>/dist` · Env: `NODE_VERSION=22`
+- The build downloads the boundary tiles + search index from the GitHub Release named in
+  `tiles/tiles.json`.
 
 ## 5. Phase status
 
@@ -156,7 +163,7 @@ Cloudflare Pages, Git-connected to this repo (no API tokens anywhere):
 3. Port all seed layers from `wildlife-map-prototype.html` (needs that file in the repo)
 4. Find a place (dropdowns, ZIP/town search, my location, pins, share links) — **built** (done before Phase 3, which waits for the prototype file)
 5. Pipeline automation (fire ant, CWD, drought, screwworm) + refresh PRs + admin diff page
-6. Multi-site (hunting + ranch)
+6. Multi-site (hunting + ranch) — **built** (placeholder names/colors/logos)
 7. Links → real layers (ECOS, PAD-US, wildfire risk, hunting rules)
 
 Stop after each phase: demo, cost-gate answers, and what's left.

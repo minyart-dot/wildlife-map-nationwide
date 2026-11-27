@@ -25,13 +25,30 @@ drop pin, saved pins, share links). Phase 3 (all prototype layers) waits for the
 
 ```bash
 npm install
-npm run dev          # http://localhost:5173
+npm run dev          # default site at http://localhost:5173  (npm run dev -- hunting  for another site)
 npm test             # pipeline tests
 npm run pipeline     # rebuild /data from pipeline/layers/*.mjs
 ```
 
-The first run downloads the boundary tile file from this repo's GitHub Releases. To use a local
-file instead: `TILES_LOCAL=/path/to/boundaries.pmtiles npm run build`.
+The first run downloads the boundary tiles and search index from this repo's GitHub Releases
+(cached in `.geo-cache/`). Offline: `TILES_LOCAL=/path/to/file.pmtiles GEO_LOCAL_DIR=tiles/fixtures npm run build`.
+
+## Sites
+
+Every site is built from the same code and data; a site is just a config file.
+
+| Site | Folder | Layers |
+|---|---|---|
+| Wildlife Map | `sites/default` | everything |
+| Wildlife Map (Hunting) | `sites/hunting` | bears, lions, feral hogs, rattlesnakes, CWD, public land, hunting rules |
+| Wildlife Map (Ranch) | `sites/ranch` | feral hogs, screwworm, fire ants, Africanized bees, drought, wildfire |
+
+Layers that aren't built yet are listed in the configs and stay hidden until they exist.
+Names, colors and logos are placeholders.
+
+**To add a site:** copy `sites/hunting` to `sites/<new-name>`, edit `site.config.ts` (name, colors,
+layers, default view) and replace `public/logo.svg`. Then `npm run dev -- <new-name>`.
+Colors must keep white header text readable (WCAG AA contrast, 4.5:1).
 
 ## Deploy to Cloudflare Pages (free)
 
@@ -43,13 +60,15 @@ You need a free Cloudflare account. You never need to give anyone your password 
    it runs automatically when `tiles/` changes) and that a release named `tiles-2024-v1` exists
    under **Releases**.
 3. In the Cloudflare dashboard, open **Workers & Pages → Create → Pages → Connect to Git**.
+   You'll do steps 3–6 once per site (e.g. a project named `wildlife-hunting` and one named
+   `wildlife-ranch`), all pointing at this same repository.
 4. Click **Connect GitHub**, sign in to GitHub, and allow Cloudflare access to the
    `wildlife-map-nationwide` repository only.
 5. Pick the repository, then set:
    - **Production branch:** `main` (or the working branch, to preview before merging)
    - **Framework preset:** None
-   - **Build command:** `npm run build`
-   - **Build output directory:** `sites/default/dist`
+   - **Build command:** `npm run build -- hunting` (or `ranch`, or `default`)
+   - **Build output directory:** `sites/hunting/dist` (match the site name)
    - **Environment variable:** `NODE_VERSION` = `22`
 6. Click **Save and Deploy**. After a minute or two the site is live at
    `https://<project-name>.pages.dev`. Every push to the production branch redeploys it.
@@ -65,7 +84,7 @@ stay free (see `CLAUDE.md`).
 | `packages/layers` | Layer registry: one small `config.ts` per layer |
 | `pipeline` | Scripts that build each layer into `/data`, with county name → FIPS matching and checks |
 | `data` | Generated layer JSON + `manifest.json` |
-| `sites/<name>` | Per-site config: name, colors, layers, default view |
+| `sites` | Shared app template + one folder per site (`site.config.ts`, optional `public/logo.svg`) |
 | `tiles` | Builds the Census boundary PMTiles and the find-a-place index (in GitHub Actions) |
 
 ## Adding a new layer (about 30 minutes)

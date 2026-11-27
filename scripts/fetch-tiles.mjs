@@ -1,16 +1,16 @@
 #!/usr/bin/env node
 // Download the geo assets built by .github/workflows/tiles.yml (GitHub Release) and place them in
-// <site>/public/tiles/ as static files for Cloudflare Pages:
+// <publicDir>/tiles/ as static files for Cloudflare Pages:
 //
-//   public/tiles/boundaries-<version>.pmtiles          county/state boundaries (range requests)
-//   public/tiles/geo-<version>/counties.json            states + counties with bounding boxes
-//   public/tiles/geo-<version>/places/<a-z|0>.json      towns, split by first letter of the name
-//   public/tiles/geo-<version>/zips/<00-99>.json        ZIP points, split by first two digits
+//   tiles/boundaries-<version>.pmtiles          county/state boundaries (range requests)
+//   tiles/geo-<version>/counties.json            states + counties with bounding boxes
+//   tiles/geo-<version>/places/<a-z|0>.json      towns, split by first letter of the name
+//   tiles/geo-<version>/zips/<00-99>.json        ZIP points, split by first two digits
 //
 // Search files are split so a search only downloads one small chunk.
 // The version is in every path, so all of it can be cached for a year.
 //
-// Usage: node scripts/fetch-tiles.mjs <siteDir>
+// Usage: node scripts/fetch-tiles.mjs <publicDir>   (downloads are cached in <repo>/.geo-cache/)
 // Offline/CI: TILES_LOCAL=<file.pmtiles> and GEO_LOCAL_DIR=<dir with the index files>.
 import { copyFileSync, createWriteStream, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -20,11 +20,11 @@ import { pipeline } from "node:stream/promises";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const conf = JSON.parse(readFileSync(join(here, "..", "tiles", "tiles.json"), "utf8"));
-const siteDir = resolve(process.argv[2] ?? ".");
+const publicDir = resolve(process.argv[2] ?? ".");
 // Local paths in env vars are relative to where `npm` was run (npm runs this script from the site folder).
 const fromCwd = (p) => (p ? resolve(process.env.INIT_CWD ?? process.cwd(), p) : undefined);
-const cache = join(siteDir, ".geo-cache", conf.version);
-const pub = join(siteDir, "public", "tiles");
+const cache = join(here, "..", ".geo-cache", conf.version);
+const pub = join(publicDir, "tiles");
 mkdirSync(cache, { recursive: true });
 mkdirSync(pub, { recursive: true });
 

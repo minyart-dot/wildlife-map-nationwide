@@ -26,7 +26,7 @@ jobs:
         run: |
           npm run pipeline
           git diff --exit-code -- data/ || (echo "::error::data/ is out of date. Run 'npm run pipeline' and commit the result." && exit 1)
-      - name: Build site
+      - name: Build every site
         run: |
           printf 'stand-in' > /tmp/stand-in.pmtiles
-          TILES_LOCAL=/tmp/stand-in.pmtiles GEO_LOCAL_DIR=tiles/fixtures npm run build
+          TILES_LOCAL=/tmp/stand-in.pmtiles GEO_LOCAL_DIR=tiles/fixtures npm run build:all

@@ -166,3 +166,5 @@ sites/*/public/tiles/
 pipeline/last-run.json
 sites/*/public/data/
 sites/*/.geo-cache/
+sites/*/.public/
+.geo-cache/

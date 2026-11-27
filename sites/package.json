@@ -1,0 +1,17 @@
+{
+  "name": "@wildlife/sites",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build tooling for every site. Each site is just sites/<name>/site.config.ts (+ optional public/).",
+  "dependencies": {
+    "@wildlife/core": "0.1.0",
+    "@wildlife/layers": "0.1.0",
+    "react": "~18.3.1",
+    "react-dom": "~18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "~4.3.4",
+    "vite": "~5.4.11"
+  }
+}

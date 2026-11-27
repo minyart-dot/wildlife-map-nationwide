@@ -273,6 +273,7 @@ export function App({ site }: { site: SiteConfig }) {
   return (
     <div className="wm-app">
       <header className="wm-topbar">
+        {site.theme.logo && <img className="wm-logo" src={site.theme.logo} alt="" width={28} height={28} />}
         <h1>{site.name}</h1>
       </header>
       <div className="wm-mobilebar">
