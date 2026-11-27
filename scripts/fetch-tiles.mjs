@@ -21,6 +21,8 @@ import { pipeline } from "node:stream/promises";
 const here = dirname(fileURLToPath(import.meta.url));
 const conf = JSON.parse(readFileSync(join(here, "..", "tiles", "tiles.json"), "utf8"));
 const siteDir = resolve(process.argv[2] ?? ".");
+// Local paths in env vars are relative to where `npm` was run (npm runs this script from the site folder).
+const fromCwd = (p) => (p ? resolve(process.env.INIT_CWD ?? process.cwd(), p) : undefined);
 const cache = join(siteDir, ".geo-cache", conf.version);
 const pub = join(siteDir, "public", "tiles");
 mkdirSync(cache, { recursive: true });
@@ -53,7 +55,7 @@ for (const f of readdirSync(pub)) {
 }
 
 // 1. Boundaries
-const tiles = await obtain(conf.file, process.env.TILES_LOCAL);
+const tiles = await obtain(conf.file, fromCwd(process.env.TILES_LOCAL));
 const size = statSync(tiles).size;
 if (size > conf.maxBytes) {
   console.error(`${conf.file} is ${size} bytes, over the Cloudflare Pages per-file limit (${conf.maxBytes}).`);
@@ -62,7 +64,7 @@ if (size > conf.maxBytes) {
 copyFileSync(tiles, join(pub, conf.file));
 
 // 2. Find-a-place index, split into chunks
-const local = (f) => (process.env.GEO_LOCAL_DIR ? join(process.env.GEO_LOCAL_DIR, f) : undefined);
+const local = (f) => (process.env.GEO_LOCAL_DIR ? join(fromCwd(process.env.GEO_LOCAL_DIR), f) : undefined);
 const geo = join(pub, `geo-${conf.version}`);
 rmSync(geo, { recursive: true, force: true });
 mkdirSync(join(geo, "places"), { recursive: true });
