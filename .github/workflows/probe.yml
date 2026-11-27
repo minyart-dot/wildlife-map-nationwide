@@ -1,4 +1,4 @@
-# TEMPORARY (Phase 7 development): checks link patterns and data sources. Delete when Phase 7 is done.
+# TEMPORARY (Phase 7 development). Delete when Phase 7 is done.
 name: Probe data sources
 on:
   workflow_dispatch:
@@ -9,7 +9,16 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
       - run: bash .github/probe/probe.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshots
+          path: /tmp/out
+          retention-days: 3
