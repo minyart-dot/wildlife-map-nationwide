@@ -1,0 +1,14 @@
+.wm-lic { margin-top: 14px; border: 1px solid var(--wm-border); border-radius: 10px; padding: 10px 12px; }
+.wm-lic-title { margin: 0; font-size: 0.95rem; }
+.wm-lic-year { font-weight: 400; color: var(--wm-muted); font-size: 0.85rem; }
+.wm-lic-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; font-size: 0.88rem; }
+.wm-lic-list strong { display: block; }
+.wm-lic-detail { color: var(--wm-fg); }
+.wm-lic-detail a, .wm-lic-note a { color: var(--wm-accent); }
+.wm-lic-more { margin-top: 8px; font-size: 0.88rem; }
+.wm-lic-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--wm-accent); }
+.wm-lic-more summary:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
+.wm-lic-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.wm-lic-actions .wm-textbtn { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--wm-fg); }
+.wm-lic-buy { border-color: var(--wm-accent) !important; }
+.wm-lic-note { margin: 8px 0 0; font-size: 0.78rem; color: var(--wm-muted); }

@@ -15,6 +15,7 @@ export { LINKS, STATE_AGENCIES, linksFor, type LinkCounty, type LinkDef, type St
 
 // "Helpful products" (affiliate links) per layer, shared by every site. Loaded lazily as its own
 // small chunk so it never weighs on the main bundle. Shape: packages/core/src/commerce/products.ts.
+export { loadLicenses, type StateLicenses, type LicenseNeed, type SourcedFact } from "./licenses";
 export const loadProducts = (): Promise<unknown> => import("./products.json").then((m) => m.default);
 
 export const LAYERS: Record<string, LayerConfig> = {

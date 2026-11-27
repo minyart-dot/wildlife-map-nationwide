@@ -427,6 +427,7 @@ export function App({ site }: { site: SiteConfig }) {
               activeId={activeId}
               scheme={scheme}
               links={links}
+              showLicenses={site.licenses !== false}
               onClose={close}
             />
           )}

@@ -7,6 +7,7 @@ import { CONFIDENCE_LABEL, formatDate, type LayerFile, type Manifest } from "./l
 import { Swatch } from "./layers/Swatch";
 import type { Scheme } from "./layers/paint";
 import { SponsorSlot } from "./commerce/SponsorSlot";
+import { LicenseCard } from "./licenses/LicenseCard";
 import { HelpfulProducts } from "./commerce/HelpfulProducts";
 import { EmbedAction, ReportLink } from "./card/PanelActions";
 
@@ -35,6 +36,8 @@ export interface CountyPanelProps {
   scheme: Scheme;
   /** Outside links this site shows (from the links registry), in display order. */
   links: LinkDef[];
+  /** Show the state licence card (site.licenses !== false). */
+  showLicenses?: boolean;
   onClose: () => void;
 }
 
@@ -133,7 +136,7 @@ function LayerRow({ id, county, manifest, data, error, active, scheme }: {
 
 /** Details panel: bottom sheet on phones, side panel on desktop. One row per layer the site shows. */
 export function CountyPanel(props: CountyPanelProps) {
-  const { county, pin, pinSaved, onSavePin, onClearPin, onShare, message, layerIds, manifest, layerData, layerErrors, activeId, scheme, links, onClose } = props;
+  const { county, pin, pinSaved, onSavePin, onClearPin, onShare, message, layerIds, manifest, layerData, layerErrors, activeId, scheme, links, onClose, showLicenses = true } = props;
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
@@ -205,6 +208,7 @@ export function CountyPanel(props: CountyPanelProps) {
       ) : (
         <p className="wm-panel-note">This site has no layers turned on.</p>
       )}
+      {county && showLicenses && <LicenseCard st={county.st} stateName={county.state} />}
       {county && <SponsorSlot county={county} activeId={activeId} />}
       {county && <CountyLinks county={county} links={links} />}
     </aside>

@@ -31,6 +31,8 @@ export interface SiteConfig {
    */
   links?: string[];
   disclaimer: string;
+  /** Show the state's hunting and fishing licence basics in the county panel (default true). */
+  licenses?: boolean;
 }
 
 /** Properties carried by each county feature in the boundary tiles (see tiles/build.sh). */
