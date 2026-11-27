@@ -2,6 +2,7 @@
 // (plus pipeline/layers/<id>.mjs, which writes the data). See README "Adding a new layer".
 import type { LayerConfig } from "./types";
 import drought from "./drought/config";
+import endangered from "./endangered/config";
 import feral_hogs from "./feral_hogs/config";
 import hunting_rules from "./hunting_rules/config";
 import screwworm from "./screwworm/config";
@@ -13,6 +14,7 @@ export { LINKS, STATE_AGENCIES, linksFor, type LinkCounty, type LinkDef, type St
 
 export const LAYERS: Record<string, LayerConfig> = {
   [drought.id]: drought,
+  [endangered.id]: endangered,
   [feral_hogs.id]: feral_hogs,
   [hunting_rules.id]: hunting_rules,
   [screwworm.id]: screwworm,
