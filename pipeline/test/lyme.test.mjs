@@ -37,7 +37,12 @@ test("counties without a published count are left out (No data), never zero", ()
 
 test("old Connecticut counties are skipped with a note; unknown FIPS throws; too few counties throws", () => {
   const l = buildFrom(snap({ ...many, "09001": { 2022: { Confirmed: 9 } } }), "2026-11-27");
-  assert.match(l.coverageNote, /Connecticut/);
+  assert.match(l.coverageNote, /Connecticut uses 2023 only/);
   assert.throws(() => buildFrom(snap({ ...many, "99999": { 2022: { Confirmed: 1 } } }), "x"), /not in the Census reference/);
   assert.throws(() => buildFrom(snap({ "42001": { 2022: { Confirmed: 1 } } }), "x"), /refusing/);
+});
+
+test("Connecticut planning regions average over the years they appear in", () => {
+  const l = buildFrom(snap({ ...many, "09110": { 2023: { Probable: 500 } }, "09001": { 2022: { Probable: 400 } } }), "2026-11-27");
+  assert.match(l.counties["09110"].note, /^500 per 100,000 a year · 500 cases\/yr on average in 2023 \(all reported as probable/);
 });

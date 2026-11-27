@@ -73,16 +73,24 @@ export function buildFrom(snap, retrieved) {
     }
     const pop = snap.population[fips];
     if (!pop) throw new Error(`No population for ${fips}`);
+    // Connecticut's planning regions only exist from 2023 (CDC used the old counties for 2022),
+    // so average them over the years they appear in; everywhere else use every year (a missing
+    // year means a suppressed small count, which is closer to 0 than to the other year's count).
+    const years = /^091/.test(fips) ? snap.years.filter((y) => byYear[y]) : snap.years;
     const total = (y) => Object.values(byYear[y] ?? {}).reduce((a, b) => a + b, 0);
-    const confirmed = snap.years.reduce((a, y) => a + (byYear[y]?.Confirmed ?? 0), 0);
-    const all = snap.years.reduce((a, y) => a + total(y), 0);
-    const avgCases = all / snap.years.length;
-    const avgPop = snap.years.reduce((a, y) => a + (pop[y] || 0), 0) / snap.years.length;
+    const confirmed = years.reduce((a, y) => a + (byYear[y]?.Confirmed ?? 0), 0);
+    const all = years.reduce((a, y) => a + total(y), 0);
+    const avgCases = all / years.length;
+    const avgPop = years.reduce((a, y) => a + (pop[y] || 0), 0) / years.length;
     if (!(avgPop > 0)) continue;
     const rate = (avgCases / avgPop) * 100000;
     counties[fips] = {
       code: binFor(rate),
-      note: `${rate >= 10 ? Math.round(rate) : rate.toFixed(1)} per 100,000 a year · ${Math.round(avgCases)} cases/yr on average in ${snap.years.join("–")} (${confirmed} confirmed, ${all - confirmed} probable in total)`,
+      note:
+        `${rate >= 10 ? Math.round(rate) : rate.toFixed(1)} per 100,000 a year · ${Math.round(avgCases)} cases/yr on average in ${years.join("–")}` +
+        (confirmed === 0
+          ? " (all reported as probable, as high-incidence states do since 2022)"
+          : ` (${confirmed} confirmed, ${all - confirmed} probable in total)`),
       confidence: "official",
       source: src,
       updated: snap.updated,
@@ -99,7 +107,7 @@ export function buildFrom(snap, retrieved) {
     description: `Reported Lyme disease cases (confirmed + probable) per 100,000 people per year, ${snap.years.join("–")}, from CDC county public-use data. Counties without a published count show No data.`,
     coverageNote:
       "CDC hides small county counts, and since a 2022 change in the case definition many lower-incidence states report few cases, so a county with No data may still have Lyme. Not comparable with years before 2022." +
-      (skippedCT.length ? " Connecticut shows No data: CDC reports its 8 former counties, which don't match the 9 planning regions used since 2022." : ""),
+      (skippedCT.length ? " Connecticut uses 2023 only: CDC reported its 8 former counties for 2022, which don't match the 9 planning regions." : ""),
     categories: BINS.map(({ code, label, color }) => ({ code, label, color })),
     counties,
     points: [],

@@ -40,6 +40,16 @@
       "points": 0,
       "bytes": 756838
     },
+    "lyme": {
+      "file": "lyme.d602694c.json",
+      "title": "Lyme disease",
+      "group": "Pests and disease",
+      "asOf": "2025-08-19",
+      "refresh": "annual",
+      "counties": 680,
+      "points": 0,
+      "bytes": 150813
+    },
     "screwworm": {
       "file": "screwworm.232a40b0.json",
       "title": "New World screwworm",
