@@ -1,6 +1,6 @@
 // Static find-a-place data: states/counties with bounding boxes, plus towns and ZIP points split
 // into small chunks. Everything is a static file on the same origin; nothing calls a geocoder.
-import { GEO_BASE } from "../config";
+import { geoBase } from "../config";
 import type { CountyProps } from "../types";
 
 export type BBox = [number, number, number, number]; // west, south, east, north
@@ -21,7 +21,7 @@ const cache = new Map<string, Promise<unknown>>();
 function getJson<T>(path: string): Promise<T> {
   let p = cache.get(path) as Promise<T> | undefined;
   if (!p) {
-    p = fetch(new URL(path, GEO_BASE)).then((r) => {
+    p = fetch(new URL(path, geoBase())).then((r) => {
       if (r.status === 404) return null as T; // e.g. no towns start with "x" in a chunk
       if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
       return r.json() as Promise<T>;

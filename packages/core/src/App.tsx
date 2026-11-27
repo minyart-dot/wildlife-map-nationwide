@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { LAYERS, linksFor } from "@wildlife/layers";
 import type { CountyProps, SiteConfig } from "./types";
 import { MapView, type MapHandle } from "./MapView";
@@ -59,6 +59,23 @@ function useLayerData(ids: string[]) {
   return { manifest, manifestError, data, errors, ensure, ids };
 }
 
+/**
+ * Mobile popovers (Find, Legend): move focus into the popover when it opens, so it comes next in
+ * the focus order (it sits after the map in the DOM). When it closes and focus would otherwise be
+ * lost (it was inside the popover, now hidden), return focus to the button that opened it.
+ */
+function usePopoverFocus(open: boolean, pop: RefObject<HTMLElement>, btn: RefObject<HTMLElement>) {
+  const wasOpen = useRef(open);
+  useEffect(() => {
+    if (open && !wasOpen.current) pop.current?.focus();
+    else if (!open && wasOpen.current) {
+      const a = document.activeElement;
+      if (!a || a === document.body || pop.current?.contains(a)) btn.current?.focus();
+    }
+    wasOpen.current = open;
+  }, [open, pop, btn]);
+}
+
 export function App({ site }: { site: SiteConfig }) {
   const scheme = useColorScheme();
   const mapRef = useRef<MapHandle>(null);
@@ -76,12 +93,25 @@ export function App({ site }: { site: SiteConfig }) {
   const panelOpen = Boolean(county || pin);
   const pinRef = useRef(pin);
   pinRef.current = pin;
+  const findBtnRef = useRef<HTMLButtonElement>(null);
+  const legendBtnRef = useRef<HTMLButtonElement>(null);
+  const findPopRef = useRef<HTMLDivElement>(null);
+  const legendPopRef = useRef<HTMLDivElement>(null);
+  const panelHadFocus = useRef(false);
 
   const close = useCallback(() => {
+    // Closing removes the panel; if focus was inside it, hand it back to the map (not <body>).
+    panelHadFocus.current = Boolean(document.activeElement?.closest(".wm-panel"));
     setCounty(null);
     setPin(null);
     setPanelMsg(null);
   }, []);
+  useEffect(() => {
+    if (!panelOpen && panelHadFocus.current) {
+      panelHadFocus.current = false;
+      mapRef.current?.focus();
+    }
+  }, [panelOpen]);
 
   // Layers this site shows that also exist in the registry.
   const layerIds = useMemo(() => site.layers.filter((id) => id in LAYERS), [site.layers]);
@@ -240,6 +270,28 @@ export function App({ site }: { site: SiteConfig }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  usePopoverFocus(findOpen, findPopRef, findBtnRef);
+  usePopoverFocus(legendOpen, legendPopRef, legendBtnRef);
+
+  // Escape closes the innermost thing first: an open popover, then drop-pin mode. Capture phase
+  // so the details panel's own Escape handler doesn't also close the panel underneath.
+  useEffect(() => {
+    if (!findOpen && !legendOpen && !dropMode) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      e.stopPropagation();
+      e.preventDefault(); // keep the search text (a search input clears itself on Escape)
+      if (findOpen || legendOpen) {
+        const btn = findOpen ? findBtnRef.current : legendBtnRef.current;
+        setFindOpen(false);
+        setLegendOpen(false);
+        btn?.focus();
+      } else setDropMode(false);
+    };
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
+  }, [findOpen, legendOpen, dropMode]);
+
   const active = activeId ? data[activeId] ?? null : null;
   const legend = active ? <Legend layer={active} config={LAYERS[active.id]} scheme={scheme} /> : null;
   const picker = (variant: "select" | "list") =>
@@ -279,6 +331,7 @@ export function App({ site }: { site: SiteConfig }) {
       </header>
       <div className="wm-mobilebar">
         <button
+          ref={findBtnRef}
           className="wm-textbtn wm-btn-icon"
           aria-expanded={findOpen}
           aria-controls="wm-find-pop"
@@ -292,6 +345,7 @@ export function App({ site }: { site: SiteConfig }) {
         {picker("select")}
         {legend && (
           <button
+            ref={legendBtnRef}
             className="wm-textbtn"
             aria-expanded={legendOpen}
             aria-controls="wm-legend-pop"
@@ -328,12 +382,12 @@ export function App({ site }: { site: SiteConfig }) {
             onDropPin={onDropPin}
           />
           {/* Stays mounted while hidden so the chosen state and search text survive closing it. */}
-          <div id="wm-find-pop" className="wm-legend-pop wm-find-pop" hidden={!findOpen}>
+          <div id="wm-find-pop" ref={findPopRef} tabIndex={-1} className="wm-legend-pop wm-find-pop" hidden={!findOpen}>
             {find}
           </div>
-          {legendOpen && legend && (
-            <div id="wm-legend-pop" className="wm-legend-pop">
-              {legend}
+          {legend && (
+            <div id="wm-legend-pop" ref={legendPopRef} tabIndex={-1} className="wm-legend-pop" hidden={!legendOpen}>
+              {legendOpen && legend}
             </div>
           )}
           {!basemapOk && (
@@ -350,6 +404,10 @@ export function App({ site }: { site: SiteConfig }) {
             </div>
           )}
           {!panelOpen && !dropMode && <div className="wm-hint">Tap a county for details</div>}
+          {/* Tells screen readers the details panel opened (focus stays where the user is). */}
+          <p className="wm-visually-hidden" aria-live="polite">
+            {panelOpen ? `Showing details for ${[pin && (pin.label || "dropped pin"), county && `${county.full}, ${county.state}`].filter(Boolean).join(", ")}` : ""}
+          </p>
           {panelOpen && (
             <CountyPanel
               county={county}

@@ -13,8 +13,9 @@ export interface UrlState {
 export function readUrl(): UrlState {
   const p = new URLSearchParams(location.search);
   const num = (k: string) => {
-    const v = Number(p.get(k));
-    return p.has(k) && Number.isFinite(v) ? v : undefined;
+    const raw = p.get(k)?.trim();
+    const v = Number(raw);
+    return raw && Number.isFinite(v) ? v : undefined; // "" would be Number("") === 0
   };
   const lat = num("lat"), lon = num("lon");
   const ok = lat !== undefined && lon !== undefined && Math.abs(lat) <= 90 && Math.abs(lon) <= 180;

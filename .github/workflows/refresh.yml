@@ -51,8 +51,12 @@ jobs:
 
       - name: Fetch sources
         id: fetch
+        # One failing source must not block the others: record the status, open PRs for what did
+        # change, then fail the run at the end so GitHub still emails the owner.
         run: |
+          set +e
           node pipeline/fetch.mjs ${{ steps.pick.outputs.layers }} | tee fetch.log
+          echo "status=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
           echo "changed=$(grep '^CHANGED=' fetch.log | cut -d= -f2-)" >> "$GITHUB_OUTPUT"
 
       - name: Rebuild changed layers
@@ -91,3 +95,9 @@ jobs:
               echo "::warning::Could not open the pull request. Enable 'Allow GitHub Actions to create and approve pull requests' (Settings → Actions → General), or open a PR from branch $BRANCH by hand."
             }
           fi
+
+      - name: Report failed sources
+        if: always() && steps.fetch.outputs.status != '0'
+        run: |
+          echo "::error::One or more sources failed to download or parse. See the 'Fetch sources' step log."
+          exit 1
