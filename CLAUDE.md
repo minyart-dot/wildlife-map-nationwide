@@ -104,7 +104,7 @@ owner**.
 - **Stack:** TypeScript, Vite, React 18, MapLibre GL 4, `pmtiles`. npm workspaces. Node 22 (`.nvmrc`).
 - **Commands:** `npm run dev [-- <site>]`, `npm run build [-- <site>]`, `npm run build:all`,
   `npm run preview [-- <site>]` (all via `scripts/site.mjs`), `npm run typecheck`, `npm test`
-  (pipeline tests), `npm run pipeline` (rebuild `/data`; CI fails if `/data` is out of date).
+  (pipeline tests + Vitest for `packages/core`), `npm run pipeline` (rebuild `/data`; CI fails if `/data` is out of date).
   For a local build without the release asset: `TILES_LOCAL=/path/to/file.pmtiles npm run build`.
 - **Counties are keyed by 5-digit FIPS strings** (Census GEOID, e.g. `"48029"`). Never numbers
   (leading zeros). Boundary features carry `fips, name, full, st, state` (see `CountyProps`).
@@ -177,6 +177,9 @@ all from the same repo:
 4. Find a place (dropdowns, ZIP/town search, my location, pins, share links) — **built** (done before Phase 3, which waits for the prototype file)
 5. Pipeline automation + refresh PRs + admin diff page — **built** for drought (USDM) and screwworm (TAHC). Fire ant blocked on a licensing decision; CWD blocked (ScienceBase bot check, needs manual download)
 6. Multi-site (hunting + ranch) — **built** (placeholder names/colors/logos)
-7. Links → real layers (ECOS, PAD-US, wildfire risk, hunting rules)
+7. Links → real layers — **built**: county Links section (`packages/layers/src/links.ts`, verified
+   URL patterns), `wildfire` (USFS WRC, weekly check), `endangered` (USFWS ECOS, monthly),
+   `hunting_rules` (state agency table `packages/layers/src/state-agencies.json`; `verified`
+   date per entry, re-check yearly). PAD-US overlay still a link (ScienceBase bot check + needs R2/domain).
 
 Stop after each phase: demo, cost-gate answers, and what's left.

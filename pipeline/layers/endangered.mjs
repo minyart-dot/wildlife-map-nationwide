@@ -184,7 +184,9 @@ export function countSpecies(rows) {
     const m = byCounty.get(fips);
     const prev = m.get(key);
     if (!prev || (prev.status !== "Endangered" && r.status === "Endangered")) {
-      m.set(key, { name: r.common_name || r.scientific_name, status: r.status });
+      // ECOS uses "[no common name] Beetle" for species without one; the scientific name reads better.
+      const common = /^\[no common name\]/i.test(r.common_name) ? "" : r.common_name;
+      m.set(key, { name: common || r.scientific_name, status: r.status });
     }
   }
   const range = new Map();

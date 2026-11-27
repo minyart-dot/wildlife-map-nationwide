@@ -10,6 +10,16 @@
       "points": 0,
       "bytes": 512765
     },
+    "endangered": {
+      "file": "endangered.6f2a87eb.json",
+      "title": "Endangered & threatened species",
+      "group": "Land, rules and risk",
+      "asOf": "2026-11-27",
+      "refresh": "quarterly",
+      "counties": 3133,
+      "points": 0,
+      "bytes": 661196
+    },
     "feral_hogs": {
       "file": "feral_hogs.55012568.json",
       "title": "Feral hogs",
@@ -39,6 +49,16 @@
       "counties": 254,
       "points": 0,
       "bytes": 63390
+    },
+    "wildfire": {
+      "file": "wildfire.09fbcb96.json",
+      "title": "Wildfire risk to homes",
+      "group": "Land, rules and risk",
+      "asOf": "2026-04-15",
+      "refresh": "annual",
+      "counties": 3143,
+      "points": 0,
+      "bytes": 652642
     }
   }
 }

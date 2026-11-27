@@ -9,7 +9,8 @@ pests and disease, and land and risk. Tap any county to see its details.
 - **Open:** code under MIT ([`LICENSE`](LICENSE)); compiled data under CC BY 4.0
   ([`DATA_LICENSE`](DATA_LICENSE)).
 
-**Status:** Phases 1, 2 and 4: map, layer engine with legend and details panel, the first layer
+**Status:** Phases 1, 2 and 4–7 are built (layers: feral hogs [Texas], drought, screwworm [Texas],
+wildfire risk, endangered species, hunting rules). Earlier summary — Phases 1, 2 and 4: map, layer engine with legend and details panel, the first layer
 (feral hogs, Texas), and find-a-place (town / ZIP / county search, State → County, my location,
 drop pin, saved pins, share links). Phase 3 (all prototype layers) waits for the prototype file.
 
