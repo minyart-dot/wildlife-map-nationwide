@@ -5,11 +5,12 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { gunzipSync, gzipSync } from "node:zlib";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-export const RAW_ROOT = join(here, "..", "raw");
+// PIPELINE_RAW_ROOT lets tests use a temporary directory.
+export const RAW_ROOT = process.env.PIPELINE_RAW_ROOT ? resolve(process.env.PIPELINE_RAW_ROOT) : join(here, "..", "raw");
 
 const UA = "wildlife-map-pipeline/1.0 (open data project; https://github.com/minyart-dot/wildlife-map-nationwide)";
 
