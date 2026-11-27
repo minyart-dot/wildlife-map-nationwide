@@ -4,6 +4,12 @@ export interface SiteConfig {
   name: string;
   /** Short description for search engines and link previews. */
   description?: string;
+  /**
+   * Public base URL of the deployed site, no trailing slash, e.g. "https://wildlife-hunting.pages.dev".
+   * Used for canonical links, og:url / og:image and sitemap.xml (scripts/county-pages.mjs). Optional:
+   * the SITE_URL env var is the fallback; with neither, those absolute URLs are left out.
+   */
+  url?: string;
   theme: {
     /** Brand color (header, selection outline). Must meet WCAG AA against white text. */
     primary: string;

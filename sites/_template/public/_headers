@@ -17,6 +17,21 @@
 /data/manifest.json
   Cache-Control: public, max-age=300, must-revalidate
 
+# Static county pages (scripts/county-pages.mjs): HTML that changes when data refreshes and
+# keeps the same URL, so a short cache. No other rule sets Cache-Control for these paths
+# (Cloudflare joins the values when several rules match).
+/county/*
+  Cache-Control: public, max-age=3600
+
+# Share images (1200x630 PNG per county): same URLs across refreshes, so cache for a day.
+/og/*
+  Cache-Control: public, max-age=86400
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Cache-Control: public, max-age=3600
+
 # Review page and its report: never indexed, never cached.
 /admin.html
   X-Robots-Tag: noindex, nofollow

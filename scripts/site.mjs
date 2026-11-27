@@ -7,7 +7,9 @@
 //   SITE=ranch npm run build         same as "npm run build -- ranch" (handy in Cloudflare Pages)
 //
 // Before Vite runs, it assembles sites/<site>/.public from the shared template's public files,
-// the site's own public/ folder, the boundary tiles + search index, and the layer data.
+// the site's own public/ folder, the boundary tiles + search index, the layer data, and the static
+// county pages + share images (scripts/county-pages.mjs; OG_IMAGES=0 skips the images, and `dev`
+// skips them unless OG_IMAGES=1).
 import { cpSync, existsSync, readdirSync, rmSync, mkdirSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -41,11 +43,26 @@ for (const site of sites) {
     if (existsSync(own) && statSync(own).isDirectory()) cpSync(own, pub, { recursive: true });
     run(process.execPath, [join(root, "scripts", "fetch-tiles.mjs"), pub]);
     run(process.execPath, [join(root, "scripts", "copy-data.mjs"), pub]);
+    const og = process.env.OG_IMAGES ?? (cmd === "dev" ? "0" : "1");
+    run(process.execPath, [join(root, "scripts", "county-pages.mjs"), site, pub], { OG_IMAGES: og });
   }
 
   const vite = join(root, "node_modules", ".bin", "vite");
   const config = ["--config", join(sitesDir, "vite.config.ts")];
   if (cmd === "dev") run(vite, ["serve", ...config], { SITE: site });
   else if (cmd === "preview") run(vite, ["preview", ...config, "--port", process.env.PORT || "4173"], { SITE: site });
-  else run(vite, ["build", ...config], { SITE: site });
+  else {
+    run(vite, ["build", ...config], { SITE: site });
+    checkFileCount(site, join(siteDir, "dist"));
+  }
+}
+
+/** Cloudflare Pages (free plan) allows 20,000 files per deployment: warn well before that. */
+function checkFileCount(site, dir) {
+  const count = (d) => readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(join(d, e.name)) : 1), 0);
+  const n = count(dir);
+  const LIMIT = 20000;
+  const WARN = 15000;
+  if (n > WARN) console.warn(`\n[${site}] WARNING: ${n} files in ${dir}. Cloudflare Pages allows ${LIMIT} per deployment on the free plan. Set OG_IMAGES=0 or move large file sets to R2.`);
+  else console.log(`[${site}] ${n} files in dist (Cloudflare Pages free-plan limit: ${LIMIT})`);
 }

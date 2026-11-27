@@ -16,15 +16,18 @@
     "build:all": "node scripts/site.mjs build --all",
     "preview": "node scripts/site.mjs preview",
     "typecheck": "tsc -p packages/layers --noEmit && tsc -p packages/core --noEmit && tsc -p sites --noEmit",
-    "test": "npm run test:pipeline && npm run test:core",
+    "test": "npm run test:pipeline && npm run test:scripts && npm run test:core",
     "test:pipeline": "node --test pipeline/test/*.test.mjs",
+    "test:scripts": "node --test scripts/test/*.test.mjs",
     "test:core": "npm run test -w @wildlife/core",
     "pipeline": "node pipeline/run.mjs",
     "tiles": "bash tiles/build.sh"
   },
   "devDependencies": {
+    "@expo-google-fonts/inter": "0.4.2",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/node": "~22.20.7",
     "mapshaper": "^0.6.102",
-    "typescript": "~5.6.3",
-    "@types/node": "~22.20.7"
+    "typescript": "~5.6.3"
   }
 }
