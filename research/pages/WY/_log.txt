@@ -1,0 +1,38 @@
+200 https://wgfd.wyo.gov/ 
+200 https://wgfd.wyo.gov/regulations 
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/SLB_ANTLERHUNTING_RESTRICTIONS.pdf (State Lands Closed to Antler Hunting)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/Regulations_GrizzlyPCA_Map.pdf (Map-Primary Conservation Area for Grizzly Bears)
+PDF https://wgfd.wyo.gov/sites/default/files/2026-11/2026-Glendo-Pheasant-Hunt-Regulations.pdf (2026 Glendo Pheasant Hunt Flyer)
+PDF https://wgfd.wyo.gov/sites/default/files/content/USFWS-Waterfowl-Hunting-and-Baiting.pdf (USFWS Waterfowl Hunting and Baiting Information)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-4_SOS.pdf (Furbearing Animal Hunting or Trapping Seasons&nbsp;)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/REGULATIONS_CH4_BOBCAT_MAP.pdf (Bobcat Management Areas)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/02_Department-Regulations.pdf (Live Bait Regulation)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-49-06-27-2022-7-CLEAN.pdf (Private Stocking of Cold-Blooded Wildlife)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-50-06-28-2022-7-CLEAN.pdf (Fishing Preserves)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-53-06-28-2022-6-CLEAN.pdf (Landowner Fishing Lakes or Ponds)
+PDF https://wgfd.wyo.gov/sites/default/files/2026-11/2027_watercraft_regulations_11-05-26.pdf (Watercraft Regulation Brochure)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-62-Final-Clean_Signed.pdf (Regulation for Aquatic Invasive Species)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/GAME-BIRD-CERTIFICATE-OF-ORIGIN-Final.pdf (Game Bird Certificate of Origin)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-60-08-03-2022-3-FINAL.pdf (Regulation Governing Greater Sage-grouse Raised on Private G)
+PDF https://wgfd.wyo.gov/sites/default/files/content/Application-for-Game-Bird-Farm-Certification-to-Raise-Greater-Sage-Grouse.pdf (Application for Game Bird Farm Certification to Raise Greate)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-10-FINAL-CLEAN-SIGNED-03-10-2023-3.pdf (Importation and Possession of Live Warm-Blooded Wildlife)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/GAME-BIRD-CERTIFICATE-OF-ORIGIN-Final.pdf (Game Bird Certificate of Origin)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-33-06-24-2022-6-CLEAN.pdf (Scientific Research, Educational or Special Purpose Permits)
+PDF https://wgfd.wyo.gov/sites/default/files/content/Final%20Regs/Chapter-33-Application-form-rev-11-24-2021.pdf (Application)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-69-06-27-2022-6-CLEAN.pdf (Importation and Possession of Live Cold-Blooded Wildlife)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/WOLF_LIVESTOCK_BROCHURE.pdf (Wolves in Wyoming)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-34-Final-Clean_Signed.pdf (Auxiliary Management Hunting Seasons&nbsp;)
+PDF https://wgfd.wyo.gov/sites/default/files/content/Final%20Regs/December_REGULATIONS_CH1.pdf (Regulation Governing Access to Records)
+PDF https://wgfd.wyo.gov/sites/default/files/content/PDF/Regulations/CH-70-FINAL.pdf (Roadkill Collection Regulation)
+200 https://wgfd.wyo.gov/licenses-applications 
+200 https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle 
+200 https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle 
+200 https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines 
+200 https://wgfd.wyo.gov/licenses-applications/application-process 
+200 https://wgfd.wyo.gov/licenses-applications/draw-results-odds 
+200 https://wgfd.wyo.gov/licenses-applications/license-fee-list 
+200 https://wgfd.wyo.gov/licenses-applications/leftover-licenses 
+200 https://wgfd.wyo.gov/licenses-applications/user-account-information 
+200 https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses 
+200 https://wgfd.wyo.gov/licenses-applications/shooting-range-grants 
+200 https://wgfd.wyo.gov/licenses-applications/licensing-veterans 

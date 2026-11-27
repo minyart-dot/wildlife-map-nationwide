@@ -1,0 +1,225 @@
+URL: https://wildlife.ca.gov/LicenseApp
+
+CDFW License App
+ Skip to Main Content 
+ See the Emergency Closures page before visiting a CDFW office, facility or property. 
+ CA.gov 
+ Official website of the State of California 
+ About Us Contact 
+ State of California 
+ Department of Fish and Wildlife 
+ Menu 
+ Custom Google Search 
+ Home 
+ Fishing 
+ Hunting 
+ Licensing 
+ Conservation 
+ Learning 
+Home Page 
+CDFW License App 
+Display your sport fishing and hunting licenses, view your big game preference points and drawing applications/results, download and view CDFW published regulation booklets, and access CDFW websites to purchase licenses, submit harvest reports, and view fish stocking activities on your mobile device by downloading the CDFW License App today!
+On this page
+ Download the App 
+ Video Tutorials 
+ Getting Started 
+ Frequently Asked Questions 
+Download the CDFW License App 
+The California Department of Fish and Wildlife (CDFW) License App is available for download via the Apple App Store for iOS devices and the Google Play Store for Android devices.
+Video Tutorials 
+Learn more about using the CDFW License App.
+ CDFW License App Overview (YouTube - Video) (opens in new tab) 
+ Create a Mobile User Account (YouTube - Video) (opens in new tab) 
+ View Licenses (YouTube - Video) (opens in new tab) 
+ Add Additional Customer Records (YouTube - Video) (opens in new tab) 
+Getting Started: How to Display Your Sport Fishing License Using the CDFW License App
+ Watch the tutorial videos above or follow the steps below. 
+Step 1: Download and install the CDFW License App to your mobile device. Clicking on the App Store and Google Play icons above will take you directly to the CDFW License App to download from each web store. 
+Step 2: Launch the app on your mobile device if it doesn’t automatically launch after downloading. 
+Step 3: Create a mobile user account within the app. A mobile user account is different than the CDFW customer record you access via the CDFW Online License Sales and Services website. After installing the app, follow the steps below to create a mobile user account. Please note, an email address can only be associated with a single person's mobile user account. You cannot create multiple mobile user accounts for different people using the same email address. 
+Tap Create Account on the CDFW License App home screen. 
+Enter your email address. 
+Read the User Acknowlegment and if you agree, tap Acknowledge on the User Acknowledgement screen. 
+Tap Send Validation Code . The system will send a verification code to your email address. 
+Enter the validation code you received in the “Email Validation Code” field and create your password. Your password must be at least 8 characters with numbers, upper-case and lower-case letters, and special characters (i.e., ‘!’, ‘$’, ‘#’, ‘%’, etc.). 
+Tap Create . The system will require you to associate a primary CDFW customer record to your account. 
+Enter the date of birth and last name of the customer record you want to associate and tap Continue . 
+Select an Identification Type from the drop-down list and enter the identification number. 
+Tap Associate Customer Record . 
+Step 4: Add additional customer records to your mobile user account. Once you’ve created a mobile user account in the CDFW License App and associated a primary customer record to your account, you may add up to five additional customer records (for a total of six customer records per mobile user account). Follow the steps below to associate additional customer records to your mobile user account. 
+Tap Settings on the Welcome screen. 
+Tap Manage Customer Records . 
+Tap Associate Customer Record . 
+Enter the date of birth and last name of the customer record you want to associate and tap Continue . 
+Select an Identification Type from the drop-down list, enter the identification number, and tap Associate Customer Record . 
+Step 5: Display your sport fishing and/or hunting licenses via the CDFW License App. After your CDFW customer record has been associated with your mobile user account, you can view and/or display your active sport fishing and/or hunting licenses. Follow the steps below to view and/or display your sport fishing and/or hunting licenses via the app. 
+Tap My Menu on the Welcome screen. 
+Tap My Active Licenses under the Important Information menu. 
+Tap the license or validation from the list of licenses to view and/or display the item. 
+Step 6: Display sport fishing and/or hunting licenses of other associated CDFW customer records via the CDFW License App. You can view and/or display sport fishing and/or hunting licenses of associated CDFW customer records. Follow the steps below to switch between customer records to view and/or display their licenses. If you need to associate a CDFW customer record to your mobile user account, please refer to Step 4 above. 
+On the Welcome screen, tap Switch Customer on the top right corner. 
+Tap the CDFW customer record you want to view and/or display licenses and validations for. 
+Verify that you are on the correct CDFW customer record, then tap My Menu on the Welcome screen. 
+Tap My Active Licenses under the Important Information menu, then tap the license or validation from the list of licenses to view the license or validation. 
+Repeat 1 through 4 to switch to and view licenses and validations for other CDFW customer records associated with your mobile user account. 
+Frequently Asked Questions
+ What is the CDFW License App? 
+The CDFW License App is a user-friendly application available for use on iOS and Android devices that allows residents and nonresidents to: 
+Display most sport fishing and hunting items; 
+View big game preference points and recent drawing applications/results; 
+Download and view various CDFW published booklets including the Big Game Hunting Digest and hunting and fishing regulations; 
+Access various CDFW websites including the Fish Planting Schedule and Online License Sales and Services websites; and 
+Locate authorized license sales agents. 
+ Where can I download the CDFW License App? 
+The CDFW License App is available for download via the Apple App Store for iOS devices and the Google Play Store for Android devices. Search for "CDFW License" in the appropriate store for your device. 
+ What items can I display on my phone using the CDFW License App? 
+The sport fishing and hunting items below are available to be displayed electronically using the CDFW License App. 
+Sport Fishing Items 
+365-Day Sport Fishing Licenses (resident and nonresident) 
+1-Day Sport Fishing License 
+2-Day Sport Fishing License 
+10-Day Sport Fishing License 
+Ocean Enhancement Validation 
+Recreational Crab Trap Validation 
+Second-Rod Validation 
+A description of the items above and associated fees can be found on the Sport Fishing Licenses and Report Cards web page. 
+Proof of purchase for report cards can be viewed using the CDFW License App, but they are not valid entitlements and do not replace the physical report cards. Anglers must always have physical report cards in their immediate possession when engaging in activities authorized by the report cards (see special exemption regarding possession of report cards for lobster divers in California Code of Regulations, Title 14 Section 29.91 ). 
+Hunting Items 
+Annual Hunting Licenses (resident and nonresident) 
+1-Day Nonresident Hunting License 
+2-Day Nonresident Hunting License 
+Harvest Information Program (HIP) Validation 
+California Duck Validation 
+Upland Game Bird Validation 
+Disabled Archer Permit 
+Type A Wildlife Area Season Pass
+(Note: 1-Day and 2-Day Type A Wildlife Area Passes are not eligible to be displayed electronically because they are not issued to a specific customer.) 
+Type B Wildlife Area Season Pass 
+Free Hunt Day Registrations 
+Wild Pig Validation - For more information, visit the Hunting Licenses and Tags web page. 
+A description of the items above and associated fees can be found on the Hunting Licenses and Tags page . 
+Hunting tags are not included in the app. Physical hunting tags will continue to be required for hunters in the field when hunting under the authority of any hunting tag. Proof of tag purchase will be viewable in the app, similar to sport fishing report card purchases (described above). 
+ Hunters must always have physical tags in their immediate possession when engaging in activities authorized by tags. 
+ Why can’t other types of licenses issued by CDFW be displayed on my mobile device using the CDFW License App (e.g., commercial fishing licenses, guide licenses, etc.)? 
+The CDFW License App supports the electronic display of most sport fishing and hunting items. CDFW will assess the feasibility of making additional license items available via the app on an ongoing basis. 
+ If I am using the CDFW License App to display my sport fishing or hunting license, am I required to carry my physical license with me? 
+No. You are not required to carry your physical sport fishing or hunting license if you are using the CDFW License App and your mobile device is capable of displaying your sport fishing or hunting license through the app. However, if you do not possess your physical license and are not able to display your license via the app for any reason (e.g., dead device battery, broken/malfunctioning screen, etc.) while engaged in activities requiring the license, you will be in violation of Fish and Game Code Section 1054.2 (applicable to hunting and sport fishing licenses) and 7145(a) (applicable to sport fishing licenses). If you are engaged in sport fishing or hunting activities requiring a report card or tag, the appropriate physical report card or tag must be in your immediate possession (see special exemption regarding possession of report cards for lobster divers in California Code of Regulations, Title 14 Section 29.91 ). . 
+ Do I need to create an account in the CDFW License App to use it or can I use it as a guest? 
+To use the CDFW License App, you must create a mobile user account within the app. A mobile user account is different than the customer record you access via the CDFW Online License Sales and Services website . After installing the app, follow the steps below to create a mobile user account. Please note, an email address can only be associated with a single person’s mobile user account. You cannot create multiple mobile user accounts for different people using the same email address. 
+Tap Create Account on the CDFW License App home screen. 
+Enter your email address. 
+Read the User Acknowledgement and if you agree, tap Acknowledge on the User Acknowledgement screen. 
+Tap Send Validation Code . The system will send a verification code to your email address. If you do not receive an email containing a validation code, please check your spam/junk folder. 
+Enter the validation code you received in the “Email Validation Code” field and create your password. Your password must be at least 8 characters with numbers, upper-case and lower-case letters, and special characters (i.e., ‘!’, ‘$’, ‘#’, ‘%’, etc.). 
+Tap Create . The system will require you to associate a primary CDFW customer record to your account. 
+Enter the date of birth and last name of the customer record you want to associate and tap Continue . 
+Select an Identification Type from the drop-down list and enter the identification number. 
+Tap Associate Customer Record . 
+For information about navigating the app to create a mobile user account, please watch Create a Mobile User Account (YouTube - Video) 
+ After creating my mobile user account, can I change or reset my password? 
+Yes. After creating your mobile user account and establishing a password for your account, you may change your password by following the steps below. 
+Within the CDFW License App, tap Settings on the Welcome screen. 
+Tap Change Password . 
+Enter your current password, then enter your new password. Your password must be at least 8 characters with numbers, upper-case and lower-case letters, and special characters (i.e., ‘!’, ‘$’, ‘#’, ‘%’, etc.). 
+Tap Change Password . 
+Log out of the app and log back in with your new password. 
+ When creating a mobile user account, am I required to use the same email address that is associated with my CDFW customer record? 
+No. You are not required to use the same email address currently associated with your CDFW customer record. However, you must use an email address that has not already been used to create a mobile user account for another user. Each mobile user account must use a unique email address. 
+ After I create my mobile user account and associate my CDFW customer record to it, can I add my family’s sport fishing and/or hunting licenses to my mobile user account too? If so, how many can be added to my mobile user account? 
+Yes. Once you’ve created a mobile user account in the CDFW License App and associated a primary customer record to your account, you may add up to five additional customer records (for a total of six customer records per mobile user account). Follow the steps below to associate additional customer records to your mobile user account. 
+Tap Settings on the Welcome screen. 
+Tap Manage Customer Records . 
+Tap Associate Customer Record . 
+Enter the date of birth and last name of the customer record you want to associate and tap Continue . 
+Select an Identification Type from the drop-down list, enter the identification number, and tap Associate Customer Record . 
+For information about navigating the app to add additional customer records, please watch Add Additional Customer Records (YouTube - Video) 
+ Can I remove my family’s sport fishing and/or hunting licenses from my mobile user account? 
+Yes. You may remove your family’s sport fishing and/or hunting licenses from your mobile user account by following the steps below. 
+Tap Settings on the Welcome screen. 
+Tap Manage Customer Records . 
+Tap the customer record you want to remove. 
+On the Customer Record Details screen, tap Remove Customer Record . 
+On the confirmation popup screen, tap Remove Customer Record to confirm your action. 
+ I have multiple customer records associated with my mobile user account. How can I switch between customer records to view their licenses? 
+You can switch between customer records to view their individual licenses. Please follow the steps below while you are in the app to switch between customer records. 
+On the Welcome screen, tap Switch Customer on the top-right corner. 
+Tap the customer record you want to view. 
+For information about how to view licenses on the app, please watch View Licenses (YouTube - Video) 
+ My friend and I are going on a fishing trip together. Can my friend associate my CDFW customer record with their mobile user account to display my sport fishing license via the CDFW License App on their phone while we are out fishing together? 
+Yes. However, if your friend is using their mobile device to display your sport fishing license via the CDFW License App while you are fishing together, you must be with your friend when engaged in carrying out any activity authorized by the license. 
+ Fish and Game Code Section 7145(a) requires every person 16 years of age or older who takes any fish, reptile, or amphibian for any purpose other than profit to first obtain a valid license for that purpose and must have that license on their person or in their immediate possession or where otherwise specifically required by law or regulation to be kept when engaged in carrying out any activity authorized by the license. 
+ Can I purchase a hunting or sport fishing license and/or sign up for auto-renewal of my sport fishing license using the CDFW License App? 
+No. However, you can access the CDFW Online License Sales and Services website from within the CDFW License App to purchase licenses, as well as enroll in auto-renewal (available for sport fishing licenses and entitlements only). Follow the steps below to navigate to the CDFW Online License Sales and Services website from within the CDFW License App. 
+Tap My Menu on the Welcome screen. 
+Tap Purchase Licenses at the bottom of the screen. This will take you to the the CDFW Online License Sales and Services website and automatically log you in to the customer record associated with the mobile user account. A list of items available for purchase will be displayed. You may go back to the CDFW License App at any time by tapping Back to App located in the upper left corner of the page. 
+To sign up for auto-renewal, tap the menu icon located in the upper left corner of the screen, scroll down and tap Auto Renewal from the menu, and follow the prompts. For more information about enrolling in auto-renewal, see the Auto-Renewal FAQ . 
+ Will a screenshot of my fishing and/or hunting license displayed on the CDFW License App be acceptable when there is no cell phone service? 
+No. Pictures or screenshots of licenses are not valid. Pursuant to California Code of Regulations, Title 14, Section 700.4(f) , licenses displayed electronically must be displayed through the CDFW License App. However, the CDFW License App stores licenses within the app for display when there is no internet connectivity via cellular service or wi-fi. 
+Before leaving for your fishing and/or hunting destination, we recommended the following: 
+Ensure your CDFW customer record is associated to the CDFW License App mobile user account on your mobile device. 
+While connected to the internet and viewing the Welcome screen, tap Click here to refresh located in the upper right corner of the screen. This ensures your current fishing and/or hunting licenses and validations are saved within the app and are available for offline use. 
+Ensure your phone has enough battery life to last for the duration of your trip and consider packing an auxiliary battery and/or charging cable so you can charge your mobile device if the battery starts running low. 
+Carry your original, physical sport fishing and/or hunting license with you as a backup until you are comfortable navigating the potential challenges of adopting mobile license display. Please note, Fish and Game Code Section 1054.2 requires every person engaging in taking any bird, mammal, fish, amphibian, or reptile to have in their immediate possession any license, tag, stamp, or permit that is required to take the bird, mammal, fish, amphibian, or reptile. 
+For more information about how to view licenses on the app, please watch View Licenses (YouTube - Video) 
+If multiple CDFW customer records are associated with your mobile user account, please verify that all sport fishing items capable of being displayed within the app have been retrieved for all customer records. If a sport fishing item capable of being displayed within the app is not visible for a customer record, you must refresh the app for that customer record. Follow the steps below to refresh the app for a customer record. 
+On the Welcome screen, tap Switch Customer on the top-right corner. 
+Tap the customer record you want to view. 
+Tap Click here to refresh located in the upper right corner of the screen. 
+Repeat steps 1 to 3 for each customer record. 
+ I recently purchased a sport fishing and/or hunting item but don’t see it/them in the CDFW License App. What should I do? 
+First, make sure the item is available to be displayed via the CDFW License App. The FAQ “What items can I display on my phone using the CDFW License App?” contains a comprehensive list of all items capable of being displayed via the app. 
+After confirming the item(s) are capable of being displayed via the app, refreshing the CDFW License App while connected to the internet via cellular service or wi-fi should resolve the issue. Refreshing the app should automatically retrieve and download all sport fishing and hunting items capable of being displayed within the app from the associated customer record. 
+To refresh the app, tap Click here to refresh located in the upper right corner of the screen while connected to the internet via cellular service or wi-fi. If after refreshing the app and your sport fishing and/or hunting item still is not displayed within the app, please call CDFW at (916) 928-2537 (M - F, 8:00 A.M. – 5:00 P.M.) for assistance. 
+ If I am using the CDFW License app to display my sport fishing and/or hunting license, am I required to carry proper identification with me while fishing and/or hunting 
+It is always strongly recommended you carry proper identification with you at all times to identify yourself when needed or required by law (e.g., becoming incapacitated/unconscious during an accident or other medical emergency, operating a vehicle on public roads, etc.). 
+ Can I view hunting and fishing regulations from within the CDFW License App? If so, what regulation booklets are available for me to download and view from within the CDFW License App? 
+Yes. While connected to the internet via cellular service or wi-fi, you may download and view various CDFW published regulation booklets, including hunting and sport fishing regulations, from within the app. Once a regulation booklet is downloaded to the app, it will be available for offline use. Below are CDFW published regulation booklets available for downloading and viewing from within the CDFW License App. 
+Saltwater (Ocean) Sport Fishing Regulations 
+Freshwater Sport Fishing Regulations 
+Supplemental Sport Fishing Regulations 
+Commercial Fishing Regulations Digest 
+Mammal Hunting Regulations 
+Big Game Hunting Digest (contains hunt seasons, tag quotas and drawing information for big game species) 
+Bird Hunting and Land Use Regulations 
+To download and view a regulation booklet from the CDFW License App, please follow the steps below. 
+Tap Regulations from the side menu. 
+From the regulation item list, tap the regulation booklet you want to download and view. 
+Tap Download to download the regulation booklet. 
+Tap View from Download to view the downloaded regulation booklet. 
+To delete the downloaded regulation booklet, tap Clear Existing Document . (It is recommended that you delete and re-download regulation booklets periodically to ensure you have the most recent versions saved on your mobile device.) 
+ I am planning a future fishing trip. Can I access fish planting information using the CDFW License App to help identify my next fishing destination(s)? 
+Yes. You can access the Fish Planting Schedule website from within the CDFW License App to check CDFW fish stocking activities. Follow the steps below to navigate to and access the Fish Planting Schedule website from within the CDFW License App. 
+Tap Useful Links from the side menu. 
+Find Planting Schedule, then tap View Online . 
+ I am going steelhead fishing tomorrow and am required to have my physical Steelhead Fishing Report Card in my immediate possession while fishing. Can I use the CDFW License App to find a license agent to purchase a Steelhead Fishing Report Card? 
+Yes. You can use the CDFW License App to search for and find a license agent anywhere in California. Follow the steps below to find a license agent from within the CDFW License App. 
+Tap Find License Agent from the side menu. 
+Search for license agents by entering a city or zip code into the “Search for Agents” field. Alternatively, you may also search for a license agent in a location by navigating to the location of interest on the map and then tap Search this Area . 
+If there are multiple results, you will see multiple pins on the map. Tap List at the bottom of the screen to view the agent list. 
+Find a license agent on the list and tap Call to call the license agent or tap Directions to get directions to the license agent. 
+ License and Revenue Branch 
+P.O. Box 944209, Sacramento, CA 94244-2090 | Sales Offices 
+(916) 928-5805 | LRB@wildlife.ca.gov 
+About CDFW 
+ Budget Justice, Equity, Diversity, Inclusion Law Enforcement Organizational Structure Strategic Vision Tribal Affairs 
+Opportunities 
+ Employment Grants Public Meetings and Notices Vendors/Contractors Volunteer 
+Get in Touch 
+ Contact CDFW Newsroom Public Records Act Requests Regions 
+Related Agencies 
+ Fish and Game Commission Wildlife Conservation Board 
+ CA.gov 
+ Accessibility 
+ Civil Rights 
+ Conditions of Use 
+ Privacy Policy 
+ Site Map 
+ Contact Us 
+ Facebook 
+ Instagram 
+ Twitter 
+ YouTube 
+ Blogs 
+ &copy; 
+ State of California
+ Back to top

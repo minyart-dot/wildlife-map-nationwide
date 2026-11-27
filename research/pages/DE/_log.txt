@@ -1,0 +1,52 @@
+200 https://dnrec.delaware.gov/fish-wildlife/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunting/ 
+PDF https://documents.dnrec.delaware.gov/fw/Hunting/2026-CWD-Hunting-Guide-Insert.pdf (What you need to know for the 2026/27 Hunting Season)
+PDF https://documents.dnrec.delaware.gov/fw/Hunting/Documents/Complimentary-Deer-Carcass-Tags.pdf (Deer Carcass Tags)
+PDF https://documents.dnrec.delaware.gov/fw/Hunting/Documents/migbirdref.pdf (Migratory Game Bird&nbsp;Hunting)
+PDF https://documents.dnrec.delaware.gov/fw/Hunting/Age-for-Hunting-and-Method-of-Take-Updated-20250829.pdf (Age for Hunting and Method of Take chart)
+200 https://dnrec.delaware.gov/dnrec-regulations/ 
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-08-Approved.pdf (SAN 2026-08)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-07-Approved.pdf (SAN 2026-07)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-06-Approved.pdf (SAN 2026-06)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-05-Approved.pdf (SAN 2026-05)
+PDF https://documents.dnrec.delaware.gov/Admin/Orders/Secretarys-Order-No-2026-F-0024.pdf (Secretary’s Order No. 2026-F-0024)
+PDF https://documents.dnrec.delaware.gov/Admin/Orders/Secretarys-Order-No-2026-F-0023.pdf (Secretary’s Order No. 2026-F-0023)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-04-Approved.pdf (SAN 2026-04)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-03-Approved.pdf (SAN 2026-03)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-02-Approved.pdf (SAN 2026-02)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2026-01-Approved.pdf (SAN 2026-01)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-15-Approved.pdf (SAN 2025-15)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-14-Approved.pdf (SAN-2025-14)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-13-Approved.pdf (SAN 2025-13)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-12-Approved.pdf (SAN 2025-12)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-11-Approved.pdf (SAN 2025-11)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-10-Approved.pdf (SAN 2025-10)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/SAN-2025-09-Approved.pdf (SAN 2025-09)
+PDF https://dnrec.delaware.gov/wp-content/uploads/sites/3/2025/05/SAN-2025-04-Approved-Reg-2101.pdf (SAN 2025-04)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2025-01.pdf (SAN 2025-01)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-17.pdf (SAN 2024-17)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-16.pdf (SAN 2024-16)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-08.pdf (SAN 2024-08)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-07.pdf (SAN 2024-07)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-05.pdf (SAN 2024-05)
+PDF https://www.govinfo.gov/content/pkg/FR-2022-10-07/pdf/2022-20460.pdf (2015 Ozone NAAQS, Reclassification of Areas Classified as Ma)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-04.pdf (SAN 2024-04)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-03.pdf (SAN 2024-03)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2024-01.pdf (SAN 2024-01)
+PDF https://www.govinfo.gov/content/pkg/FR-1997-07-18/pdf/97-18580.pdf (National Ambient Air Quality Standards for Ozone)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2023-06.pdf (SAN 2023-06)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/Approved-SAN-2023-02.pdf (SAN 2023-02)
+PDF https://documents.dnrec.delaware.gov/Admin/Regulations/approved-san-2018-16.pdf (SAN 2018-16)
+200 https://dnrec.delaware.gov/fish-wildlife/fishing/ 
+200 https://dnrec.delaware.gov/fish-wildlife/fishing/access/ 
+200 https://epermitting.dnrec.delaware.gov/ 
+200 https://dnrec.delaware.gov/fish-wildlife/education-outreach/waterfowl-stamps/ 
+PDF https://documents.dnrec.delaware.gov/fw/Hunting/waterfowl-stamp/Waterfowl-Stamps-Order-Form.pdf (Waterfowl Stamps Order Form)
+200 https://dnrec.delaware.gov/fish-wildlife/education-outreach/trout-stamps/ 
+PDF https://documents.dnrec.delaware.gov/fw/Fisheries/trout-stamp-order-form.pdf (Trout Stamp Order Form)
+200 https://dnrec.delaware.gov/fish-wildlife/fishing-report/ 
+200 https://dnrec.delaware.gov/fish-wildlife/education-outreach/ 
+200 https://dnrec.delaware.gov/fish-wildlife/education-outreach/k-12/ 
+200 https://regulations.delaware.gov/AdminCode/title7 
+200 https://dnrec.delaware.gov/tag/fishing/ 
+200 http://regulations.delaware.gov/ -> https://regulations.delaware.gov/ 

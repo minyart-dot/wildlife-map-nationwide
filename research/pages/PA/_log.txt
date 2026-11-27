@@ -1,0 +1,49 @@
+200 https://www.pa.gov/agencies/pgc 
+200 https://www.pa.gov/agencies/pgc/newsroom/pennsylvania-celebrates-national-hunting-and-fishing-day-on-sept 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/News-release/national%20hunting%20and%20fishing%20day-%20september%202026%20pdf.pdf (proclamation)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/license-types 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/landowner%20application%202026.pdf (Landowner Antlerless Deer License Application)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/permits-for-hunters-with-disabilities 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/pgc-707-le.pdf (Permit applications and the required physician&#39;s stateme)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/dpac-sgw%20pgc%2012%20application.pdf (Permit applications may be downloaded)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/60.20%20use%20of%20powered%20mobility%20devices%20on%20sgls%20by%20persons%20with%20disabilities.pdf (policy)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/special-hunt-applications 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/pymatuning%20deer%20hunt%20zones.pdf (View Map PDF)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/licensing-faqs 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/change%20of%20residency%20registration%20application.pdf (Change of Residency Application)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/antlerless-deer-license 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/antlerless-deer/PGC-L-4%20Landowner%20Antlerless%20Deer%20License%20Affidavit%20(3).pdf (Landowner Antlerless Deer License Application)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/antlerless-deer/PGC-L-4%20Landowner%20Antlerless%20Deer%20License%20Affidavit%20(3).pdf (Landowner Antlerless Deer License Application​​)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations 
+PDF https://www.openrecords.pa.gov/Documents/RTKL/RTKRequestForm.pdf (here)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/trapping-and-furbearers 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/permission%20to%20hunt%20trap.pdf (Permission to Hunt/Trap)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/successful_furtaking_student_manual_2009.pdf (Successful Furtaking Training Manual)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/modern_snares_final.pdf (Modern Snares for Capturing Mammals)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/facts%20about%20furbearer%20management.pdf (Facts About Furbearer Management)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/trapping_management.pdf (Trapping and Furbearer Management)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/pa%20bobcat%20management%20plan%20draft.pdf (Bobcat)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/beaver%20management%20in%20pennsylvania%202010-2019.pdf (Beaver)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/pa%20otter%20management%20plan%20draft.pdf (River Otter)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/introduction%20to%20bmps.pdf (Introduction to BMPs)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20coyotes.pdf (Trapping Eastern Coyotes)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20red%20foxes.pdf (Trapping Red Foxes)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20gray%20foxes.pdf (Trapping Gray Foxes)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20beavers.pdf (Trapping Beavers)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20muskrats.pdf (Trapping Muskrats)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20mink.pdf (Trapping Mink)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20raccoons.pdf (Trapping Raccoons)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20opossums.pdf (Trapping Opossums)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20striped%20skunk.pdf (Trapping Striped Skunks)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20weasels.pdf (Trapping Weasels)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20bobcats.pdf (Trapping Bobcats)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20fishers.pdf (Trapping Fishers)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/trappingandfurbearers/bmp%20trapping%20otter.pdf (Trapping River Otter)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/seasons-and-bag-limits 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/hunting-trapping-digest 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf (Download The 2026-27 Hunting &amp; Trapping Digest)
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/26-27%20pocket%20guide.pdf (Download Now)
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/operation-game-thief 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/regulations/reporting-a-harvest 
+PDF https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/2025-26%20harvest%20report%20card.pdf (print one)

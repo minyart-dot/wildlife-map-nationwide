@@ -1,0 +1,51 @@
+0 https://www.tn.gov/twra.html TypeError: fetch failed
+200 https://www.tn.gov/twra/hunting.html 
+200 https://www.tn.gov/twra/license-sales/buy-your-license-now.html -> https://gooutdoorstennessee.com/ 
+0 https://www.tn.gov/twra/license-sales/hunting-licenses.html TypeError: fetch failed
+200 https://www.tn.gov/twra/license-sales/boat-registration.html -> https://www.tn.gov/twra/boating.html 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/boating/TWRA-TN-Marine-Event-Application.pdf (TN Marine Event Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/boating/archived/TWRA-2025-Tennessee-Boating-Incident-Report.pdf (2025 Tennessee Boating Incident Statistical Report)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/boating/archived/TWRA-2024-Tennessee-Boating-Incident-Report.pdf (2024 Tennessee Boating Incident Statistical Report)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/boating/archived/TWRA-2023-Tennessee-Boating-Incident-Report.pdf (2023 Tennessee Boating Incident Statistical Report)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/boating/archived/TWRA-2022-Tennessee-Boating-Accident-Report.pdf (2022 Tennessee Boating Incident Statistical Report)
+200 https://www.tn.gov/twra/license-sales/quota-hunts.html -> https://www.tn.gov/twra/hunting/quota-hunts.html 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Quota-Hunt-Reference-Table.pdf (All Quota Hunts - Details Reference Table)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Quota-Hunt-Reference-Table.pdf (All Quota Hunts - Details Reference Table)
+200 https://www.tn.gov/twra/license-sales/native-tennessean-licenses.html -> https://www.tn.gov/twra/license-sales 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean license.)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean Annual License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Sportsman license holders)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Lifetime and Annual Sportsman license)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-lifetime-license-application-fillable.pdf (The Lifetime Sportsman License)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Tennessee Disability Restricted License application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Miscellaneous License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Miscellaneous License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Download the Application for Intellectual and Physical Disab)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean Annual License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/TWRA-commercial-fishing-license-application.pdf (Commercial Fishing License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (TWRA Guide License)
+200 https://www.tn.gov/twra/fishing/fishing-licenses.html -> https://www.tn.gov/twra/license-sales.html 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean license.)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean Annual License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Sportsman license holders)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Lifetime and Annual Sportsman license)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-lifetime-license-application-fillable.pdf (The Lifetime Sportsman License)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Tennessee Disability Restricted License application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Miscellaneous License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Miscellaneous License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (Download the Application for Intellectual and Physical Disab)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Native-Tennessean-Annual-License-Application.pdf (Native Tennessean Annual License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/TWRA-commercial-fishing-license-application.pdf (Commercial Fishing License Application)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/licensing/TWRA-Miscellaneous-Licenses-Application.pdf (TWRA Guide License)
+200 https://www.tn.gov/twra/fishing/fishing-regs.html -> https://www.tn.gov/twra/fishing-regs.html 
+200 https://www.tn.gov/twra/fishing/where-to-fish.html 
+200 https://www.tn.gov/twra/fishing/family-fishing.html 
+200 https://www.tn.gov/twra/fishing/boating-fishing-sites.html -> https://experience.arcgis.com/experience/f736acdf47ea44028420c5611291db5f 
+200 https://www.tn.gov/twra/fishing/weekly-fishing-report.html 
+200 https://www.tn.gov/twra/fishing/trout-information-stockings.html 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/Tennessee-Trout-Management-Plan-2017-2027.pdf (Statewide Trout Management Plan 2017-2027)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/trout/South-Holston-Tailwater-Trout-Fishery-Management-Plan.pdf (South Holston Tailwater Trout Fishery Management Plan 2022-2)
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/trout/Wilbur-Tailwater-Trout-Fishery-Management-Plan.pdf (Wilbur Tailwater Trout Fishery Management Plan 2022-2027)
+200 https://www.tn.gov/twra/fishing/trout-fishing-forecasts.html -> https://storymaps.arcgis.com/stories/dbb92bdf718f4fd7839bf4b08fb82747 
+200 https://www.tn.gov/twra/fishing/youth-fishing.html 
+PDF https://www.tn.gov/content/dam/tn/twra/documents/fishing/First-Fish-Certificate.pdf (Printable First Fish Award Certificate (unsigned))

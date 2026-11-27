@@ -1,0 +1,26 @@
+200 https://www.mdwfp.com/ 
+200 https://www.mdwfp.com/licenses-permits 
+200 https://www.mdwfp.com/fishing-boating/boat-registration-renewal 
+PDF https://www.mdwfp.com/sites/default/files/2024-07/%28online%29%20Boat%20Reg%20Application%20-%20Individual.pdf (Boat Registration Application (Individual))
+PDF https://www.mdwfp.com/sites/default/files/2024-07/%28online%29%20Boat%20Reg%20Application%20-%20Business.pdf (Boat Registration Application (Business))
+PDF https://www.mdwfp.com/sites/default/files/2024-07/Boat%20Title%20Application.pdf (Boat Title Application)
+PDF https://www.mdwfp.com/sites/default/files/2024-07/Motor%20Title%20Application.pdf (Motor Title Application)
+PDF https://www.mdwfp.com/sites/default/files/2025-04/25-Boat%20Inspection%20Application.pdf (Boat Inspection Form)
+PDF https://www.mdwfp.com/sites/default/files/2024-07/%28online%29%20Boat%20Reg%20Application%20-%20Individual.pdf (click here)
+PDF https://www.mdwfp.com/sites/default/files/2024-07/%28online%29%20Boat%20Reg%20Application%20-%20Business.pdf (here)
+PDF https://www.mdwfp.com/sites/default/files/2025-04/25-Boat%20Inspection%20Application.pdf (MDWFP Boat Inspection Form)
+PDF https://www.mdwfp.com/sites/default/files/2024-07/Boat%20Title%20Application.pdf (click here)
+PDF https://www.mdwfp.com/sites/default/files/2024-07/Motor%20Title%20Application.pdf (here)
+200 https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices 
+200 https://www.mdwfp.com/hunting-license-requirements -> https://www.mdwfp.com/licenses-permits/hunting-license-requirements 
+200 https://www.mdwfp.com/fishing-license-requirements -> https://www.mdwfp.com/licenses-permits/fishing-license-requirements 
+200 https://www.mdwfp.com/licenses-permits/mdwfp-huntfish-app 
+200 https://www.mdwfp.com/wildlife-hunting/general-hunting-rules-regulations 
+200 https://www.mdwfp.com/enforcement-education/hunter-education 
+PDF https://www.mdwfp.com/sites/default/files/2025-11/Coordinator%20Map%202024%20NEW%20revised%20%281%29.pdf (Education Coordinator)
+200 https://www.mdwfp.com/statelakes 
+200 https://www.mdwfp.com/enforcement-education/general-fishing-rules-regulations 
+200 https://www.mdwfp.com/enforcement-education/general-boating-rules-regulations 
+200 https://www.mdwfp.com/fishing-boating/fish-id-guide 
+PDF https://www.mdwfp.com/sites/default/files/2025-11/Fish%20ID%20Guide%20November%202025.pdf (Fish ID Guide November 2025 (PDF))
+200 https://www.mdwfp.com/fishing-boating/fishing-reports 

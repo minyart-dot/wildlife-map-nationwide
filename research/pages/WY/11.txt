@@ -1,0 +1,474 @@
+URL: https://wgfd.wyo.gov/licenses-applications/user-account-information
+
+User Account Information | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ User Account Information
+To purchase or apply for a license from the Wyoming Game and Fish Department, you will be required to create a username and password. This will increase security for customers and streamline purchases. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Creating a username and password 
+Before submitting an application or purchase on the Game and Fish website, create a username and password. 
+Everyone - including youth - needs a username and password just for them. And it doesn’t matter if you’ve been a lifetime Wyoming Game and Fish Department customer or are just starting; everyone needs a unique username and password. 
+To create an account, customers must have an e-mail address. An email address is important, so Game and Fish can help if you forget your username or password. 
+Your username and password will be the new way to access all your account information. The SPID is not your username; customers create a custom username and password. If you have done business with Game and Fish in the past, all of your information will be attached to your new username and password automatically. 
+Creating a username and password is a simple process. To help, Game and Fish have step-by-step videos. Step-by-step written instructions are also available. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Existing Customers 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+New Customers 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.

@@ -1,0 +1,22 @@
+200 https://wildlife.dgf.nm.gov/ 
+PDF https://www.env.nm.gov/wp-content/uploads/2025/01/Holloman-Lake-PFAS-Ecology-Report_1-08-2025-1.pdf (report regarding PFAS at Holloman Lake)
+200 https://wildlife.dgf.nm.gov/hunting/ 
+200 https://wildlife.dgf.nm.gov/home/contact/license-vendors/ 
+200 https://wildlife.dgf.nm.gov/download/draw-licenses-and-fees/?wpdmdl=53903& 
+200 https://wildlife.dgf.nm.gov/education/hunter-education/ 
+200 https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826& 
+200 https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/hunting-license-donations/ 
+200 https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/license-vendor-list/ 
+200 https://wildlife.dgf.nm.gov/download/04-over-the-counter-otc-license-fees/?wpdmdl=52835& 
+200 https://wildlife.dgf.nm.gov/download/2027-2028-draw-licenses-and-fees/?wpdmdl=57207 
+200 https://wildlife.dgf.nm.gov/download/2027-2028-over-the-counter-otc-license-fees/?wpdmdl=57206 
+200 https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/exceptions-license-information/ 
+200 https://wildlife.dgf.nm.gov/fishing/ 
+200 https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-fishing-rules-and-info/?ind=54198& -> https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-fishing-rules-and-info/?ind=54198 
+200 https://wildlife.dgf.nm.gov/fishing/licenses-permits/fishing-license-vendor-list/ 
+200 https://wildlife.dgf.nm.gov/fishing/licenses-permits/ 
+200 https://wildlife.dgf.nm.gov/download/new-mexico-fishing-rules-and-info/?wpdmdl=54215 
+200 https://wildlife.dgf.nm.gov/fishing/fish-vendors/ 
+PDF http://wildlife.dgf.nm.gov/download/fishing/vendors/Stocking-Private-Ponds-San-Juan-River-Basin.pdf (Stocking Private Ponds located within San Juan River Basin)
+200 https://wildlife.dgf.nm.gov/fishing/weekly-report/ 
+200 https://wildlife.dgf.nm.gov/fishing/fishing-conditions-trip-planner/ 

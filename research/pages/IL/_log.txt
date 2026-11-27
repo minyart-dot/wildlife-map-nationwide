@@ -1,0 +1,55 @@
+200 https://dnr.illinois.gov/ 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/hunting.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/hunting/licensed-hunting-preserves.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/documents/applicationfillablegbhpa.pdf (Application GBHPA)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/fishing.html -> https://ifishillinois.org/ 
+PDF https://www.ifishillinois.org/site-documents/FishingDigest.pdf (Fishing Regulations)
+PDF https://www.ifishillinois.org/site-documents/FishingDigestSpanish.pdf (Fishing Regulations (Spanish))
+PDF https://www.ifishillinois.org/site-documents/groupfishingtournamentform.pdf (Group Fishing Permit)
+PDF https://www.ifishillinois.org/site-documents/AquaticNuisanceManagement.pdf (Aquatic Nuisance Species Plan)
+PDF https://ifishillinois.org/site-documents/StrategicPlan2024.pdf (Strategic Plan)
+PDF https://www.ifishillinois.org/site-documents/FishingDigest.pdf (Fishing Regulations)
+PDF https://www.ifishillinois.org/site-documents/FishingDigestSpanish.pdf (Fishing Regulations (Spanish))
+PDF https://www.ifishillinois.org/site-documents/groupfishingtournamentform.pdf (Group Fishing Permit)
+PDF https://www.ifishillinois.org/site-documents/AquaticNuisanceManagement.pdf (Aquatic Nuisance Species Plan)
+PDF https://ifishillinois.org/site-documents/StrategicPlan2024.pdf (Strategic Plan)
+200 https://dnr.illinois.gov/boating/taxrequirementonwatercraft.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of Boating Laws and Responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/safety.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/atoz.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/idnredupromosheet.pdf (Division of Education Promo Sheet)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birds1b2hfull.pdf (One Bird - Two Habita ts​)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/treehealthcontents.pdf (Tree Health Tool Kit  Table of Contents and Binder Materials)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/2025ucfpbrochure.pdf (Urban and Community Fishing)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/publications/documents/00000211.pdf (Wood Projects for Wildlife)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/atoz/contactinfo.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/editpinstruct.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/edu-pages-main.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/atoz/listservers.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/entice.html 
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/boating/documents/boatdigest.pdf (Handbook of boating laws and responsibilities)
+PDF https://dnr.illinois.gov/content/dam/soi/en/web/dnr/about/documents/affirmative_action_plan.pdf (Affirmative Action Plan)
+200 https://dnr.illinois.gov/education/fieldtrip.html -> https://dnr2.illinois.gov/fieldtrip/ 

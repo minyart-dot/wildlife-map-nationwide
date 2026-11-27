@@ -1,0 +1,29 @@
+200 https://tpwd.texas.gov/ 
+200 https://tpwd.texas.gov/regulations/outdoor-annual/ 
+PDF https://tpwd.texas.gov/documents/236/pwd_bk_l2000_1170.pdf (Hunting, Fishing, &amp; Boating Regulations PDF)
+PDF https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf (Hunting Regulations PDF)
+PDF https://tpwd.texas.gov/documents/238/pwd_bk_l2000_1170b.pdf (Fishing Regulations PDF)
+PDF https://tpwd.texas.gov/documents/235/cs_cd_l2000_2201.pdf (Hunting &amp; Fishing Wallet Card PDF)
+PDF https://tpwd.texas.gov/documents/240/pwd_cd_v3400_100b.pdf (Saltwater Fishes &amp; Crabs Wallet Card PDF)
+PDF https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_w7000_0859j.pdf (Statewide Carcass Disposal Regulations PDF)
+PDF https://tpwd.texas.gov/documents/103/pwd_bk_k0700_1679.pdf (Reglamentos de Caza y Pesca PDF)
+PDF https://tpwd.texas.gov/documents/239/pwd_cd_l2000_0629a.pdf (Temporadas de Caza y Reglamento de Pesca Deportiva PDF)
+200 https://tpwd.texas.gov/fishboat/fish/ 
+PDF https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_v3400_0074.pdf (Commercial Fishing Guide | PDF)
+200 https://tpwd.texas.gov/education/ 
+200 https://tpwd.texas.gov/business/licenses/online_sales/ 
+PDF https://tpwd.texas.gov/publications/pwdforms/media/pwd_0345_a0900_application_for_dealer_license.pdf (Dealer License Application)
+200 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/ 
+200 https://tpwd.texas.gov/education/hunter-education 
+200 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/seasons/county-listing/ 
+200 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/seasons/statewide/ 
+200 https://tpwd.texas.gov/regulations/outdoor-annual/fishing/ 
+200 https://tpwd.texas.gov/fishboat/fish/recreational/fishreport.phtml 
+200 https://tpwd.texas.gov/fishboat/fish/programs/ 
+200 https://tpwd.texas.gov/faq/fishboat/ 
+200 https://tpwd.texas.gov/business/permits/ 
+PDF https://tpwd.texas.gov/publications/pwdforms/media/pwd_1019_t3200_app_permit_stock_public_waters.pdf (Permit to Introduce Fish, Shellfish or Aquatic Plants into P)
+PDF https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_t3200_1958_arrp_guidelines_packet.pdf (Guidelines for Aquatic Resource Relocation Plans)
+PDF https://tpwd.texas.gov/publications/pwdforms/media/pwd_0305_w7000_nuisance_alligator_report.pdf (Nuisance Alligator Report and Log)
+PDF https://tpwd.texas.gov/publications/pwdforms/media/pwd_0348_a0900_private_bird_hunting_area_app.pdf (Private Bird Hunting Area Application)
+PDF https://tpwd.texas.gov/publications/pwdforms/media/pwd_0348a_a0900_private_bird_hunting_area_license_information_sheet.pdf (Private Bird Hunting Area Information)

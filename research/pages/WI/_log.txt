@@ -1,0 +1,41 @@
+200 https://dnr.wisconsin.gov/ 
+200 https://dnr.wisconsin.gov/topic/Fishing 
+200 https://dnr.wisconsin.gov/permits 
+200 https://dnr.wisconsin.gov/topic/Hunt 
+200 https://dnr.wisconsin.gov/topic/atv/regulations -> https://dnr.wisconsin.gov/topic/ATV/regulations 
+200 https://dnr.wisconsin.gov/site/ -> https://dnr.wisconsin.gov/site 
+200 https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses 
+200 https://dnr.wisconsin.gov/topic/fishing/outreach/wifishingfinder 
+200 https://dnr.wisconsin.gov/topic/fishing/regulations 
+200 https://dnr.wisconsin.gov/topic/fishing/seasons -> https://dnr.wisconsin.gov/topic/Fishing/seasons 
+200 https://dnr.wisconsin.gov/topic/fishing/anglereducation/wheretofish -> https://dnr.wisconsin.gov/topic/Fishing/anglereducation/wheretofish 
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/ClosetoHomeFishing.pdf (a list of waters&nbsp;developed by DNR fisheries biologists)
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/AnglerEd_AccessibleShoreFishingSites.pdf (Accessible shore fishing sites - regional maps  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_AnthonyBranch.pdf (Anthony Branch  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_BlackEarthCreekUpper.pdf (Black Earth Creek, Upper  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_BlackEarthCreekLower.pdf (Black Earth Creek, Lower  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_DeerCreekFryesFeeder.pdf (Deer Creek, Fryes Feeder  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_DunlapCreek.pdf (Dunlap Creek  [PDF 216KB])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_ElversRyanCreeks.pdf (Elvers, Ryan Creeks  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_EastBranchBlueMounds.pdf (East Branch Blue Mounds  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_FlynnCreek.pdf (Flynn Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_GordanGermanValleyCreeks.pdf (Gordan, German Valley Creeks  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_GarfootCreek.pdf (Garfoot Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_KittlesonValleyCreek.pdf (Kittleson Valley Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_MountVernonCreek.pdf (Mount Vernon Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_MoenBohnCreeks.pdf (Moen, Bohn Creeks  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_PrimroseBranch.pdf (Primrose Branch  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_SpringCreek.pdf (Spring Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_StoryCreek.pdf (Story Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_TokenCreek.pdf (Token Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_VermontCreek.pdf (Vermont Creek  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_WestBranchSugarRiverUpper.pdf (West Branch Sugar River, Upper  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/trout_BlackEarthCreekLower.pdf (West Branch Sugar River, Lower  [PDF])
+200 https://dnr.wisconsin.gov/topic/Fishing/learntofish 
+200 https://dnr.wisconsin.gov/topic/fishing/trout/ -> https://dnr.wisconsin.gov/topic/Fishing/trout/index 
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Trout_spinfish_trout.pdf (Try these spin fishing tips from DNR fisheries biologists an)
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Species_brooktrout.pdf (Brook trout life history  [PDF])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Species_browntrout.pdf (Brown trout life history  [PDF])
+200 https://dnr.wisconsin.gov/topic/fishing/species -> https://dnr.wisconsin.gov/topic/Fishing/species 
+PDF https://dnr.wisconsin.gov/topic/documents/anglereducation/MatchYourCatch2010.pdf (Fish Wildcards  [PDF 6MB])
+PDF https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Species_wifish.pdf (Wisconsin fish species list  [PDF])

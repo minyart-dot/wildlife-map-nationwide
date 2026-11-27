@@ -1,0 +1,33 @@
+200 https://cpw.state.co.us/ 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+PDF https://cpw.state.co.us/Documents/Leftover.pdf (View Leftover List)
+200 https://cpw.state.co.us/hunting -> https://cpw.state.co.us/activities/hunting 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/hunting/big-game/over-counter-license -> https://cpw.state.co.us/activities/hunting/big-game/over-counter-otc-licenses 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/fishing/quality-waters 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/fishing/stocking-report -> https://cpw.state.co.us/activities/fishing/fishing-awards-and-records/fish-stocking-report 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/parks-passes 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/rules-and-regulations 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+PDF https://leg.colorado.gov/sites/default/files/2023a_059_signed.pdf (SB23-059)
+200 https://cpw.state.co.us/hunting/education-outreach -> https://cpw.state.co.us/activities/hunting/education-and-outreach 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/hunting/big-game/auction-and-raffle-licenses -> https://cpw.state.co.us/activities/hunting/big-game/auction-and-raffle-licenses 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/hunting/big-game/leftover-remaining-and-reissued-licenses -> https://cpw.state.co.us/activities/hunting/big-game/leftover-remaining-and-reissued-licenses 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+PDF https://cpw.state.co.us/Documents/Leftover.pdf (View Leftover List)
+PDF https://cpw.state.co.us/Documents/ReissuePreviewList.pdf (View Reissue Preview List)
+200 https://cpw.state.co.us/fishing 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+PDF https://dnrweblink.state.co.us/CWCB/0/edoc/231551/WCMCMeetingSummaryFeb2026.pdf (severe drought)
+200 https://cpw.state.co.us/activities/fishing-licenses-and-dates -> https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/fishing/awards-and-records -> https://cpw.state.co.us/activities/fishing/fishing-awards-and-records 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)
+200 https://cpw.state.co.us/activities/learn-fish -> https://cpw.state.co.us/activities/fishing/learn-fish 
+PDF https://cpw.state.co.us/documents/leftover.pdf (Leftover License List)

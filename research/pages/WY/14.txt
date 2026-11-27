@@ -1,0 +1,499 @@
+URL: https://wgfd.wyo.gov/licenses-applications/licensing-veterans
+
+Licensing for Veterans | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ Home 
+ Licenses & Applications 
+ Licensing For Veterans 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Licensing for Veterans 
+Wyoming appreciates the sacrifices made by our veterans and their families. Because of their service to our country, we are all free to choose to hunt and fish in some of the most impressive landscapes on Earth. On this page, you will find additional resources and programs for veterans who want to do the same. Whether you’re a lifelong Wyoming resident or a first-time visitor, thank you for your service. We hope you enjoy your Wyoming outdoor experience. Please get in touch with us any time with questions. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Wyoming Resident/US Military Purple Heart Medal Recipient 
+Wyoming State Statute § 23-1- 705 (d): The department shall issue without charge lifetime game bird, small game and fish licenses to any United States military purple heart medal recipient with document proof thereof. The license is valid so long as the licensee remains a Wyoming resident. 
+*The Wyoming Game and Fish Department shall accept the following for proof of receiving a U.S. Military Purple Heart Medal: Official DD-214 form, U.S. Department of Veterans Affairs Veterans Identification Card (VIC) with Purple Heart Medal designation or U.S. Purple Heart Medal Recipient certificate. 
+ Application Information 
+ Download Application 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Donate a License 
+Wyoming Statute 23-1-705 (k) authorizes the holder of any valid big game license may surrender said license to the department for reissuance to a veteran with disabilities or a permanently disabled person who uses a wheelchair as established by commission rule and regulation selected and sponsored by a nonprofit charitable organization providing hunting opportunities for disabled veterans or persons with permanent disabilities who use wheelchairs. 
+ As a condition to surrender the license for reissuance to a disabled veteran or a permanently disabled person who uses a wheelchair, the license holder agrees to the following: 
+The unused license shall be submitted along with a form provided by the Department which indicates the license holder’s desire to surrender the license issued in their name and donate the surrendered license to a disabled veteran or a a permanently disabled person who uses a wheelchair. 
+The unused, unaltered license with all coupons intact shall be surrendered to the Department’s License Section. The person surrendering the license shall sign an affidavit verifying that the license was not used during any season. 
+Any person surrendering a valid big game license to be reissued to a disabled veteran or a person with a permanently disabled person who uses a wheelchair shall not be eligible to receive a duplicate license for the same species, hunt area and type as the surrendered license. 
+Any person surrendering a valid big game license to be reissued to a disabled veteran or a person with a permanently disabled person who uses a wheelchair, for which preference points have been accumulated, shall not have preference points restored for species of license surrendered. 
+Any license donated and reissued shall not be sold, traded, auctioned or offered for any monetary value and shall not be issued to, or used by, any person other than a disabled veteran or a person with a permanently disabled person who uses a wheelchair selected and sponsored by a nonprofit charitable organization dedicated to providing hunting opportunities as defined in Commission regulation. 
+Holders of donated licenses shall NOT be exempt from the provisions in Chapter 44 limiting the number of licenses an individual can possess in any one (1) calendar year. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Application to Donate Big Game License
+ Application Information 
+ Download Application 
+ View Current Donated Big Game Licenses
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Disabled Resident Veteran Forms and Applications 
+There is an information form for each application detailing the specifics of the application. 
+ 100% Application Information 
+ 50% Application Information 
+ Download Application Form 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Active Duty Wyoming Resident in Combat Zone Licenses 
+ Complimentary resident general elk, resident general deer, resident game bird/small game and resident daily fishing licenses shall be issued to any Wyoming resident serving on active duty in the United States military deployed to a combat zone who is home on military leave during the applicable hunting or fishing season and returning to duty in a combat zone. Applicants for licenses shall meet the statutory requirements established in W.S. 23-2-101(a) and shall provide to the Department a valid, current military identification card, military leave orders, a current Leave and Earnings Statement indicating the applicant is receiving hostile fire compensation and proof of residency at the time of application. Licenses shall be issued at no fee to the applicant and shall only be issued at the Cheyenne headquarters office or Department regional offices. 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.

@@ -1,0 +1,18 @@
+200 https://www.outdooralabama.com/ 
+200 https://www.outdooralabama.com/hunting 
+PDF https://www.outdooralabama.com/sites/default/files/Hunting/First%20Turkey%20Certificate_0.pdf (First Gobbler Certificate)
+200 https://www.outdooralabama.com/license-information 
+200 https://www.myoutdooralabama.com/ 
+200 https://www.outdooralabama.com/FreeYouthHuntingLicense 
+200 https://www.outdooralabama.com/license-packages 
+200 https://www.outdooralabama.com/licenses/hunting-licenses 
+200 https://www.outdooralabama.com/licenses/freshwater-fishing-licenses 
+200 https://www.outdooralabama.com/licenses/saltwater-recreational-licenses 
+200 https://www.outdooralabama.com/licenses/commercial-licenses-permits 
+200 https://www.outdooralabama.com/licenses/license-faqs 
+PDF https://www.outdooralabama.com/sites/default/files/Lifetime%20Legacy/Alabama%20Lifetime%20License%20Application.pdf (download application here)
+PDF https://www.outdooralabama.com/sites/default/files/Lifetime%20Legacy/Alabama%20Lifetime%20License%20Application.pdf (download application here)
+PDF https://www.outdooralabama.com/sites/default/files/Lifetime%20Legacy/Alabama%20Lifetime%20License%20Application.pdf (download application here)
+200 https://www.outdooralabama.com/licensecards 
+200 https://www.outdooralabama.com/wildlife-heritage-license 
+200 https://www.outdooralabama.com/HunterSafetyEducation 

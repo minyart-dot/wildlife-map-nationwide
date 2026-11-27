@@ -1,0 +1,38 @@
+200 https://idfg.idaho.gov/ 
+200 https://idfg.idaho.gov/hunt/education 
+200 https://idfg.idaho.gov/fish 
+200 https://idfg.idaho.gov/fish/chinook 
+200 https://idfg.idaho.gov/fish/steelhead 
+200 https://idfg.idaho.gov/fish/coho 
+200 https://idfg.idaho.gov/fish/family-fishing-waters 
+200 https://idfg.idaho.gov/fish/ice-fishing 
+200 https://idfg.idaho.gov/fish/etiquette 
+PDF https://idfg.idaho.gov/sites/default/files/angler-etiquette-brochure-0824.pdf (Download Document)
+200 https://idfg.idaho.gov/node/51377 -> https://idfg.idaho.gov/fish/trailers 
+200 https://idfg.idaho.gov/fish/alpine 
+200 https://idfg.idaho.gov/licenses/applications 
+PDF https://idfg.idaho.gov/sites/default/files/depredationhuntinfoapp_2026.pdf (Depredation Hunt Information and Application)
+PDF https://idfg.idaho.gov/sites/default/files/form_superhunt.pdf (Super Hunt / Super Hunt Combo Order Form)
+PDF https://idfg.idaho.gov/sites/default/files/idoutfitterusereporting_form2025_11-25.pdf (Idaho Outfitter Use Reporting Form)
+PDF https://idfg.idaho.gov/sites/default/files/privatepond-permit_application.pdf (Private Pond Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/live-fish-import-transport-permit-application-form-2026_0_0.pdf (Live Fish Transport or Import Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/fishing-tournament-application-2026.pdf (Fishing Tournament Application)
+PDF https://idfg.idaho.gov/sites/default/files/idfg_dogfieldtrial_permit_sp734.pdf (Dog Field Trial Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/nonresident-application-falconry-capture-permit.pdf (Nonresident Falconry Capture Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/sportdog-falconrytraining_app_sp747.pdf (Sport Dog Falconry Training Application)
+PDF https://idfg.idaho.gov/sites/default/files/falconryapp.pdf (Sport Falconry Permit and Upgrade Application)
+PDF https://idfg.idaho.gov/sites/default/files/discompanionstatement.pdf (Disabled Hunter Companion Statement)
+PDF https://idfg.idaho.gov/sites/default/files/form-disabled-persons-motor-vehicle-hunting-permit.pdf (Disabled Persons Motor Vehicle Hunting Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/disvehiclehuntbrochure.pdf (Disabled Persons Vehicle Hunting Permit, Rules of the Road)
+PDF https://idfg.idaho.gov/sites/default/files/form-disability-permanent-certification.pdf (Permanent Disability Certification)
+PDF https://idfg.idaho.gov/sites/default/files/state_long-term_care_or_nursing-home-fishing-permit-application_form_2025.pdf (State Long Term Care or Nursing Home Permit Application)
+PDF https://idfg.idaho.gov/sites/default/files/application-for-disabled-veteran-special-big-game-tag-program_0.pdf (Disabled Veterans Special Big Game Tag Program 2026)
+PDF https://idfg.idaho.gov/sites/default/files/application-for-children-with-special-needs-big-game-tag-program_0.pdf (Children with Special Needs Big Game Tag Program 2026)
+PDF https://idfg.idaho.gov/sites/default/files/landsportsmancourtesy.pdf (Landowner Sportsman Permission Courtesy Card)
+PDF https://idfg.idaho.gov/sites/default/files/form-military-status-residency-afficdavit-spouse-children-0724.pdf (Military Status and Residency Affidavit for Spouse and Child)
+PDF https://idfg.idaho.gov/sites/default/files/affidavit-refund-raincheck-military.pdf (Refund or Rain Check Affidavit)
+PDF https://idfg.idaho.gov/sites/default/files/taxidermy-fur-buyer-license-application-2024.pdf (Taxidermy/Fur Buyer License Application)
+PDF https://idfg.idaho.gov/sites/default/files/trappinglicense_app_ba-112.pdf (Trapping License Application)
+PDF https://idfg.idaho.gov/sites/default/files/bighorn-sheep-horns-transfer-permit-application.pdf (Bighorn Sheep Horns Transfer Permit)
+200 https://idfg.idaho.gov/ifwis/fishingplanner -> https://idfg.idaho.gov/ifwis/fishingplanner/ 
+200 https://idfg.idaho.gov/licenses 

@@ -1,0 +1,37 @@
+200 https://wildlife.utah.gov/ 
+0 https://wildlifelicense.utah.gov/hflo TypeError: fetch failed
+200 https://wildlife.utah.gov/huntereducation 
+PDF https://wildlife.utah.gov/pdf/hunter-ed/elk.pdf (Elk)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/bullseye.pdf (Bullseye)
+PDF https://wildlife.utah.gov/pdf/bg/bison_orientation.pdf (Material to read before taking the cow bison orientation)
+200 https://wildlife.utah.gov/fishing 
+PDF https://wildlife.utah.gov/pdf/cor/youth_org_exemption.pdf (Youth organization exemptions)
+200 https://wildlife.utah.gov/fishing/communityponds 
+PDF https://wildlife.utah.gov/pdf/cor/youth_org_exemption.pdf (Youth organization exemptions)
+200 https://wildlife.utah.gov/ewec 
+200 https://wildlife.utah.gov/hardware 
+200 https://wildlife.utah.gov/licenses 
+200 https://wildlife.utah.gov/licenses/faq 
+200 https://wildlife.utah.gov/licenseplates 
+0 https://wildlifelicense.utah.gov/hflo/main/serv1/index.html TypeError: fetch failed
+200 https://wildlife.utah.gov/news/2026/10/22/visit-upcoming-exhibit-at-hardware-wildlife-education-center-to-learn-about-turkeys 
+200 https://fish.utah.gov/ -> https://dwrapps.utah.gov/fishing/ 
+404 https://wildlife.utah.gov/fishing/blueribbon/ 
+404 https://wildlife.utah.gov/fishing/community-fisheries/ 
+200 https://wildlife.utah.gov/fishing/records 
+200 https://wildlife.utah.gov/mobileapp 
+200 https://wildlife.utah.gov/huntereducation/information 
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report.pdf (Report summaries for 1957-2019)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2007.pdf (2007 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2008.pdf (2008 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2009.pdf (2009 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2010.pdf (2010 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2011.pdf (2011 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2012.pdf (2012 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2013.pdf (2013 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2014.pdf (2014 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2015.pdf (2015 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2016.pdf (2016 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2017.pdf (2017 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2018.pdf (2018 Extended Hunting Incident Report)
+PDF https://wildlife.utah.gov/pdf/hunter-ed/accident_report_extended-2019.pdf (2019 Extended Hunting Incident Report)

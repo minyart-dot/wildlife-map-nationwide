@@ -1,0 +1,48 @@
+200 https://www.adfg.alaska.gov/ 
+PDF https://www.adfg.alaska.gov/static/species/pdfs/092325_marine_mammal_prot_act.pdf (Updating the Marine Mammal Protection Act Key Points, Septem)
+PDF https://www.adfg.alaska.gov/static/applications/publicnotification/2025/releases/NR-25-3351.pdf (Board of Game Unanimously Supports Intensive Management Prop)
+PDF https://www.adfg.alaska.gov/static/applications/publicnotification/2025/releases/NR-25-3349.pdf (Update on Animals from Facility in Haines)
+PDF https://www.adfg.alaska.gov/static/applications/publicnotification/2025/releases/NR-25-3343.pdf (State Secures Game Animals from Facility in Haines)
+PDF https://www.adfg.alaska.gov/static/home/news/hottopics/pdfs/wbs-pollock-letter-july-2026.pdf (ADF&amp;G Objects to Recertification of Russia's Western  Be)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=wildliferegulations.main 
+PDF https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/2020_2021_bear_baiting_seasons_and_requirements.pdf (Black Bear Baiting Seasons and Requirements)
+PDF https://www.adfg.alaska.gov/static/applications/web/nocache/regulations/wildliferegulations/pdfs/smgame.pdf23FF411AB228D6550E71992CF3B076F65986260E8A9DD33B1CC3DB98D1F97F21/smgame.pdf (Small Game: Seasons and Bag Limits)
+PDF https://www.adfg.alaska.gov/static/applications/web/nocache/regulations/wildliferegulations/pdfs/unit14c_small_game_summary.pdfB844EC4082CF0E992619F6D58DCC9B29DE1419826408FADA0C295EEF6D9E96C9/unit14c_small_game_summary.pdf (Unit 14C Small Game Summary)
+PDF https://www.adfg.alaska.gov/static/applications/web/nocache/regulations/wildliferegulations/pdfs/waterfowl.pdfD77F74C300466BB4351620EC22A444400D33A06F5838137808E472C0EB1BF96D/waterfowl.pdf (Waterfowl/Migratory Bird Hunting Regulations)
+PDF https://www.adfg.alaska.gov/static/license/otherlicense/pdfs/falconry_manual_11.pdf (Alaska Falconry Manual)
+PDF https://www.adfg.alaska.gov/static/applications/web/nocache/regulations/wildliferegulations/pdfs/trapping.pdf0E3A45CD6341C3529EFEFADDD3E2DDE4CF0F16C3E7731C692B862690EA493A9B/trapping.pdf (Trapping Regulations)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=newsreleases.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=license.main 
+403 https://www.adfg.alaska.gov/store/ -> https://store.adfg.alaska.gov/ 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main 
+PDF https://www.adfg.alaska.gov/static-f/license/sportlicense/pdf/sf_harvest_record_card.pdf (Sport Fishing Harvest Record Card)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishlicense.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishing.main 
+PDF https://www.adfg.alaska.gov/static/home/news/hottopics/pdfs/sport_and_personal_use_fishing_remain_open.pdf (Sport and personal use fishing remain open)
+PDF https://www.adfg.alaska.gov/static/license/sportlicense/pdf/sf_harvest_record_card.pdf (Sport Fishing Harvest Record Card)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=license.general 
+PDF https://www.adfg.alaska.gov/static/license/sportlicense/pdf/sf_harvest_record_card.pdf (Sport Fishing Harvest Record Card)
+PDF http://www.atf.gov/sites/default/files/assets/Library/Forms/Firearms/f_5330._3d_6nia_application-permit_for_temporary_importation_of_firearms_and_ammunition_by_nonimmigrant_aliens.pdf (ATF Form 6NIA (5330.3D))
+PDF http://www.atf.gov/sites/default/files/assets/Library/Forms/Firearms/f_5330._3d_6nia_application-permit_for_temporary_importation_of_firearms_and_ammunition_by_nonimmigrant_aliens.pdf (ATF Form 6NIA (5330.3D))
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishingSportFishingInfo.main 
+PDF https://www.adfg.alaska.gov/static/fishing/pdfs/sport/ethical_angler_2013.pdf (How to be an ethical angler)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=SportProxyFishing.main 
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/personaluse_proxy.pdf (Proxy Fishing Form)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_physicaldisability.pdf (Physician's Affidavit of Physical Disability for Proxy Fishi)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_developmentaldisability.pdf (Physician's Affidavit of Developmental Disability for Proxy )
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_blindnessdisability.pdf (Physician's Affidavit of Blindness for Proxy Fishing and Hun)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishingSubsistence.main 
+PDF https://www.adfg.alaska.gov/static/regulations/fishregulations/pdfs/Southcentral/2018_may_yentnariver_emergency_subsistenceregs.pdf (Yentna River Drainage Emergency Subsistence Regulations Effe)
+PDF http://www.adfg.alaska.gov/techpap/tp406.pdf (Alaska Subsistence Salmon Fisheries 2012 Annual Report)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=SubsistenceProxyFishing.main 
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/personaluse_proxy.pdf (Proxy Fishing Form)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_physicaldisability.pdf (Physician's Affidavit of Physical Disability for Proxy Fishi)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_developmentaldisability.pdf (Physician's Affidavit of Developmental Disability for Proxy )
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_blindnessdisability.pdf (Physician's Affidavit of Blindness for Proxy Fishing and Hun)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUseProxyFishing.main 
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/personaluse_proxy.pdf (Proxy Fishing Form)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_physicaldisability.pdf (Physician's Affidavit of Physical Disability for Proxy Fishi)
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_developmentaldisability.pdf (Physician's Affidavit of Developmental Disability for Proxy )
+PDF https://www.adfg.alaska.gov/Static/fishing/pdfs/sport/physicianaffidavit_blindnessdisability.pdf (Physician's Affidavit of Blindness for Proxy Fishing and Hun)
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.personalUse 
+PDF https://www.adfg.alaska.gov/static/regulations/fishregulations/pdfs/commercial/subsistence_pu_regs_2026_2027.pdf (2026&ndash;2027 Subsistence and Personal Use Statewide Fishi)

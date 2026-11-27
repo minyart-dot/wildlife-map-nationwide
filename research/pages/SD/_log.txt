@@ -1,0 +1,32 @@
+200 https://gfp.sd.gov/ 
+200 https://gfp.sd.gov/hunting/ -> https://gfp.sd.gov/hunt/ 
+200 https://gfp.sd.gov/hunt-fish-license/ 
+PDF https://gfp.sd.gov/images/Licensing/Applicant%20Information%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Applicant%20Information%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Landowner%20Preference%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Preference%20Points%20and%20Fees%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Preference%20Points%20and%20Fees%20Reference.pdf (Download PDF)
+200 https://gfp.sd.gov/education/ 
+200 https://gfp.sd.gov/hunt-fish-license -> https://gfp.sd.gov/hunt-fish-license/ 
+PDF https://gfp.sd.gov/images/Licensing/Applicant%20Information%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Applicant%20Information%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Landowner%20Preference%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Preference%20Points%20and%20Fees%20Reference.pdf (Download PDF)
+PDF https://gfp.sd.gov/images/Licensing/Preference%20Points%20and%20Fees%20Reference.pdf (Download PDF)
+200 https://gfp.sd.gov/habitat-conservation-license-plate/ 
+200 https://gfp.sd.gov/nav/1435 -> https://gfp.sd.gov/nav/1435/ 
+200 https://gfp.sd.gov/pages/regulations -> https://gfp.sd.gov/pages/regulations/ 
+PDF https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf (Hunting and Trapping Handbook)
+PDF https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2027_WEB.pdf (Fishing Handbook)
+PDF https://gfp.sd.gov/UserDocs/nav/2025StateParkHandbook_web.pdf (State Park and Recreation Area Handbook)
+PDF https://gfp.sd.gov/UserDocs/nav/BoatingHdbk2023.pdf (Boating Handbook)
+200 https://gfp.sd.gov/big-game-regulations -> https://gfp.sd.gov/big-game-regulations/ 
+200 https://gfp.sd.gov/license-requirements -> https://gfp.sd.gov/license-requirements/ 
+200 https://gfp.sd.gov/nonresident-license-information -> https://gfp.sd.gov/nonresident-license-information/ 
+200 https://gfp.sd.gov/resident-license -> https://gfp.sd.gov/resident-license/ 
+200 https://gfp.sd.gov/nonresident-military-waterfowl-license -> https://gfp.sd.gov/nonresident-military-waterfowl-license/ 
+200 https://gfp.sd.gov/hunter-education/ 

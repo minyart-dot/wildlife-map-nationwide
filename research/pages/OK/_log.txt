@@ -1,0 +1,54 @@
+200 https://www.wildlifedepartment.com/ 
+200 https://www.wildlifedepartment.com/licensing 
+200 https://www.wildlifedepartment.com/licensing/disability-license 
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Oklahoma%20Resident%20Disability%205-Year%20Combination%20License%20Application.pdf (Disability 5-Year Combination License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2023-04/Non-Ambulatory%20Hunting%20Permit%20Application.pdf (Printable Non-Ambulatory Hunting Permit Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/June2020-Motor%20Vehicle%20Hunting%20Permit%20Application.pdf (Printable Motor Vehicle Hunting Permit Application)
+200 https://www.wildlifedepartment.com/licensing/lifetime-license 
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Oklahoma%20Resident%20Lifetime%20License%20Application.pdf (Lifetime License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Lifetime%20License%20Info%20Sheet.pdf (Lifetime License Information Sheet)
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Oklahoma%20Resident%20Senior%20Citizen%20Lifetime%20License%20Application.pdf (Senior Lifetime License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Oklahoma%20Resident%20Disabled%20Veteran%20Lifetime%20License%20Application.pdf (Disabled Veteran Lifetime License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Durable%20License%20Card%20Order-Top%20Order.pdf (Hard Card Replacement Application)
+200 https://www.wildlifedepartment.com/licensing/regs/license-fees 
+200 https://www.wildlifedepartment.com/licensing/new-licensing-system-faq 
+200 https://www.wildlifedepartment.com/licensing/other-permits-and-licenses 
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-09/Non-Com%20Breeders%20App%209-1-2022.pdf (Breeder Application (Non-Commerical))
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-09/Comm%20%20Breeder%20App%209-1-2022.pdf (Commercial Breeder Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-09/Rehab%20Application%209-1-2022.pdf (Wildlife Rehabilitation Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/Captive%20Wildlife%20Inspection%20Form.pdf (Captive Wildlife Inspection Form)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/NWCO%20Application.pdf (Nuisance Wildlife Control Operator Permit Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-01/fish_application.pdf (Fish For Your Farm Pond Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-09/Fishing%20Guide%20License%20Application%20-%20Sept%202022.pdf (Fishing Guide License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2023-04/Commercial%20Minnow%20Dealer%20Application.pdf (Commercial Minnow Dealers License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-12/OK_Turtle_Harvester_License_UPDATED_12_01_2022.pdf (Commercial Aquatic Turtle Harvester License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2022-12/OK_Turtle_Buyer_License_UPDATED_12_01_2022.pdf (Commercial Aquatic Turtle Buyer License Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2026-05/Import-Export%20Permit%20Application.pdf (Wildlife Import/Export Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2023-04/2023%20Aquatic%20Import_Export.pdf (Aquatic Import/Export Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2026-09/Hunting%20Outfitter%20Application%209.30%201.pdf (Hunting Outfitter Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2026-09/Hunting%20Guide%20Application%209.30%201.pdf (Hunting Guide Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-08/Com%20Hunt%20Area%20Application%202024.pdf (Commercial Hunt Area Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/Com%20Hunt%20Area%20Receipt%2C%20Reports%20of%20Harvest.pdf (Oklahoma Commercial Hunt Area Reports of Harvest)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/dogtrainer.pdf (Oklahoma Dog Trainer Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/professionaltrapper.pdf (Oklahoma Professional Trapping License)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/HOGPER.pdf (Feral Swine Depredation Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/OGTGW.pdf (Operation Game Thief Reporting Form)
+PDF https://www.wildlifedepartment.com/sites/default/files/2025-01/SCP%20Application%20Packet%202025.pdf (Scientific Collector's Permit Application Packet)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/Affidavit%20of%20Lawful%20Presence.pdf (Affidavit of Lawful Presence)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/EXHIBITOR.pdf (Oklahoma Exhibitor's Application)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-09/Veteran%20Affidavit.pdf (Veteran Event Affidavit)
+200 https://www.wildlifedepartment.com/licensing/veteran-licensing 
+PDF https://www.wildlifedepartment.com/sites/default/files/2024-06/Oklahoma%20Resident%20Disabled%20Veteran%20Lifetime%20License%20Application.pdf (Download Disabled Veteran Lifetime License Application (PDF))
+200 https://www.wildlifedepartment.com/fishing 
+200 https://www.wildlifedepartment.com/fishing/ans 
+PDF https://www.wildlifedepartment.com/sites/default/files/2023-07/Clean.Drain_.Dry_.pdf (Cleaning Boats)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-07/HACCPbrochure.pdf (Hazard Analysis and Critical Control Point (HACCP) Brochure)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-07/hatcheryhaccpplan.pdf (HACCP Plans Hatchery)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-07/ANS_plan.pdf (ODWC ANS Plan)
+PDF https://www.wildlifedepartment.com/sites/default/files/2021-07/ANSbasstournamentbrochure.pdf (ANS Bass Tournament Brochure)
+200 https://www.wildlifedepartment.com/fishing/resources/blackbass 
+PDF https://www.wildlifedepartment.com/sites/default/files/2025-08/ODWC%20Bass%20Tournament%20Report%202023-2024.pdf (2023-2024 Bass Tournament Report)
+200 https://www.wildlifedepartment.com/fishing/regs/close-home-fishing 
+PDF https://oksenate.gov/sites/default/files/2022-05/os29.pdf (Title 29)
+200 https://www.wildlifedepartment.com/fishing/resources/contact 
+200 https://www.wildlifedepartment.com/fishing/fishing-guides 

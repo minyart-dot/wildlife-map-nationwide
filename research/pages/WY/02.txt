@@ -1,0 +1,842 @@
+URL: https://wgfd.wyo.gov/regulations
+
+Regulations | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ Home 
+ Regulations 
+ Regulations 
+January 6-7, 2027 - Commission Meeting 
+Cheyenne, WY 
+The following regulations will be presented to the Commission at their January Meeting: 
+Chapter 31, Regulation Governing Authorized License Selling Agents 
+Chapter 71, Commercially Guided Fishing Boats 
+Review regulation drafts and provide comments here . 
+ View our most current regulations below. 
+ While some regulations have been adopted by the WGF Commission, they are not effective until approved and signed by the Governor and filed at the Secretary of State's Office. This can take up to 75 days, so please check back to obtain the final version. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ FILTER BY 
+ ALL Big Game --Antelope Hunting Seasons --Deer Hunting Seasons --Elk Hunting Seasons --Moose Hunting Seasons --Bighorn Sheep and Mountain Goat Hunting Seasons --Collection of Shed Antlers and Horns --Baiting of Big Game Animals --Wyoming Bighorn and Domestic Sheep --General Hunting --Firearm and Archery Equipment --Areas Closed to Taking Wildlife --Wildlife Violator Compact --Abandonment of Meat Trophy Game --Black Bear --Mountain Lion Hunting Seasons --Gray Wolf Hunting Seasons --Notification of Grizzly Bear Relocation --Grizzly Bear Management Regulation --Grizzly Bear Hunting Seasons --Gray Wolf Management Wild Bison --Wild Bison Recreational Hunting Season --Bison Designated as Wildlife Upland Game Bird, Small Game and Waterfowl --Upland Game Bird and Small Game Hunting Seasons --Migratory Game Bird Hunting Seasons and Light Goose Conservation Order --Wild Turkey Hunting Seasons --Early Migratory Game Bird Hunting Seasons --Light Goose Conservation Order Falconry --Falconry and Raptor Propagation Trapping --Furbearing Animal Trapping Fish --Fishing Regulation --Private Stocking of Cold-Blooded Wildlife --Fishing Preserves --Private Fish Hatcheries --Landowner Fishing Lakes or Ponds Boating --Watercraft Regulation --Aquatic Invasive Species License Information --Issuance of Interstate Game Tags --Authorized License Selling Agents --Issuance of Licenses Disabled Hunter Permits --Hunting Permit Regulations for Persons with Disabilities --Authorized to Shoot from a Vehicle --Visual Acuity Disability Permits Commercial Licenses --Fur Dealers --Taxidermists --Game Bird Farms --Tanneries --Greater Sage-grouse Raised on Private Game Bird Farms --Commercially Guided Fishing Boats Access and Department Lands --Use of Lands and Waters Possession of Live Wildlife --Importation and Possession of Live Warm-Blooded Wildlife --Scientific Research, Educational or Special Purpose Permits --Wildlife Rehabilitation --Take of Nongame Wildlife from within Wyoming --Importation and Possession of Live Cold-Blooded Wildlife Wildlife Damages --Wildlife Damage Claims --Auxiliary Management Hunting Seasons --Lethal Taking of Wildlife Other Regulations --Access to Records --Contested Cases --Property Rights of Game and Fish Roadkill --Roadkill Collection Regulation 
+Big Game 
+Big game species include antelope, whitetail deer and mule deer, elk, bighorn sheep, moose and mountain goats. 
+ 2026 Regulation brochure for antelope, deer and elk 
+Antelope Hunting Seasons 
+Chapter 5 
+This regulation establishes hunting seasons, dates, limitations, bag limits, special archery seasons and hunt area descriptions for antelope hunting seasons. 
+2026 Antelope Hunting Seasons 
+2026 Antelope Hunt Area Map 
+ 2026 Antelope Regulation Brochure 
+Deer Hunting Seasons 
+Chapter 6 
+This regulation establishes hunting seasons, dates, limitations, bag limits, special archery seasons and hunt area descriptions for deer hunting seasons.
+2026 Deer Hunting Seasons 
+2026 Deer Hunt Area Map 
+ 2026 Deer Regulation Brochure 
+Elk Hunting Seasons 
+Chapter 7 
+This regulation establishes hunting seasons, dates, limitations, bag limits, special archery seasons and hunt area descriptions for elk hunting seasons. 
+2026 Elk Hunting Seasons 
+2026 Elk Hunt Area Map 
+ 2026 Elk Regulation Brochure 
+Moose Hunting Seasons 
+Chapter 8 
+This regulation establishes hunting seasons, dates, limitations, bag limits, special archery seasons and hunt area descriptions for moose hunting seasons.
+2026 Moose Hunting Seasons 
+2026 Moose Hunt Area Map 
+Bighorn Sheep and Mountain Goat Hunting Seasons 
+Chapter 9 
+This regulation establishes hunting seasons, dates, limitations, bag limits, special archery season and hunt area descriptions for bighorn sheep and mountain goat hunting seasons. 
+2026 Bighorn Sheep and Mountain Goat Hunting Seasons 
+2026 Bighorn Sheep Hunt Area Map 
+2026 Mountain Goat Hunt Area Map 
+Collection of Shed Antlers and Horns 
+Chapter 61 
+This regulation establishes a time period for the collection of shed antlers and horns from big game animals on public land west of the Continental Divide, excluding the Great Divide Basin.
+ Collection of Shed Antlers and Horns 
+ Antler Hunting Area Map 
+ State Lands Closed to Antler Hunting 
+Apply for early access to the Spence & Moriarty WMA and Inberg/Roy WHMA below. Check early opening rules before applying. 
+ Apply for Permission Slips 
+Baiting of Big Game Animals 
+Chapter 63 
+This regulation establishes a process for issuance of a baiting permit and specifications on the placement, duration and limitations on bait used for the taking of big game animals.
+ Regulation Governing Baiting of Big Game Animals 
+Wyoming Bighorn and Domestic Sheep Plan Revision Rules 
+Chapter 66 
+This regulation outlines the procedures required to make any amendment to the Wyoming Bighorn/Domestic Sheep Plan. 
+ Wyoming Bighorn/Domestic Sheep Plan Revision Rules 
+ Wyoming Bighorn/Domestic Sheep Plan 
+General Hunting 
+This regulation outlines general hunting definitions, license types, shooting hours, bag limits, validation of carcass coupons and other general hunting information. This regulation is updated annually.
+ General Hunting Regulation 
+General Hunting 
+Chapter 2 
+This regulation outlines general hunting definitions, license types, shooting hours, bag limits, validation of carcass coupons and other general hunting information. This regulation is updated annually.
+ General Hunting Regulation 
+Firearm and Archery Equipment 
+Chapter 32 
+This regulation outlines legal firearm cartridges and archery equipment that may be used to take big game, trophy game, game birds and wild turkey. 
+ Regulation Governing Firearm Cartridges and Archery Equipment 
+Areas Closed to Taking Wildlife 
+Chapter 43 
+ Repealed in 2017 
+See General Hunting Regulation 
+Wildlife Violator Compact 
+Chapter 54 
+This regulation outlines the home state suspension procedure for entering a violator into the Wildlife Violator Compact.
+ Home State License Suspension Procedures for the Wildlife Violator Compact 
+Abandonment of Meat 
+Chapter 55 
+This regulation outlines a process to notify that customers have abandoned game meat at a processing plant for more than forty-five (45) days. Procedures for disposal of abandoned game meat are also provided.
+ Abandonment of Meat at Meat Processing Plants 
+Trophy Game 
+Trophy game species included in this section are black bear, mountain lion, grizzly bear, and gray wolf where specifically designated as trophy game. 
+Black Bear 
+Chapter 3 
+This regulation establishes hunting seasons, dates, area mortality limits, provisions for the use of baits, special archery seasons and hunt area descriptions for black bear hunting.
+ Black Bear Hunting Seasons 
+ Black Bear Hunting Brochure 
+ Black Bear Hunting Area Map 
+ Black Bear Bait Map 
+ Black Bear Bait Site Draw Results 
+First Come First Served Black Bear Bait Site begins April 6, 2026 at 8:00am
+ Bear Identification Quiz 
+ Map-Primary Conservation Area for Grizzly Bears , as referenced in Chapter 3, Section 6(a)(vi) 
+Mountain Lion Hunting Seasons 
+Chapter 42 
+This regulation establishes hunting season dates, mortality limits, limitations, archery seasons and hunt area descriptions for mountain lion hunting seasons.
+ Mountain Lion Hunting Seasons 
+ Mountain Lion Hunt Area Map 
+ Mountain Lion Hunting Brochure 
+Gray Wolf Hunting Seasons 
+Chapter 47 
+This regulation provides for the hunting of gray wolves where designated as trophy game animals. 
+ Gray Wolf Hunting Seasons 
+ Gray Wolf Hunting Area Map 
+ Gray Wolf Hunting Brochure 
+Notification of Grizzly Bear Relocation 
+Chapter 58 
+This regulation provides for public notification of grizzly bears relocated by the Department.
+ Notification of Grizzly Bear Relocation Regulation 
+Grizzly Bear Management Regulation 
+Chapter 67 
+This regulation provides for the management of grizzly bears in Wyoming to ensure a recovered population.
+ Grizzly Bear Management Regulation 
+Grizzly Bear Hunting Seasons 
+Chapter 68 
+This regulation establishes a process to issue grizzly bear hunting licenses, hunting regulations, hunting seasons and limitations, and descriptions for grizzly bear hunt areas. 
+ Grizzly Bear Hunting Seasons 
+Gray Wolf Management 
+This regulation provides for the management of gray wolves, the dual designation of gray wolves as trophy game or predatory animals, lethal and non-lethal control of gray wolves designated as trophy game animals and issuance of legal take permits for gray wolves designated as trophy game animals.
+ Gray Wolf Management 
+Gray Wolf Management 
+Chapter 21 
+This regulation provides for the management of gray wolves, the dual designation of gray wolves as trophy game or predatory animals, lethal and non-lethal control of gray wolves designated as trophy game animals and issuance of legal take permits for gray wolves designated as trophy game animals.
+ Gray Wolf Management 
+Wild Bison 
+Wild Bison are designated as "wildlife", and are not included as big game animals. 
+Wild Bison Recreational Hunting Season 
+Chapter 15 
+This regulation establishes definitions, hunting seasons, dates, limitations and various other rules for hunting wild bison designated as wildlife. 
+2026 Wild Bison Recreational Hunting Seasons 
+2026 Wild Bison Hunt Area Map 
+ Wild Bison Hunting Information 
+Bison Designated as Wildlife 
+Chapter 41 
+This regulation designates areas of Wyoming where bison are either designated as wildlife or as privately owned bison.
+ Bison Designated as Wildlife 
+Upland Game Bird, Small Game and Waterfowl 
+Regulations listed in this section cover hunting of all grouse species, Hungarian and gray partridge, pheasant, wild turkey, cottontail rabbit, red, grey and fox squirrels, and migratory game birds. 
+Upland Game Bird and Small Game Hunting Seasons 
+Chapter 11 
+This regulation establishes hunting season dates, bag and possession limits and specific shooting hours for all upland game bird and small game species. The Springer permit pheasant and Glendo permit pheasant seasons are also included.
+2026 Upland Game Bird and Small Game Hunting Seasons 
+2026 Sage Grouse Hunt Area Map 
+2026 Sharp-tailed Grouse Hunt Area Map 
+2026 Pheasant Hunt Area Map 
+ 2026 Pheasant Season Date Chart 
+ 2026 Upland Game Bird and Small Game, Migratory Game Bird and Wild Turkey Hunting Brochure 
+ Obtain Sage-Grouse Permit (free permit) 
+ 2026 Springer Permit Pheasant Hunt Flyer 
+ 2026 Glendo Pheasant Hunt Flyer 
+ 2024 Airport By Map (GeoPDF) 
+ 2024 North Glendo Wildlife Habitat Management Area, previously County Line Map (GeoPDF) 
+ 2024 Muddy Bay Map (GeoPDF) 
+ 2025 Bump-Sullivan Managed Goose Hunt Flyer 
+ Pheasant Release Sites 
+Migratory Game Bird Hunting Seasons and Light Goose Conservation Order 
+Chapter 14 
+This regulation establishes hunting season dates, bag and possession limits and shooting hours for migratory game bird species (ducks, geese, mergansers, coots, sandhill crane, mourning dove, rail, snipe and Canada goose) and falconry seasons. It also establishes rules for the taking of light geese during the Light Goose Conservation Order and addresses licensing, permitting and reporting requirements as well as season dates, specific limitations and shooting hours. 
+2026 Migratory Game Bird Hunting Seasons and Light Goose Conservation Order 
+2026 Migratory Game Bird Hunt Area Map 
+2026 Sandhill Crane Hunt Area Map 
+ 2026 Upland Game Bird and Small Game, Migratory Game Bird and Wild Turkey Hunting Brochure 
+ USFWS Waterfowl Hunting and Baiting Information 
+ HIP Permit 
+Wild Turkey Hunting Seasons 
+Chapter 20 
+This regulation establishes fall and spring wild turkey hunting season dates, limitations and hunt area descriptions.
+2026/2027 Wild Turkey Hunting Seasons 
+2026/2027 Wild Turkey Hunt Area Map 
+ 2026 Upland Game Bird and Small Game, Migratory Game Bird and Wild Turkey Hunting Brochure 
+Early Migratory Game Bird Hunting Seasons 
+Chapter 39 
+ Repealed in 2016 
+See Migratory Game Bird Hunting Seasons and Light Goose Conservation Order 
+Light Goose Conservation Order 
+Chapter 48 
+ Repealed in 2016 
+See Migratory Game Bird Hunting Seasons and Light Goose Conservation Order 
+Falconry 
+Falconry is the taking of quarry by means of a trained raptor and includes the taking of raptors from the wild to use in falconry and caring for, training and possessing live raptors. 
+Falconry and Raptor Propagation 
+Chapter 25 
+This regulation provides for specific definitions, falconry permits, facilities, care and equipment requirements, raptor capture licenses, banding of raptors, hunting with raptors and raptor propagation.
+ Falconry and Raptor Propagation Regulation 
+ Additional falconry information and applications 
+Trapping 
+Trapping means the taking of furbearing animals or predatory animals by trap, snare or with a firearm or archery equipment. 
+Furbearing Animal Trapping 
+Chapter 4 
+This regulation establishes hunting or trapping season dates, locations and limitations for taking furbearing animals (badger, beaver, bobcat, marten, mink, muskrat or weasel). Snare specifications, check periods for traps and snares, bobcat registration, trapping of non-target wildlife and trap identification numbers are also addressed in this regulation.
+ Trapping in Wyoming Information 
+ Furbearing Animal Hunting or Trapping Seasons 
+ Beaver Trapping Areas Map 
+ Marten Trapping Areas Map 
+ Furbearer Trapping Areas Map 
+ Trapping ID Number Applications 
+ Bobcat Management Areas 
+ Bobcat Harvest Log 
+ 2026-27 Furbearing Animal Hunting or Trapping Seasons Brochure 
+ Trapping on State Lands. Written permission from the Director of the Office of State Lands and Investments is required prior to trapping on any state lands. (Not a part of the Wyoming Game and Fish Commission regulation governing trapping of furbearing animals.)
+ Additional Trapping Information Resources (Not a part of the Wyoming Game and Fish Commission regulation governing trapping of furbearing animals.)
+ AFWA Best Management Practices for Trapping (all furbearers)
+ Brochure regarding Best Management Practices (BMPs)
+ Trap Safety for Pet Owners (Know when trapping seasons are open. Understand trapping is a popular pastime or livelihood occurring throughout Wyoming, including along popular recreational trails. Read the above regulations to get more information or visit the nearest regional office.)
+ AFWA-approved North American Trapper Education Course 
+Fish 
+Wyoming Game and Fish Commission regulations provide for the take of game fish and set guidelines for private fish stocking, fishing preserves, fish hatcheries and landowner fishing lakes or ponds. 
+Fishing Regulation 
+Chapter 46 
+This regulation establishes fishing season dates, locations, legal methods, creel limits and limitations for all game fish species. This regulation also addresses the possession and use of bait fish, fishing contests and free fishing days. 
+ Fishing Regulations (Chapter 46) 
+ Live Bait Regulation 
+ 2025 Fishing Regulation Brochure 
+ 2026 Fishing Regulation Brochure 
+Image 
+Click HERE to review edits made to the fishing regulations for 2026. 
+Private Stocking of Cold-Blooded Wildlife 
+Chapter 49 
+This regulation establishes rules for stocking fish into private waters of Wyoming.
+ Private Stocking of Cold-Blooded Wildlife 
+Fishing Preserves 
+Chapter 50 
+This regulation establishes rules for licensing, acquisition of fish, transportation of live fish, methods of take, removal of unauthorized species and revocation of fishing preserve licenses.
+ Fishing Preserves 
+Private Fish Hatcheries 
+Chapter 51 
+This regulation establishes rules for licensing, facility inspections, record keeping, addressing escaped or fish disposal, stocking of fish or fish eggs, transportation of fish, notification of diseases, catchout ponds and license revocation of fish hatcheries.
+ Private Fish Hatcheries 
+Landowner Fishing Lakes or Ponds 
+Chapter 53 
+This regulation establishes permit provisions governing landowner fishing lakes or ponds.
+ Landowner Fishing Lakes or Ponds 
+Boating 
+Watercraft Regulation 
+Chapter 22 
+This regulation establishes rules governing watercraft registration processes, watercraft safety equipment requirements, provisions for boat races, regattas and water ski tournaments, waterway marking, personal watercraft, and waters on which the operation of certain watercraft is restricted or prohibited.
+ Watercraft Regulation 
+ Watercraft Regulation Brochure 
+ Additional Boating Information 
+Aquatic Invasive Species 
+Chapter 62 
+This regulation establishes watercraft Aquatic Invasive Species inspections, decontamination procedures, impounding and quarantine procedures, mandatory reporting, and aquatic invasive species decal provisions.
+ Regulation for Aquatic Invasive Species 
+ Regulation for Aquatic Invasive Species - This regulation has been approved and signed by the Commission and the Governor and will go into effect on November 1, 2026 . 
+License Information 
+These regulations address various aspects of hunting, fishing and trapping, license sales procedures, rules governing license selling agent and Wyoming Interstate Game Tag distributors. 
+Issuance of Interstate Game Tags 
+Chapter 29 
+This regulation governs Wyoming Interstate Game Tag distributors, issuance, distribution, reporting and inspection of records, and game tag commissions for distributors.
+ Issuance and Sale of Wyoming Interstate Game Tags 
+Authorized License Selling Agents 
+Chapter 31 
+This regulation governs the appointment and operation of license selling agents authorized to sell licenses on behalf of the Wyoming Game and Fish Department.
+ Regulation Governing Authorized License Selling Agents 
+Issuance of Licenses 
+Chapter 44 
+This regulation governs the issuance of licenses, permits, stamps, tags, preference points, competitive raffle chances. 
+ Regulation for Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances 
+Learn more about the Governor's license issuance within Chapter 44 here . 
+Disabled Hunter Permits 
+Wyoming statutes provide for various disabled hunter provisions. The regulations listed below address the various permit requirements. 
+Hunting Permit Regulations for Persons with Disabilities 
+Chapter 35 
+This regulation provides definitions and permit specifications for Disabled Hunter permits, Shoot from a Vehicle Permits, Visual Acuity Disability Permits and Disabled Hunter Season Extension Permits.
+ Hunting Permit Regulations for Persons with Disabilities 
+Authorized to Shoot from a Vehicle 
+Chapter 38 
+Hunters with a Qualifying Disability Authorized to Shoot from a Vehicle
+ Repealed in 2016 
+See Chapter 35, Hunting Permit Regulations for Persons with Disabilities 
+Visual Acuity Disability Permits 
+Chapter 64 
+Regulation for Central Visual Acuity Disability Permits 
+ Repealed in 2016 
+See Chapter 35, Hunting Permit Regulations for Persons with Disabilities 
+Commercial Licenses 
+Wyoming statutes provide for commercial fur dealers, taxidermists, game bird farms and tanneries, and authorizes the Commission to promulgate rules to carry out statutory intents. The following regulations provide for various commercial purposes. 
+Fur Dealers 
+Chapter 30 
+This regulation governs fur dealer licensing and record keeping requirements for licensed fur dealers.
+ Regulation Governing Fur Dealers 
+Taxidermists 
+Chapter 36 
+This regulation governs taxidermist licensing and record keeping requirements for licensed taxidermists.
+ Regulation Governing Taxidermists 
+Game Bird Farms 
+Chapter 40 
+This regulation governs game bird farm licensing requirements, holding facilities, notification of diseased game birds, release of game birds, record keeping, inspection of facilities by Department personnel and special competitive game bird hunts.
+ Regulation Governing Commercial Game Bird Farms 
+ Commercial Game Bird Farm License (Initial Application Form)
+ Commercial Game Bird Farm License Renewal Form 
+ Commercial Game Bird Farm Report 
+ Game Bird Farm Special Competitive Hunt Application 
+ Game Bird Certificate of Origin 
+Tanneries 
+Chapter 59 
+This regulation governs the use of Wyoming Interstate Game Tags and record keeping of all game specimens received by tanneries. 
+ Regulation Governing Tanneries 
+Greater Sage-grouse Raised on Private Game Bird Farms 
+Chapter 60 
+This regulation governs regulations for collection of Greater Sage-grouse eggs from the wild and Greater Sage-grouse raised on licensed and certified game bird farms.
+ Regulation Governing Greater Sage-grouse Raised on Private Game Bird Farms 
+ Application for Game Bird Farm Certification to Raise Greater Sage-grouse 
+Commercially Guided Fishing Boats 
+Chapter 71 
+ Regulation Governing Commercially Guided Fishing Boats - This regulation went into effect beginning January 1, 2026. 
+ Summary of registration and reporting requirements 
+Access and Department Lands 
+Wyoming statute provides for the Commission to acquire lands and waters in the name of the state for rearing and management of wildlife species, or to provide public hunting, fishing or trapping areas. 
+Use of Lands and Waters 
+Chapter 23 
+This regulation provides for the management and conservation of wildlife, wildlife habitat and public access on lands and waters acquired or administered by the Commission, and to manage public use and special use of such lands.
+ Lands and Waters Acquired or Administered by the Wyoming Game and Fish Commission 
+Possession of Live Wildlife 
+Wyoming statute authorizes the Commission to regulate or prohibit the importation or possession of certain wildlife species and to regulate and permit the importation of big or trophy game animals for specific purposes. The Commission is also authorized to grant licenses for scientific or educational purposes to take, capture or possess live wildlife. 
+Importation and Possession of Live Warm-Blooded Wildlife 
+Chapter 10 
+This regulation governs the importation, possession, confinement, transportation, sale and disposition of live wildlife in Wyoming.
+ Importation and Possession of Live Warm-Blooded Wildlife 
+ Possessing Wildlife (A guide to understanding Wildlife Possession Laws and Regulations in Wyoming) 
+ Application 
+ Game Bird Certificate of Origin 
+Scientific Research, Educational or Special Purpose Permits 
+Chapter 33 
+This regulation governs the issuance of scientific research, educational and special use permits concerning live wildlife.
+ Scientific Research, Educational or Special Purpose Permits 
+ Application 
+Wildlife Rehabilitation 
+Chapter 45 
+This regulation governs the issuance of wildlife rehabilitation permits allowing a person to provide care, aid and treatment to sick, injured, debilitated or orphaned wildlife.
+ Wildlife Rehabilitation 
+Take of Nongame Wildlife from within Wyoming 
+Chapter 52 
+This regulation governs the take of nongame wildlife species within Wyoming.
+ Take of Nongame Wildlife from within Wyoming 
+Importation and Possession of Live Cold-Blooded Wildlife 
+Chapter 69 
+This regulation governs the importation, possession, confinement, transportation, sale and disposition of live cold-blooded wildlife in Wyoming.
+ Importation and Possession of Live Cold-Blooded Wildlife 
+ Possessing Wildlife (A guide to understanding Wildlife Possession Laws and Regulations in Wyoming) 
+ Application 
+Wildlife Damages 
+Wyoming statutes provide for compensation to owners of property being damaged by any big or trophy game animals or game birds. The Commission is also authorized to set depredation hunting seasons or to allow the lethal taking of wildlife doing substantial damage to property. 
+Wildlife Damage Claims 
+Chapter 28 
+This regulation governs the process for an owner of property being damaged by big or trophy game animals or game birds or gray wolves to receive compensation for such property damage.
+ Regulation Governing Big or Trophy Game Animal or Game Bird or Gray Wolf Damage Claims - 
+ Wolves in Wyoming - A Guide for Livestock Producers 
+Auxiliary Management Hunting Seasons 
+Chapter 34 
+This regulation establishes a process for the Department to establish auxiliary management (fomerly named depredation prevention) hunting seasons to prevent further damage or for disease management.
+ Auxiliary Management Hunting Seasons 
+Lethal Taking of Wildlife 
+Chapter 56 
+This regulation governs the process for lethal taking of wildlife when Department personnel determine that the taking is necessary.
+ Regulation Governing Lethal Taking of Wildlife 
+Other Regulations 
+Access to Records 
+Chapter 1 
+This regulation, along with the Wyoming Public Records Act, governs access to public records in the possession of the Department.
+ Regulation Governing Access to Records 
+Contested Cases 
+Chapter 27 
+This regulation governs a process for all contested cases that may go before the Commission for consideration.
+ Rules of Practice Governing Contested Cases Before the Wyoming Game and Fish Commission 
+Property Rights of Game and Fish 
+Chapter 57 
+Regulation Governing Fee Title Property Rights of the Wyoming Game and Fish Commission 
+ Repealed in 2015 
+See Commission Policy 
+Roadkill 
+Regulations, rules, and requirements for roadkill collection from public roads and highways. 
+Roadkill Collection Regulation 
+Chapter 70 
+This regulation outlines the rules and requirements for roadkill collection from public roads and highways. The rules were developed in close partnership with the Wyoming Department of Transportation. 
+ Roadkill Collection Regulation 
+ Game and Fish Roadkill Collection Application 
+You can also get Roadkill Collection Authorization through the Wyoming 511 app . 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.

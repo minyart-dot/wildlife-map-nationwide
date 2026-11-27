@@ -1,0 +1,58 @@
+200 https://fw.ky.gov/ -> https://fw.ky.gov/Pages/default.aspx 
+PDF https://fw.ky.gov/More/Documents/2025-KDFWR-Accomplishments.pdf (KDFWR Year in Review 2025)
+PDF https://fw.ky.gov/Hunt/Documents/Drone_FAQs.pdf (Can I use a drone to scout or hunt?)
+PDF https://fw.ky.gov/Hunt/Documents/Kyhunt1415seasondates.pdf (​​2014-15 Hunting Seasons​)
+PDF https://fw.ky.gov/More/Documents/deerzones14-15.pdf (​​2014-15 Deer Hunting Zones)
+200 https://fw.ky.gov/Hunt/Pages/default.aspx 
+PDF https://fw.ky.gov/Hunt/Documents/Hunting_Poster.pdf (Season Dates poster)
+PDF https://fw.ky.gov/Hunt/Documents/HARVESTLOG.pdf (Printable Harvest Log)
+PDF https://fw.ky.gov/Hunt/Documents/Drone_FAQs.pdf (Can I use a drone to scout or hunt?)
+200 https://app.fw.ky.gov/Solar/ 
+200 https://fw.ky.gov/Fish -> https://fw.ky.gov/Fish/Pages/default.aspx 
+PDF https://fw.ky.gov/Fish/Documents/FishingGuide-Spanish.pdf (Guía de Pesca y Navegación)
+PDF https://fw.ky.gov/Fish/Documents/kyfishid[1].pdf (Kentucky Fishes)
+PDF https://fw.ky.gov/Fish/Documents/Thoroughbred_Bass_Program_Interim_Progress_Report.pdf (Thoroughbred Bass Program Interim Progress Report October 20)
+PDF https://fw.ky.gov/Fish/Documents/KYBlackBassGenotypingFinal.pdf (Report on Genotyping of Black Bass from Kentucky)
+PDF https://fw.ky.gov/Fish/Documents/KYBlackBassGeneticsResults.pdf (Kentucky Black Bass Genetic Results and Analysis)
+PDF https://fw.ky.gov/Documents/Fisheries_Division_Strategic_Plan_2022-2025.pdf (Fisheries Division Strategic Plan 2022-2025)
+200 https://fw.ky.gov/Education -> https://fw.ky.gov/Education/Pages/default.aspx 
+200 https://fw.ky.gov/Licenses -> https://fw.ky.gov/Licenses/Pages/default.aspx 
+200 https://fw.ky.gov/Fish/Pages/default.aspx 
+PDF https://fw.ky.gov/Fish/Documents/FishingGuide-Spanish.pdf (Guía de Pesca y Navegación)
+PDF https://fw.ky.gov/Fish/Documents/kyfishid[1].pdf (Kentucky Fishes)
+PDF https://fw.ky.gov/Fish/Documents/Thoroughbred_Bass_Program_Interim_Progress_Report.pdf (Thoroughbred Bass Program Interim Progress Report October 20)
+PDF https://fw.ky.gov/Fish/Documents/KYBlackBassGenotypingFinal.pdf (Report on Genotyping of Black Bass from Kentucky)
+PDF https://fw.ky.gov/Fish/Documents/KYBlackBassGeneticsResults.pdf (Kentucky Black Bass Genetic Results and Analysis)
+PDF https://fw.ky.gov/Documents/Fisheries_Division_Strategic_Plan_2022-2025.pdf (Fisheries Division Strategic Plan 2022-2025)
+200 https://fw.ky.gov/Pages/Administrative-Regulations.aspx 
+200 https://app.fw.ky.gov/myprofile/ 
+PDF https://fw.ky.gov/Fish/Documents/CurrentFishingForecast.pdf (Fishing Forecasts)
+200 https://fw.ky.gov/Boat/Pages/Boater-Education.aspx 
+200 https://app.fw.ky.gov/HECardLookup/default.aspx 
+200 https://apps.legislature.ky.gov/law/kar/TITLE301.HTM -> https://apps.legislature.ky.gov/law/kar/titles/301/ 
+PDF https://legislature.ky.gov/LRC/Documents/LRC%20Organizational%20Chart.pdf (LRC Organizational Chart)
+PDF https://legislature.ky.gov/Documents/RS_Calendar.pdf (Regular Session Calendar)
+PDF https://legislature.ky.gov/Documents/Current%20Interim%20Calendar.pdf (Interim Calendar)
+PDF https://legislature.ky.gov/Documents/Current_Standing_Schedule.pdf (Standing Committee Schedule)
+200 https://fw.ky.gov/Fish/Pages/Recreational-Fishing.aspx 
+PDF https://fw.ky.gov/Education/Documents/basicfishingbook.pdf (Start Here - Basic Fishing Booklet)
+PDF https://fw.ky.gov/Fish/Documents/currentfishingforecast.pdf (Fishing Forecast and Tips)
+PDF https://fw.ky.gov/Fish/Documents/CurrentTroutstreamclassification.pdf (Trout Streams)
+PDF https://fw.ky.gov/Fish/Documents/kyfishid%5b1%5d.pdf (Fish ID Booklet)
+PDF https://fw.ky.gov/Fish/Documents/FishBulletin114.pdf (2013 Trout Angler Survey Results)
+PDF https://fw.ky.gov/Fish/Documents/List_of_Special_Lakes_and_Ponds_2026_Edition.pdf (List of Special Lakes and Ponds (FINs Lakes))
+PDF https://fw.ky.gov/Fish/Documents/2022%20Gear%20Up%20Get%20Out%20Summer%20Fishing.pdf (Summer Fishing Gear Up Checklist)
+200 https://fw.ky.gov/Fish/Pages/Commercial-Fishing.aspx 
+PDF https://fw.ky.gov/Fish/Documents/Current_Roe_Buyers.pdf (Commercial Roe Buyers List)
+PDF https://fw.ky.gov/Fish/Documents/CommercialFishData.pdf (Monthly Report of Commerical Fish Harvest in Kentucky)
+PDF https://fw.ky.gov/Fish/Documents/roefishbuyreport%5b1%5d.pdf (Monthly Roe-Bearing Fish Buyer's Report)
+PDF https://fw.ky.gov/Fish/Documents/roefishharvestreport%5b1%5d.pdf (Daily Roe-Bearing Fish Harvester's Transaction Report)
+PDF https://fw.ky.gov/Fish/Documents/DailyHarvestandReleaseSummaryCardAsianCarp.pdf (Daily Harvest and Release Summary Card)
+PDF https://fw.ky.gov/Licenses/Documents/Commercial_Guide_Info.pdf (Find a Fishing Guide or Hunting Outfitter)
+PDF https://fw.ky.gov/Licenses/Documents/Comm-Fishing-Licenses-Permits-App.pdf (Application​)
+PDF https://fw.ky.gov/Licenses/Documents/Exp-Comm-Fish-Methods-Program-Permit-App.pdf (Application​)
+PDF https://fw.ky.gov/Licenses/Documents/Lower-Ohio-River-Trophy-Catfish-Harvest-Permit-App.pdf (Application)
+PDF https://fw.ky.gov/Licenses/Documents/Fish-Transportation-Permit-App.pdf (Application)
+PDF https://fw.ky.gov/Fish/Documents/VHS%20Fish%20Species%20States%20List.pdf (VHS Fish Species States List)
+PDF https://fw.ky.gov/Licenses/Documents/Fisheries-Comm-Propagation-Permit-App.pdf (Application​)
+PDF https://fw.ky.gov/Licenses/Documents/Live-Bait-Fish-Dealer-License-App.pdf (Application​)

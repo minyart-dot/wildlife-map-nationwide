@@ -1,0 +1,29 @@
+200 https://dwr.virginia.gov/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/DWR-Organizational-Chart.pdf (DWR Organizational Chart)
+200 https://dwr.virginia.gov/hunting/regulations/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf (Download the  Virginia Hunting, Trapping, and Migratory Game)
+PDF https://www.fws.gov/sites/default/files/documents/OLE%20Hunting%20-%20Dove%20Hunting%20and%20Baiting.pdf (Dove Baiting Regulations)
+200 https://dwr.virginia.gov/fishing/ 
+200 https://dwr.virginia.gov/licenses/ 
+200 https://dwr.virginia.gov/blog/your-license-dollars-put-more-walleye-in-the-water/ 
+200 https://dwr.virginia.gov/hunting/regulations/new/ 
+200 https://dwr.virginia.gov/hunting/regulations/changes-for-2026/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf (Hunting, Trapping, and Migratory Game Bird Seasons book)
+200 https://dwr.virginia.gov/hunting/regulations/licenses/ 
+200 https://dwr.virginia.gov/hunting/regulations/general/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/sunrise-sunset.pdf (sunrise-sunset times)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Permission-to-Hunt-on-Private-Property.pdf (Individual permission cards)
+200 https://dwr.virginia.gov/hunting/regulations/legal-use-of-firearms-and-archery-tackle/ 
+200 https://dwr.virginia.gov/hunting/regulations/local-ordinances/ 
+200 https://dwr.virginia.gov/hunting/regulations/validation/ 
+200 https://dwr.virginia.gov/hunting/regulations/publiclands/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/wma-locator.pdf (Wildlife Management Area Locator Map)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/wma-rules.pdf (Rules for Wildlife Management Areas)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Coalfields-PALS-Rules-2023-2024.pdf (Coalfields PALS Rules)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Coalfields-PALS-Map.pdf (Coalfields PALS Map)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/James-City-County-PALS-Rules-2026-2027.pdf (James City County PALS Rules)
+PDF https://dwr.virginia.gov/wp-content/uploads/PALS-Map-James-City-County.pdf (James City County PALS Map)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Use-and-Access-of-Blue-Ridge-Parkway-Lands-for-Activities-Related-to-Hunting.pdf (Access and Use of National Park Service (NPS) – Blue Ridge P)
+200 https://dwr.virginia.gov/hunting/regulations/bear/ 
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Black-Bear-Mange-Brochure.pdf (DWR mange brochure)
+PDF https://dwr.virginia.gov/wp-content/uploads/media/Black-Bear-Mange-Brochure.pdf (Black Bear Mange Brochure)

@@ -1,0 +1,41 @@
+200 https://georgiawildlife.com/ 
+200 https://georgiawildlife.com/fishing/angler-resources 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/angler-award/GADNR_WRD_CertifiedScaleListing_Sept2025.pdf (Certified Scales Listing)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/regulations/2018_CommercialFishingGuide.pdf (Commercial Fishing Regulations)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/Don't%20Move%20Fish%20Poster.pdf (Don't Move Fish Poster)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/Freshwater%20Fish%20Poster.pdf (Freshwater Fish Poster)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/Georgia%20Black%20Bass_Poster.pdf (Georgia Black Bass Poster)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/Wanted%20ANS%20Poster.pdf (Wanted ANS Poster)
+200 https://georgiawildlife.com/licenses-permits-passes 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/One%20Time%20Veterans%20License%20Application%20-%2005-13-2026.pdf (One-Time Honorary Veterans Hunting &amp; Fishing License App)
+200 https://georgiawildlife.com/education 
+200 https://georgiawildlife.com/lifetimelicense 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Prices.pdf (Lifetime License Prices)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/Lifetime%20License%20Application%20-%2010-16-2024.pdf (Lifetime License Application)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Chart.pdf (What License Privilege Do I Need to Hunt/Fish This Animal?)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Privilege%20Chart.pdf (What Privileges are Included with my License?)
+200 https://georgiawildlife.com/licenses-permits-passes/choose 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Prices.pdf (License Price&nbsp;Chart)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Chart.pdf (What License Privilege Do I Need to Hunt/Fish This Animal?)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/license-applications/License%20Privilege%20Chart.pdf (What Privileges are Included with my License?)
+200 https://georgiawildlife.com/georgia-power-donation-supports-go-fish-education-center 
+200 https://georgiawildlife.com/licenseplates 
+200 https://georgiawildlife.com/regulations 
+200 https://georgiawildlife.com/locations/fishing 
+200 https://georgiawildlife.com/locations/educationcenters 
+200 https://georgiawildlife.com/hunting/huntereducation 
+200 https://georgiawildlife.com/educational-resources 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/project-wild/Georgia%20Teacher%20Resource%20Guide.pdf (Introduction to Georgia Natural History)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/Muse%20Magazine%202019.pdf (Article from Muse Magazine: Science@Work, Prescribed Burning)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/education/STEAMflyer-DRAFT_LMay-13Aug2024.pdf (STEAM Connections)
+200 https://georgiawildlife.com/Fishing/Trout 
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/Accessible%20Trout%20Fishing%20Sites_100124.pdf (Accessible Trout Fishing Sites for Anglers with Disabilities)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/2026%20Trout%20Stocking%20Frequencies%20050726.pdf (2026&nbsp;Trout Stocking Frequencies)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/Weekly_Stocking_Report.pdf (Weekly Stocking Report: Nov. 23)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/Trout%20Information%20Sheet.pdf (Trout Fishing and Role of Hatcheries Information Sheet)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/2025%20Trout%20Stocking%20Frequencies.pdf (2025 Trout Stocking Frequencies)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/TU%20Program%20Transitional%20Trouting%20in%20Fall%20DH%20Streams%20Nov%202017.pdf (Early Season DH Tips)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/tocooaDH.pdf (Toccoa River)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/amicaloladh.pdf (Amicalola Creek)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/smithdh.pdf (Smith Creek)
+PDF https://georgiawildlife.com/sites/default/files/wrd/pdf/trout/chattoogadh.pdf (Chattooga River)

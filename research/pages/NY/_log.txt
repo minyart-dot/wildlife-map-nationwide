@@ -1,0 +1,39 @@
+200 https://dec.ny.gov/ 
+PDF https://dec.ny.gov/sites/default/files/2026-03/antlerlessfaq2026.pdf (2026 Hunting Rule Changes Q &amp; A)
+200 https://dec.ny.gov/things-to-do/hunting 
+PDF https://dec.ny.gov/sites/default/files/2026-03/antlerlessfaq2026.pdf (2026 Antlerless Deer Hunting Changes Q &amp; A)
+200 https://dec.ny.gov/things-to-do/freshwater-fishing 
+200 https://dec.ny.gov/things-to-do/saltwater-fishing 
+200 https://dec.ny.gov/things-to-do/shellfishing 
+PDF https://dec.ny.gov/sites/default/files/2024-04/referenceguideharvestersshellfish.pdf (Reference Guide for All Harvesters and Shellfish Dealers (PD)
+PDF https://dec.ny.gov/sites/default/files/2025-03/newyorkvpcontrolplan.pdf (Vibrio Control Plan)
+200 https://dec.ny.gov/regulatory 
+200 https://dec.ny.gov/regulatory/regulations 
+PDF https://www.governor.ny.gov/sites/default/files/2026-02/Stakeholder_Letter_Reg_Reform.pdf (this letter from New York State Director of Operations Jacki)
+200 https://dec.ny.gov/regulatory/permits-licenses 
+200 https://dec.ny.gov/get-involved/education 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting 
+PDF https://dec.ny.gov/sites/default/files/2024-07/harvestprintandtag.pdf (Print and Tag)
+PDF https://dec.ny.gov/sites/default/files/2024-07/sportinglicenseplainpaper.pdf (Q&amp;A on the Transition from Valeron to Plain Paper Sporti)
+PDF https://dec.ny.gov/sites/default/files/2024-07/sportinglicenseplainpaper.pdf (Sporting License Plain Paper Transition Information)
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/decals 
+200 https://dec.ny.gov/things-to-do/hunting/regulations/recent-rule-changes 
+PDF https://dec.ny.gov/sites/default/files/2026-03/antlerlessfaq2026.pdf (2026 Hunting Rule Changes Q &amp; A)
+PDF https://dec.ny.gov/sites/default/files/2025-07/fishersdmsummary.pdf (Fisher Trapping Summary Flyer)
+PDF https://dec.ny.gov/sites/default/files/2026-03/huntingrulechanges25.pdf (2025 Hunting Rule Changes Q &amp; A)
+200 https://dec.ny.gov/things-to-do/hunting/hunting-trapping-regulations 
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgfeatures.pdf (Features)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htggeneralinfo.pdf (General Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htghuntaccess.pdf (Places to Hunt)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgyouthopportunities.pdf (Youth Hunt Opportunities)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgsummarypullout.pdf (2026-27 Hunting and Trapping Seasons Summary)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgbiggame.pdf (Big Game Hunting Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgsmallgamehunting.pdf (Small Game Hunting Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgturkey.pdf (Turkey Hunting Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf (Migratory Game Bird Hunting Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgfurbearer.pdf (Furbearer Hunting and Trapping Information)
+PDF https://dec.ny.gov/sites/default/files/2024-07/htgsunrisesunset.pdf (Sunrise-Sunset Table)
+PDF https://dec.ny.gov/sites/default/files/2025-07/htgwmumaps.pdf (WMU Maps)
+200 https://dec.ny.gov/things-to-do/hunting/regulations 
+PDF https://dec.ny.gov/sites/default/files/2024-07/harvestprintandtag.pdf (Print and Tag)
+PDF https://dec.ny.gov/sites/default/files/2024-07/sportinglicenseplainpaper.pdf (Q&amp;A on the Transition from Valeron to Plain Paper Sporti)

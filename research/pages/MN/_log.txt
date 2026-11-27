@@ -1,0 +1,56 @@
+200 https://www.dnr.state.mn.us/ 
+200 https://www.dnr.state.mn.us/regulations/hunting/index.html 
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (29)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (98)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (69)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (92)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (96)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (107)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (127)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (40)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (101)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (112)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/waterfowl.pdf (2025 waterfowl regulations booklet)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (Minnesota hunting and trapping regulations)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_hmong.pdf (Cov Cai Kev Yos Hav Zoov thiab Kev Cuab Ntxiab Hauv Lav Minn)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_karen.pdf (မံၣ်နံၣ်စိထၣ်တၢ်လူၤခးတၢ်မံၤလၥ်ဒီးတၢ်ဒိးထုတၢ်သိၣ်တၢ်သီတၢ်ဘျၢ)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_somali.pdf (Xeerarka Ugaarsiga Shimbiraha Biyaha ee Minnesota)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_espanol.pdf (Reglamento de Caza Y Captura de Minnesota)
+PDF https://www.dnr.state.mn.us/deer_map.pdf (Printed deer season map)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/deer_map_hmong.pdf (Minnesota lub caij tua mos lwj xyoo)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/deer_map_karen.pdf (မံၣ်နံၣ်စိထၣ် တၤဟိအခ့အခါ)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/deer_map_somali.pdf (Xilliga cowsha Minnesota ee da)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/deer_map_espanol.pdf (Temporada de ciervos Minnesota)
+PDF https://www.dnr.state.mn.us/hunting_regs.pdf (Hunting and Trapping regulations)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_hmong.pdf (Tam sim no tau muab tso rau hauv Cov Cai Yos Hav Zoov thiab )
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_karen.pdf (ခဲအံၤ ပၥ်ဃုၥ်လၢ တၢ်လူၤခးတၢ်မံၤလၥ်ဒီးတၢ်ဒိးထုတၢ်သိၣ်တၢ်သီတၢ်ဘ)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_somali.pdf (Waxaa hadda lagu daray xeerarka Ugaarsiga iyo Dabinnada)
+PDF https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs_espanol.pdf (Ahora incluido en las normas de caza y trampeo)
+200 https://www.dnr.state.mn.us/fishing/index.html 
+PDF https://files.dnr.state.mn.us/recreation/fishing/bait/castnet_app.pdf (Cast net permit application to harvest gizzard shad)
+PDF https://www.dnr.state.mn.us/fishing_regs.pdf (Minnesota fishing regulations)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/hmong_fish.pdf (Cov cai nuv ntses hauv lav Minnesota)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/karen_fish.pdf (မံၣ်နံၣ်စိထၣ် တၢ်တခွဲညၣ် တၢ်သိၣ်တၢ်သီတၢ်ဘျၢ)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/somali_fish.pdf (Sharciyada kalluumeysiga ee Minnesota)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/espanol_fish.pdf (Regulaciones de pesca de Minnesota)
+PDF https://www.dnr.state.mn.us/fishing_regs.pdf (Minnesota fishing regulations)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/hmong_fish.pdf (Cov cai nuv ntses hauv lav Minnesota)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/karen_fish.pdf (မံၣ်နံၣ်စိထၣ် တၢ်တခွဲညၣ် တၢ်သိၣ်တၢ်သီတၢ်ဘျၢ)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/somali_fish.pdf (Sharciyada kalluumeysiga ee Minnesota)
+PDF https://files.dnr.state.mn.us/rlp/regulations/fishing/espanol_fish.pdf (Regulaciones de pesca de Minnesota)
+PDF https://files.dnr.state.mn.us/recreation/fishing/low_rr/low-rr_winter.pdf (Winter fishing on Lake of the Woods and the Rainy River)
+200 https://www.dnr.state.mn.us/fishing_piers/index.html 
+200 https://www.dnr.state.mn.us/safety/index.html 
+200 https://www.dnr.state.mn.us/education/index.html 
+200 https://www.dnr.state.mn.us/education-safety/index.html 
+200 https://www.dnr.state.mn.us/features/plates/index.html 
+200 https://www.dnr.state.mn.us/licenses/index.html 
+PDF https://files.dnr.state.mn.us/rlp/licenses/total_registrations.pdf (Historical registration information)
+200 https://www.dnr.state.mn.us/licenses/agents.html 
+PDF https://files.dnr.state.mn.us/rlp/licenses/total_registrations.pdf (Historical registration information)
+200 https://www.dnr.state.mn.us/licenses/lotteries/index.html 
+200 https://www.dnr.state.mn.us/regulations/index.html 
+200 https://www.dnr.state.mn.us/licenses/military/index.html 
+PDF https://files.dnr.state.mn.us/rlp/licenses/total_registrations.pdf (Historical registration information)
+PDF https://files.dnr.state.mn.us/military/pat-0007-2025-veterans-in-nature-workbook_a11ys.pdf (nature time planner)
+200 https://www.dnr.state.mn.us/events/environmental-education-events.html 

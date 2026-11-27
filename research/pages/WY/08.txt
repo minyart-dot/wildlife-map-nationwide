@@ -1,0 +1,1097 @@
+URL: https://wgfd.wyo.gov/licenses-applications/draw-results-odds
+
+Draw Results & Odds | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ Draw Results & Odds
+View draw results and leftover drawing odds from the current and previous years. 
+ Home 
+ Licenses & Applications 
+ Draw Results & Odds 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Draw results
+Click the link below to look up your draw result information. Draw results are updated as more drawings are conducted and information becomes available. 
+ View draw results
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Drawing odds
+ The following are drawing odds and results for each species drawn. These reports are in PDF format.
+ 2026
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Cow/Calf 
+ Nonresident Random 
+ Resident Cow/Calf 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+ Ewe/Lamb 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bison 
+ Nonresident 
+ Resident 
+ Cow Bison 
+ Nonresident 
+ Resident 
+Early crane 
+ Nonresident 
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident 
+ Resident 
+ Nonresident Landowner 
+ Resident Landowner 
+Beaver 
+ All 
+Pheasant 
+ Glendo 
+Nonresident
+Resident 
+ Springer 
+ Nonresident 
+ Resident 
+ 2025
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Cow/Calf 
+ Nonresident Random 
+ Resident Cow/Calf 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+ Ewe/Lamb 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bull Bison 
+ Nonresident 
+ Resident 
+Early crane 
+ Nonresident 
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident 
+ Resident 
+Beaver 
+ All 
+Pheasant 
+ Springer 
+ Nonresident 
+ Resident 
+ 2024
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Doe/Fawn 
+ Nonresident Random 
+ Resident Doe/Fawn 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+ Landowner 
+ Nonresident Preference Point 
+ Nonresident Cow/Calf 
+ Nonresident Random 
+ Resident Cow/Calf 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+ Ewe/Lamb 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bull Bison 
+ Nonresident 
+ Resident 
+Early crane 
+ Nonresident 
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident 
+ Resident 
+Beaver 
+ All 
+Pheasant 
+ Springer 
+ Nonresident 
+ Resident 
+ 2023
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+ Ewe/Lamb 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bull Bison 
+ Nonresident 
+ Resident 
+Early crane 
+ Nonresident 
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident 
+ Resident 
+Beaver 
+ All 
+Pheasant 
+ Springer 
+ Nonresident 
+ Resident 
+ 2022
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+ Ewe/Lamb 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bull Bison 
+ Nonresident 
+ Resident 
+ Cow Bison 
+ Non-Resident 
+ Resident 
+Early crane 
+Nonresident
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident
+ Resident 
+Beaver 
+ All 
+Pheasant 
+ Glendo 
+ Nonresident 
+ Resident 
+ Springer 
+ Nonresident 
+ Resident 
+ 2021
+Answer 
+Antelope 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Deer 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Doe/Fawn 
+ Nonresident 
+ Resident 
+Elk 
+ Random Draw 
+ Nonresident 
+ Nonresident Special 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Nonresident Special 
+ Cow/Calf 
+ Nonresident 
+ Resident 
+Bighorn sheep 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Moose 
+ Random Draw 
+ Nonresident 
+ Resident 
+ Preference Points 
+ Nonresident 
+ Resident 
+Mountain goat 
+ Nonresident 
+ Resident 
+Wild bison 
+ Bull Bison 
+ Nonresident 
+ Resident 
+ Cow Bison 
+ Nonresident 
+ Resident 
+Early crane 
+ Nonresident 
+ Resident 
+Wild turkey 
+ Spring 
+ Nonresident 
+ Resident 
+ Fall 
+ Nonresident 
+ Resident 
+Beaver 
+ All 
+Pheasant 
+ Glendo 
+ Nonresident 
+ Resident 
+ Springer 
+ Nonresident 
+ Resident 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Leftover drawing odds
+ 2026
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident / Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Deer 
+ Leftover Draw 
+ Resident / Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Elk 
+ Leftover Draw 
+ Resident / Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident / Nonresident 
+Bighorn sheep 
+ Leftover Draw 
+ Resident 
+ 2025
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident/ Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Deer 
+ Leftover Draw 
+ Resident / Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Elk 
+ Leftover Draw 
+ Resident / Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident / Nonresident 
+ 2024
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident / Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Deer 
+ Leftover Draw 
+ Resident / Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident / Nonresident 
+Elk 
+ Leftover Draw 
+ Resident / Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident / Nonresident 
+ 2023
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Deer 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Elk 
+ Leftover Draw 
+ Resident/Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident/Nonresident 
+ 2022
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Deer 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Elk 
+ Leftover Draw 
+ Resident/Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident /Nonresident 
+ 2021
+Answer 
+Antelope 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Deer 
+ Leftover Draw 
+ Resident/Nonresident 
+ Doe/Fawn Leftover Draw 
+ Resident/Nonresident 
+Elk 
+ Leftover Draw 
+ Resident/Nonresident 
+ Cow/Calf Leftover Draw 
+ Resident/Nonresident 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.

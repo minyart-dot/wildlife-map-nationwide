@@ -1,0 +1,14 @@
+200 https://wdfw.wa.gov/ 
+200 https://wdfw.wa.gov/hunting/regulations 
+200 https://wdfw.wa.gov/fishing 
+200 https://wdfw.wa.gov/fishing/regulations 
+200 https://wdfw.wa.gov/fishing/shellfishing-regulations 
+200 https://wdfw.wa.gov/fishing/locations 
+200 https://wdfw.wa.gov/fishing/reports 
+200 https://wdfw.wa.gov/fishing/basics 
+200 https://wdfw.wa.gov/fishing/management 
+200 https://wdfw.wa.gov/fishing/tribal 
+200 https://wdfw.wa.gov/fishing/commercial 
+200 https://wdfw.wa.gov/fishing/contests 
+200 https://wdfw.wa.gov/fishing/monofilament-recovery 
+200 https://wdfw.wa.gov/fishing/where-to-buy-local-seafood 

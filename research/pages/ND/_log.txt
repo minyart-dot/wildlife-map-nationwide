@@ -1,0 +1,17 @@
+200 https://gf.nd.gov/ 
+200 https://gf.nd.gov/hunting 
+200 https://gf.nd.gov/buy-apply 
+200 https://gf.nd.gov/hunting/licensing 
+200 https://gf.nd.gov/hunting/lotteries 
+200 https://gf.nd.gov/licensing/residency 
+200 https://gf.nd.gov/regulations 
+200 https://gf.nd.gov/fishing/licensing 
+200 https://gf.nd.gov/regulations/fishing 
+PDF https://gf.nd.gov/gnf/regulations/docs/fish/proc-fishing-2026.pdf (scanned copy of the signed proclamation is also available)
+PDF https://gf.nd.gov/gnf/regulations/docs/fish/Fishing-Guide-2026-2028.pdf ()
+200 https://gf.nd.gov/fishing/paddlefish-snagging 
+PDF https://gf.nd.gov/gnf/maps/fishing/psa.pdf (Printable Map (pdf))
+200 https://gf.nd.gov/fishing/open-water 
+200 https://gf.nd.gov/fishing/ice-fishing 
+200 https://gf.nd.gov/fishing/virtual-mentor 
+200 https://gf.nd.gov/fishing/report-a-tagged-fish 

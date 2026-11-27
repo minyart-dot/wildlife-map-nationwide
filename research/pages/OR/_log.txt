@@ -1,0 +1,18 @@
+200 https://www.dfw.state.or.us/ 
+PDF https://www.dfw.state.or.us/fish/CRP/docs/coastal_coho/reference/ODEQ/DEQFinalReport.pdf (Oregon Plan for Salmon and Watersheds)
+403 https://www.dfw.state.or.us/resources/hunting/ 
+200 https://www.dfw.state.or.us/education/index.asp 
+200 https://www.dfw.state.or.us/education/angling/index.asp 
+200 https://www.dfw.state.or.us/education/hunter/ 
+200 https://www.dfw.state.or.us/wildlife/license_permits_apps/wildlife_control_operator_contacts.asp 
+200 https://www.dfw.state.or.us/education/hunter/archery/index.asp 
+200 https://www.dfw.state.or.us/education/hunter/range_development.asp 
+200 https://dfw.state.or.us/resources/licenses_regs/agents.asp 
+PDF https://dfw.state.or.us/resources/licenses_regs/docs/How%20to%20Sell%20a%20controlled%20hunt%20application.pdf (How to Sell a controlled hunt application)
+PDF https://dfw.state.or.us/resources/licenses_regs/docs/Electronic_funds_transfer.pdf (Electronic funds transfer form)
+PDF https://dfw.state.or.us/resources/licenses_regs/docs/Agent_Retail_Information_form.pdf (Agent retail information form)
+PDF https://dfw.state.or.us/resources/licenses_regs/docs/ODFW_License_Agent_Contract.pdf (ODFW license agent contract)
+404 https://www.dfw.state.or.us/online_license_sales/index.asp 
+404 https://dfw.state.or.us/resources/licenses_regs/Grants,%20Tax%20Incentives 
+200 https://dfw.state.or.us/resources/licenses_regs/training/big-game-apps-agent/index.html 
+200 https://dfw.state.or.us/resources/licenses_regs/training/group-purchase-in-els/index.html 

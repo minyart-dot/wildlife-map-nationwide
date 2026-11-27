@@ -1,0 +1,14 @@
+200 https://www.agfc.com/ 
+200 https://www.agfc.com/hunting/ 
+200 https://www.agfc.com/resources/licensing/ 
+200 https://www.agfc.com/education/hunter-education/ 
+200 https://www.agfc.com/education/boater-education/ 
+200 https://www.agfc.com/education/education-outreach/ 
+200 https://www.agfc.com/education/volunteer/ 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Anglers 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Hunters 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Landowners 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Families 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Women 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Youth 
+200 https://www.agfc.com/education/search/?wp_prod_searchable_posts%5BrefinementList%5D%5Btaxonomies_hierarchical.category.lvl2%5D%5B0%5D=Education%20%3E%20Group%20%3E%20Educators 

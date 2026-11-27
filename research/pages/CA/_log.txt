@@ -1,0 +1,14 @@
+200 https://wildlife.ca.gov/ 
+200 https://wildlife.ca.gov/Regulations 
+200 https://wildlife.ca.gov/Fishing 
+200 https://wildlife.ca.gov/Licensing 
+200 https://wildlife.ca.gov/LicenseApp 
+200 https://fgc.ca.gov/Regulations/Current/Mammals 
+200 https://wildlife.ca.gov/Regulations/Nor-Cal-Shoot-Times 
+200 https://wildlife.ca.gov/Regulations/So-Cal-Shoot-Times 
+200 https://fgc.ca.gov/Regulations/Current/Upland-Game-Birds 
+200 https://fgc.ca.gov/Regulations/Current/Waterfowl 
+200 https://wildlife.ca.gov/Hunting/Nonlead-Ammunition 
+200 https://wildlife.ca.gov/Notices/Regulations 
+200 https://fgc.ca.gov/Regulations/Current 
+200 https://wildlife.ca.gov/Fishing/Inland/SHARE 
