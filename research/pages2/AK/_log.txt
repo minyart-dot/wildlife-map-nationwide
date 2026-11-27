@@ -1,0 +1,23 @@
+200 https://www.adfg.alaska.gov/ 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=invasive.regulations 
+403 https://www.adfg.alaska.gov/store/ -> https://store.adfg.alaska.gov/ 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntered.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntered.basichunter 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntered.bowhunter 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=outdooreducation.huntered 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntered.onlinecourses&classtype=h 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntered.onlinecourses&classtype=b 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=license.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=uselicense.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=uselicense.do_i_need_permit 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=fishlicense.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=license.general 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=aquaticfarming.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=hatcheries.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.main 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=waterfowlhunting.requirements 
+200 https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.guiding 
+200 https://www.fws.gov/service/buy-duck-stamp-or-e-stamp -> https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/services/purchase-hunting-license 
+200 https://www.fws.gov/services/purchase-fishing-license 

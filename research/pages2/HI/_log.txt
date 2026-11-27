@@ -1,0 +1,23 @@
+200 https://dlnr.hawaii.gov/dofaw/ 
+200 https://hunting.ehawaii.gov/hunting/license.html 
+200 https://hunting.ehawaii.gov/hunting/exemptionRequestForm.html 
+200 https://gohunthawaii.ehawaii.gov/public/tags 
+200 https://gohunthawaii.ehawaii.gov/public/welcome.html 
+200 https://gohunthawaii.ehawaii.gov/public/basic-classes.html 
+200 https://gohunthawaii.ehawaii.gov/public/tags/6e-19a2346c33dc8482/purchase -> https://gohunthawaii.ehawaii.gov/public/public-login.html 
+200 https://gohunthawaii.ehawaii.gov/public/tags/70-3b5880b28c3b2cca/purchase -> https://gohunthawaii.ehawaii.gov/public/public-login.html 
+200 https://gohunthawaii.ehawaii.gov/public/tags/6b--16c0ace153e533c/purchase -> https://gohunthawaii.ehawaii.gov/public/public-login.html 
+200 https://dlnr.hawaii.gov/dofaw/permits/ 
+200 https://dlnr.hawaii.gov/dofaw/permits -> https://dlnr.hawaii.gov/dofaw/permits/ 
+200 https://filmoffice.hawaii.gov/permit-procedures/ 
+200 https://dlnr.hawaii.gov/forestry/frs/permitting/research/ 
+200 https://outdoor.hawaii.gov/camping/ 
+200 https://dofaw.ehawaii.gov/permitting/ 
+404 https://dlnr.hawaii.gov/dofaw/permits/jack.f.reef.researcher@hawaii.gov 
+200 https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/ 
+200 https://dlnr.hawaii.gov/recreation/nah/off-highway-vehicles-ohv/ 
+200 https://filmoffice.hawaii.gov/state-film-permits/ 
+200 https://filmoffice.hawaii.gov/news/certificate-of-insurance/ -> https://filmoffice.hawaii.gov/certificate-of-insurance/ 
+200 https://filmoffice.hawaii.gov/film-permit-application/ 
+200 https://filmoffice.hawaii.gov/water-activities/ 
+200 https://filmoffice.hawaii.gov/film-permitting/certificate-of-insurance/ -> https://filmoffice.hawaii.gov/certificate-of-insurance/ 

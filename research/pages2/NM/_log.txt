@@ -1,0 +1,14 @@
+503 https://wildlife.dgf.nm.gov/ 
+503 https://wildlife.dgf.nm.gov/hunting/ 
+503 https://wildlife.dgf.nm.gov/home/contact/license-vendors/ 
+503 https://wildlife.dgf.nm.gov/education/hunter-education/ 
+503 https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/hunting-license-donations/ 
+503 https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/license-vendor-list/ 
+503 https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/exceptions-license-information/ 
+503 https://wildlife.dgf.nm.gov/fishing/ 
+503 https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-fishing-rules-and-info/?ind=54198 
+503 https://wildlife.dgf.nm.gov/fishing/licenses-permits/fishing-license-vendor-list/ 
+503 https://wildlife.dgf.nm.gov/fishing/licenses-permits/ 
+503 https://wildlife.dgf.nm.gov/fishing/fish-vendors/ 
+503 https://wildlife.dgf.nm.gov/fishing/weekly-report/ 
+503 https://wildlife.dgf.nm.gov/fishing/fishing-conditions-trip-planner/ 

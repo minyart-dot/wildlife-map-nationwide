@@ -1,0 +1,22 @@
+200 https://www.in.gov/dnr/fish-and-wildlife/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/sport-license-finder 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits -> https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/about-us/funding-and-license-sales 
+200 https://www.in.gov/dnr/fish-and-wildlife/indiana-fish-and-wildlife-online-license-system -> https://www.gooutdoorsin.com/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/canada-geese-management/harassment-hunting-and-permits 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees -> https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/about-us -> https://www.in.gov/dnr/fish-and-wildlife/about-us/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/permits-commercial-licenses -> https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/permits-commercial-licenses/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/trapping/licensed-fur-buyers 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/indiana-hunting-and-fishing-retailers -> https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/indiana-hunting-and-fishing-retailers/ 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/disabled-veterans 
+200 https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/authorized-retailers 
+200 https://epermits.fws.gov/eRCGR/geSI.aspx -> https://apps.fws.gov/rcgr/ 
+200 https://www.fws.gov/program/migratory-bird-permits/permit-types-and-forms 
+200 https://www.fws.gov/services/purchase-hunting-license 
+200 https://www.fws.gov/services/purchase-fishing-license 
+200 https://fwp.mt.gov/buyandapply/hunting-licenses 
+200 https://gf.nd.gov/buy-apply 
+200 https://gf.nd.gov/licensing/resident 
+200 https://gf.nd.gov/licensing/nonresident 

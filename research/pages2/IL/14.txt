@@ -1,0 +1,18 @@
+URL: https://dnr2.illinois.gov/TimberBuyersApplication/Contact
+
+Timber Buyer Harvest Fee Report 
+ Timber Buyer License Application/Harvest Fee Home 
+ Contact Us 
+Contact Information: 
+ DNR.Timber@illinois.gov 
+ Illinois Department of Natural Resources, Division of Forestry
+ One Natural Resources Way
+ Springfield, Illinois 62702
+(217) 785-4984 
+Website: 
+ IDNR Timber Buyer Information
+
+LINKS (label -> address):
+Timber Buyer License Application/Harvest Fee Home -> https://dnr2.illinois.gov/TimberBuyersApplication
+Contact Us -> https://dnr2.illinois.gov/TimberBuyersApplication/Contact
+IDNR Timber Buyer Information -> https://dnr.illinois.gov/lpr/timberbuyerinformation.html

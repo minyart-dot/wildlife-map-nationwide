@@ -1,0 +1,23 @@
+200 https://www.wildlifedepartment.com/ 
+200 https://www.wildlifedepartment.com/licensing/new-licensing-system-faq 
+200 https://www.wildlifedepartment.com/education/hunter-ed 
+200 https://www.wildlifedepartment.com/education/hunter-ed/online-hunter-ed 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education 
+403 https://www.ksoutdoors.gov/programs-services/education-programs/hunter-education 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/apprentice-hunter-program 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/bowhunter-education 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/hunter-ed-study-guide-order-form 
+200 https://mdc.mo.gov/permits/apprentice-hunter-authorization 
+200 https://mdc.mo.gov/buypermits -> https://mdc-web.s3licensing.com/ 
+200 https://mdc.mo.gov/apprentice-hunter-program -> https://mdc.mo.gov/hunting-trapping/hunter-education/apprentice-hunter-program 
+200 https://www.wildlifedepartment.com/licensing/disability-license 
+200 https://www.wildlifedepartment.com/licensing/lifetime-license 
+200 https://www.wildlifedepartment.com/licensing/regs/license-fees 
+200 https://www.wildlifedepartment.com/licensing/regs/residency-definitions 
+200 https://www.wildlifedepartment.com/licensing/regs/license-requirements 
+200 https://www.wildlifedepartment.com/licensing/regs/license-exemptions 
+200 https://www.wildlifedepartment.com/hunting/regs/hunter-education-requirements 
+200 https://www.wildlifedepartment.com/licensing/other-permits-and-licenses 
+200 https://mdc.mo.gov/permits 
+200 https://mdc.mo.gov/permits/permit-exemptions 
+200 https://mdc12.mdc.mo.gov/applications/groupfishingpermit 

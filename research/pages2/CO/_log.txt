@@ -1,0 +1,22 @@
+200 https://cpw.state.co.us/ 
+200 https://cpw.state.co.us/parks-passes 
+200 https://cpw.state.co.us/hunting/education-outreach -> https://cpw.state.co.us/activities/hunting/education-and-outreach 
+200 https://cpw.state.co.us/activities/hunting/education-and-outreach/become-hunting-mentor 
+200 https://cpw.state.co.us/activities/hunting/education-and-outreach 
+200 https://cpw.state.co.us/hunting/big-game/over-counter-license -> https://cpw.state.co.us/activities/hunting/big-game/over-counter-otc-licenses 
+200 https://cpw.state.co.us/acceptable-identification-purchase-license 
+200 https://cpw.state.co.us/hunting/big-game/auction-and-raffle-licenses -> https://cpw.state.co.us/activities/hunting/big-game/auction-and-raffle-licenses 
+200 https://cpw.state.co.us/activities/hunting/big-game/auction-and-raffle-licenses 
+200 https://cpw.state.co.us/hunting/big-game/leftover-remaining-and-reissued-licenses -> https://cpw.state.co.us/activities/hunting/big-game/leftover-remaining-and-reissued-licenses 
+200 https://cpw.state.co.us/activities/hunting/hunters-military 
+200 https://cpw.state.co.us/activities/fishing-licenses-and-dates -> https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates 
+200 https://cpw.state.co.us/special-wildlife-licenses 
+200 https://cpw.state.co.us/activities/hunting/big-game/leftover-remaining-and-reissued-licenses 
+200 https://cpw.state.co.us/activities/hunting/big-game/over-counter-otc-licenses 
+200 https://cpw.state.co.us/hunting/big-game/qualifying-license -> https://cpw.state.co.us/activities/hunting/big-game/qualifying-license 
+200 https://cpw.state.co.us/activities/hunting/big-game/qualifying-license 
+200 https://cpw.state.co.us/activities/hunting-license-refunds-reversals-and-exchanges -> https://cpw.state.co.us/activities/hunting/big-game/hunting-license-refunds-reversals-and-exchanges 
+200 https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates 
+200 https://www.fws.gov/service/permits -> https://www.fws.gov/services/permits 
+200 https://cpw.state.co.us/wildlife-rehabilitation-licenses 
+200 https://cpw.state.co.us/activities/hunting/turkey-hunting 

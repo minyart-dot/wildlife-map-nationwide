@@ -1,0 +1,34 @@
+URL: https://huntered.dcnr.alabama.gov/
+
+DNCR Hunter Education 
+ An Official Web site of Alabama Department of Conservation and Natural Resources
+DCNR Hunter Education Websites 
+ Public Access Site
+ Public Hunter Education Site
+ Site for the public to find Hunter Ed Classes or get Duplicate Cards
+ Instructor Sites
+ Hunter Education Instructor Site
+ (Restricted)
+ Site for Instructors to process Hunter Ed
+ Classes
+ DCNR Restricted Sites
+ DCNR Hunter Education Administrative Site
+ (Restricted)
+ Site for the DCNR Hunter Ed Office
+ Hunter Education Number Lookup Site
+ (Restricted)
+ Site for Verifying Hunter Ed Card Numbers
+ Please contact DCNR Help Desk to request adding or removing authorized users functionalities in DCNR restricted sites.
+ https://sdp.dcnr.alabama.gov:8600/
+ www.outdooralabama.com 
+ Accessibility Concerns 
+ ADCNR &copy; 
+ Alabama Department of Conservation and Natural Resources
+ &copy; 
+ | 64 N. Union Street, Suite 468 - Montgomery, Alabama 36130
+
+LINKS (label -> address):
+Public Hunter Education Site -> https://huntered.dcnr.alabama.gov/public/
+Hunter Education Instructor Site -> https://huntered.dcnr.alabama.gov/instructors/
+DCNR Hunter Education Administrative Site -> https://huntered.dcnr.alabama.gov/admin/
+Hunter Education Number Lookup Site -> https://huntered.dcnr.alabama.gov/Number/

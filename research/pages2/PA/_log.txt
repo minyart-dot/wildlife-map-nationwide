@@ -1,0 +1,24 @@
+200 https://www.pa.gov/agencies/pgc 
+200 https://www.pa.gov/agencies/pgc/education/explore-bowhunting 
+200 https://www.pa.gov/agencies/pgc/about-us/get-involved/make-a-purchase 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits 
+200 https://www.pa.gov/services/pgc/purchase-a-mentored-hunting-permit 
+200 https://www.huntfish.pa.gov/ 
+200 https://www.pa.gov/agencies/pgc/education/hunter-trapper-education.html -> https://www.pa.gov/agencies/pgc/education/hunter-trapper-education 
+0 https://www.huntfish.pa.gov/lookupaccount TypeError: fetch failed
+0 https://huntfish.pa.gov/lookupaccount?redirectUrl=/products/catalog/item/900 TypeError: fetch failed
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/license-types 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/permits-for-hunters-with-disabilities 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/special-hunt-applications 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/licensing-faqs 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/antlerless-deer-license 
+200 https://www.pa.gov/services/pgc/apply-for-an-elk-license 
+200 https://www.pa.gov/agencies/pgc/landowner-resources/deer-management-assistance-program 
+200 https://www.pa.gov/services/pgc/become-a-license-issuing-agent 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits.html -> https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits 
+200 https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/antlerless-deer-license.html -> https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/antlerless-deer-license 
+200 https://www.fishandboat.com/Boating/Register-Title-Boat/Pages/Launch-Permit-Agents.aspx -> https://www.pa.gov/agencies/fishandboat/about-us/affiliates/licensing-agents 
+200 https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit 
+200 https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit/buy-redeem-gift-vouchers 
+200 https://www.pa.gov/agencies/fishandboat/fishing/regulations/mentored-youth-program 
+200 https://www.pa.gov/services/fishandboat/buy-a-fishing-permit 

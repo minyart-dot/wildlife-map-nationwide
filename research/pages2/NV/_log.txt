@@ -1,0 +1,22 @@
+200 https://www.ndow.org/ 
+200 https://www.ndow.org/apply-buy/boat-titling-registration-and-more/ 
+200 https://www.ndow.org/apply-buy/fishing/ 
+200 https://www.ndow.org/apply-buy/apply-buy-hunting/ 
+200 https://www.ndow.org/apply-buy/ 
+200 https://www.ndow.org/apply-buy/apply-buy-slaps/ 
+200 https://www.fws.gov/service/buy-duck-stamp-or-e-stamp -> https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/services/purchase-hunting-license 
+200 https://www.fws.gov/services/purchase-fishing-license 
+200 https://www.fws.gov/service/buy-duck-stamp-commemorative-products 
+200 https://fwp.mt.gov/buyandapply/hunting-licenses 
+200 https://gf.nd.gov/buy-apply 
+200 https://gf.nd.gov/licensing/resident 
+200 https://gf.nd.gov/licensing/nonresident 
+200 https://gf.nd.gov/watercraft/registration 
+200 https://fwp.mt.gov/buyandapply 
+200 https://fwp.mt.gov/buyandapply/fishinglicenses 
+200 https://fwp.mt.gov/buyandapply/conservation-license 
+200 https://fwp.mt.gov/buyandapply/fees-and-general-information 
+200 https://fwp.mt.gov/buyandapply/registerboatsandvehicles 
+200 https://fwp.mt.gov/buyandapply/outfitter-licenses 

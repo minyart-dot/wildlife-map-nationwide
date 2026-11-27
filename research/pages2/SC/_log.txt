@@ -1,0 +1,24 @@
+200 https://www.dnr.sc.gov/ 
+200 https://www.dnr.sc.gov/purchase.html 
+200 https://www.dnr.sc.gov/licensing.html 
+200 https://www.dnr.sc.gov/licenses/genlicense.html 
+200 https://www.dnr.sc.gov/education/hunted.html 
+200 https://www.dnr.sc.gov/licenses/pricingresident.html 
+200 https://www.dnr.sc.gov/licenses/pricingnonresident.html 
+200 https://www.dnr.sc.gov/licenses/pricingmilitary.html 
+200 https://www.dnr.sc.gov/licenses/lifetime.html 
+200 https://www.dnr.sc.gov/disabled.html 
+200 https://www2.dnr.sc.gov/customerprivilegesportal 
+200 http://www.dnr.sc.gov/purchase.html -> https://www.dnr.sc.gov//purchase.html 
+200 https://www.dnr.sc.gov//purchase.html 
+200 https://www.dnr.sc.gov/licenses/pricing.html 
+200 https://www.dnr.sc.gov/licenses/huntinglicense.html 
+200 https://www.dnr.sc.gov/licenses/customerid.html 
+200 https://www.dnr.sc.gov/licenses/faqs.html 
+404 https://www.dnr.sc.gov/legallicense.html 
+200 https://www.dnr.sc.gov/wildlife/smallgame/birddog.html 
+200 https://www.dnr.sc.gov/licenses/commercialpricing.html 
+200 https://www.dnr.sc.gov/marine/shellfish/culturepermits.html 
+404 https://www.dnr.sc.gov/licenses/maps.html 
+200 https://www.dnr.sc.gov//licensing.html 
+200 https://www.dnr.sc.gov//licenses/genlicense.html 

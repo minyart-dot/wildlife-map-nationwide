@@ -1,0 +1,90 @@
+URL: https://www.huntfish.pa.gov/
+
+HuntFishPA - Home 
+ Skip to content 
+ Official Website 
+ of the Commonwealth of Pennsylvania 
+The .gov means its official. 
+Local, state, and federal government websites often end in .gov. Commonwealth of Pennsylvania government websites and email systems use "pennsylvania.gov" or "pa.gov" at the end of the address. Before sharing sensitive or personal information, make sure you're on an official state website. 
+ Toggle navigation Menu 
+ Fishing 
+ Where to go Fishing? 
+ Issuing Agent Locator 
+ Fishing Programs 
+ Rules and Regulations 
+ Guest Account 
+ How to Buy a Pennsylvania Fishing License and/or Permit 
+ Hunting 
+ Where to go Hunting? 
+ Issuing Agent Locator 
+ Hunter Education 
+ Hunting Trapping Digest 
+ License Catalog 
+ Lottery Catalog 
+ Season Highlights 
+ Purchase Merchandise 
+ Antlerless Deer 
+ Antlerless Deer Quota 
+ Antlerless Deer Licenses FAQ 
+ DMAP Unit Search 
+ Shooting Range 
+ Buy Shooting Range Permit 
+ Public Shooting Ranges 
+ Pennsylvania NASP 
+ Boating 
+ Where to go Boating? 
+ Registration Agents 
+ Launch Permit Agents 
+ Titling Forms 
+ Safety Programs 
+ Rules and Regulations 
+ How to Renew a Pennsylvania Boat Registration 
+ How to Buy a Pennsylvania Launch Permit 
+ Notice of Stocking 
+ Notice of Stocking Webpage 
+ Notice of Stocking FAQ 
+ Notice of Stocking Video 
+ Submit Notice of Stocking 
+ Report a Harvest 
+ Report Your Harvest (Sign in Required) 
+ Report Non-Tag Harvest 
+ CWD Testing Results 
+Powered by Tyler Technologies 
+ Buy Pennsylvania Hunting and Fishing Licenses 
+ Other products available are:
+Boat Registration Renewals, Permits/Stamps, Gift Vouchers, Merchandise, Elk Applications, PA Angler & Boater and PA Game News Subscriptions, and Donations. 
+ LOG IN TO ACCOUNT 
+ Create a new account if you have never used HuntFishPA. 
+ CREATE NEW ACCOUNT 
+ Report harvest with tag number or log in to HuntFishPA to view all tags. 
+ REPORT HARVEST 
+Support Error 
+Agent Id not found 
+LEARN 
+ PFBC Website 
+ PA Boating Handbook 
+ PFBC Events 
+ PFBC Summary Book 
+JOIN 
+ PGC Website 
+ Hunter Safety 
+ PGC Events 
+ Hunting & Trapping Digest 
+CONTACT 
+Contact Support: 1-800-838-4431 
+ Privacy Policy 
+ Online Help 
+Copyright © 2026 Powered by Tyler Technologies 
+Build: OOD-11448-20260824202149 / OOD-11448-20260824202149
+
+LINKS (label -> address):
+How to Buy a Pennsylvania Fishing License and/or Permit -> https://youtu.be/ubiSuHXGdRA
+Hunter Education -> https://www.pa.gov/agencies/pgc/education/hunter-trapper-education.html
+License Catalog -> https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/license-types
+Lottery Catalog -> https://www.pa.gov/services/pgc/apply-for-an-elk-license
+Purchase Merchandise -> https://www.huntfish.pa.gov/lookupaccount
+Antlerless Deer Licenses FAQ -> https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/antlerless-deer-license.html
+Buy Shooting Range Permit -> https://huntfish.pa.gov/lookupaccount?redirectUrl=/products/catalog/item/900
+Launch Permit Agents -> https://www.fishandboat.com/Boating/Register-Title-Boat/Pages/Launch-Permit-Agents.aspx
+How to Buy a Pennsylvania Launch Permit -> https://youtu.be/SVljzTnrOX0
+Hunter Safety -> https://www.pa.gov/agencies/pgc/education/hunter-trapper-education.html

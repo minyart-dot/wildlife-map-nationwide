@@ -1,0 +1,22 @@
+200 https://gfp.sd.gov/ 
+200 https://gfp.sd.gov/forms -> https://gfp.sd.gov/forms/ 
+200 https://gfp.sd.gov/forms/furPurchase -> https://gfp.sd.gov/forms/furpurchase/ 
+200 https://gfp.sd.gov/hunt-fish-license/ 
+200 https://gfp.sd.gov/youth-mentored/ 
+200 https://gfp.sd.gov/license-requirements -> https://gfp.sd.gov/license-requirements/ 
+200 https://gfp.sd.gov/hunter-education/ 
+200 https://gfpga.sd.gov/outdoor-learning/hunter-education/Search.aspx 
+200 https://gfp.sd.gov/hunt-fish-license -> https://gfp.sd.gov/hunt-fish-license/ 
+200 https://gfp.sd.gov/habitat-conservation-license-plate/ 
+200 https://gfp.sd.gov/crossbow-permit/ 
+200 https://gfp.sd.gov/disabled-hunter/ 
+200 https://gfp.sd.gov/disabled-angler -> https://gfp.sd.gov/disabled-angler/ 
+200 https://gfp.sd.gov/vet-pow/ 
+200 https://gfp.sd.gov/terminally-ill-hunter -> https://gfp.sd.gov/terminally-ill-hunter/ 
+200 https://gfp.sd.gov/bait-dealer/ 
+200 https://gfp.sd.gov/private-hatcheries/ 
+200 https://gfp.sd.gov/nonresident-furbearer/ 
+200 https://gfp.sd.gov/fur-dealer/ 
+200 https://gfp.sd.gov/forms/trappingpermit -> https://gfp.sd.gov/forms/trappingpermit/ 
+200 https://gfp.sd.gov/forms/endangeredSpecies -> https://gfp.sd.gov/forms/endangeredspecies/ 
+200 https://gfp.sd.gov/falconry-permit -> https://gfp.sd.gov/falconry-permit/ 

@@ -1,0 +1,24 @@
+200 https://www.mdwfp.com/ 
+200 https://www.mdwfp.com/hunting-license-requirements -> https://www.mdwfp.com/licenses-permits/hunting-license-requirements 
+200 https://www.mdwfp.com/fishing-license-requirements -> https://www.mdwfp.com/licenses-permits/fishing-license-requirements 
+200 https://www.mdwfp.com/licenses-permits/hunting-license-requirements 
+200 https://www.mdwfp.com/licenses-permits/fishing-license-requirements 
+200 https://www.mdwfp.com/licenses-permits 
+200 https://www.mdwfp.com/enforcement-education/hunter-education 
+403 https://www.ms.gov/mdwfp/licensing/login 
+200 https://education.mdwfp.com/Web/HECard/FindParticipant?_ga=2.160102836.883136603.1715967904-1418807257.1715701964 
+200 https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices 
+200 https://www.mdwfp.com/permits-applications -> https://www.mdwfp.com/licenses-permits/permits-applications 
+200 https://www.mdwfp.com/licenses-permits/mdwfp-huntfish-app 
+200 https://www.mdwfp.com/news/how-auto-renew-your-license 
+200 https://go.mdwfp.com/autorenew2026 -> https://licensing.outdoors.ms/ 
+200 https://www.mdwfp.com/licenses-permits/license-system-account-management 
+200 https://www.mdwfp.com/licenses-permits/license-system-frequently-asked-questions 
+200 https://www.mdwfp.com/licenses-permits/permits-applications 
+200 https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/alligator-program 
+200 https://www.mdwfp.com/wildlife-hunting/wildlife-species-program/alligator-program/2024-ms-alligator-license-purchase-instructions 
+403 https://www.ms.gov/mdwfp/acp/account/login 
+200 https://xnet2.mdwfp.com/homochitto -> https://xnet2.mdwfp.com/homochitto/DogPermit/userlookup 
+200 https://www.mdwfp.com/wildlife-hunting/light-goose-permit-application 
+200 https://www.mdwfp.com/spring-turkey-permit 
+200 https://www.mdwfp.com/node/549 -> https://www.mdwfp.com/licenses-permits 

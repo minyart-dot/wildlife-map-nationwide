@@ -1,0 +1,24 @@
+200 https://dec.ny.gov/ 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/decals 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/sales-summary 
+200 https://dec.ny.gov/regulatory/permits-licenses 
+200 https://dec.ny.gov/environmental-protection/oil-gas/well-owner-and-applicants-information-center/operator-responsibilities/plugging-requirements 
+200 https://dec.ny.gov/things-to-do/hunting/deer-bear/deer-management-permits 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use 
+200 https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/free-clinics 
+200 https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/hunting-license 
+200 https://dec.ny.gov/things-to-do/hunting/hunter-education 
+200 https://dec.ny.gov/things-to-do/hunting/hunter-education/online-course-offerings 
+200 https://dec.ny.gov/things-to-do/hunting/hunter-education/courses-certifications -> https://dec.ny.gov/things-to-do/hunting/hunter-education/in-person-course-offerings 
+200 https://dec.ny.gov/things-to-do/hunting/hunter-education/in-person-course-offerings 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/trapping 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/lifetime 
+200 https://dec.ny.gov/things-to-do/hunting/deer-bear/junior-big-game 
+404 https://dec.ny.gov/cdn-cgi/l/email-protection 
+200 https://dec.ny.gov/media/41291 -> https://dec.ny.gov/sites/default/files/2024-08/ythpermform.pdf 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/free-reduced-fee 
+200 https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/donations-for-recreation-wildlife 

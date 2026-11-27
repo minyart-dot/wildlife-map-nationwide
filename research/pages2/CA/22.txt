@@ -1,0 +1,48 @@
+URL: https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType
+
+Public List Search
+ CA.gov 
+ Official website of the 
+ State of California 
+ Contact Us 
+State of California 
+Department of Fish and Wildlife 
+ Toggle navigation 
+ Home 
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Home 
+ Customer Login / Register 
+ Guest 
+ Tabs
+ Home 
+ Customer Login / Register 
+ Guest 
+ Quick Links
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Contact Us 
+ Enter Search Criteria 
+ Type: 
+ [Select One] 
+ Guide 
+ If you are experiencing difficulty using this application and need assistance,
+ Contact Aspira 
+ for support. (Support Hours: Mon-Friday 5AM to 4PM PST Sat – Sun 5AM to 2PM PST). 
+ Back to Top 
+ - Contact CDFW 
+ - Conditions of Use 
+ - Privacy Policy 
+ Copyright © 2026 State of California. All Rights Reserved. Version: 2610.4.9.6103
+
+LINKS (label -> address):
+Find License Agent -> https://www.licenses.wildlife.ca.gov/internetsales/OutletSearch/FindOutlet
+Find Licensed Guide -> https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType
+Tabs -> https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType
+Back to Top -> https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType

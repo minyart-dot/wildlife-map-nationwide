@@ -1,0 +1,22 @@
+200 https://www.agfc.com/ 
+200 https://www.agfc.com/education/hunter-education/ 
+200 https://www.agfc.com/hunting/where-to-hunt/leased-land-permits/ 
+200 https://www.agfc.com/hunting/waterfowl/special-waterfowl-permit-hunts/ 
+200 https://www.agfc.com/hunting/turkey/turkey-permits/ 
+200 https://www.agfc.com/resources/licensing/agfc-owned-wma-lake-conservation-permit-wmc/ 
+200 https://www.agfc.com/news/permit-based-waterfowl-hunting-opportunities-expanded-applications-begin-nov-12/ 
+200 https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/ 
+200 https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/ 
+200 https://www.agfc.com/resources/licensing/commercial-licenses/ 
+200 https://www.agfc.com/resources/licensing/disability-mobility-impaired-65-plus-military-retiree-lifetime-licenses/ 
+200 http://www.agfc.com/license -> https://ar-licensing.s3licensing.com/ 
+200 http://www.agfc.com/hunting/waterfowl/special-waterfowl-permit-hunts -> https://www.agfc.com/hunting/waterfowl/special-waterfowl-permit-hunts/ 
+200 https://www.agfc.com/resources/licensing/disability-mobility-impaired-65-plus-military-retiree-lifetime-licenses/' -> https://www.agfc.com/resources/licensing/disability-mobility-impaired-65-plus-military-retiree-lifetime-licenses/ 
+200 https://www.agfc.com/hunting/ 
+200 https://www.agfc.com/news/permit-application-period-winding-down-for-upcoming-dove-hunting-season/ 
+200 https://www.agfc.com/news/agfcs-permit-dove-hunt-application-process-begins-aug-1/ 
+200 https://www.agfc.com/news/renewing-your-hunting-license-contributes-to-conservation/ 
+200 https://www.agfc.com/news/get-an-extra-shot-to-score-an-elk-hunting-permit-at-the-buffalo-river-elk-festival/ 
+200 https://www.agfc.com/news/apply-for-a-wma-deer-permit-hunt-by-july-1/ 
+200 http://www.agfc.com/licenses -> https://ar-licensing.s3licensing.com/ 
+200 https://www.agfc.com/education/wma-deer-hunt-permits/ 

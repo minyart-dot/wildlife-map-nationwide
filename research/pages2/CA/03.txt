@@ -1,0 +1,417 @@
+URL: https://www.licenses.wildlife.ca.gov/internetsales/CustomerSearch/Begin
+
+Customer Search
+ CA.gov 
+ Official website of the 
+ State of California 
+ Contact Us 
+State of California 
+Department of Fish and Wildlife 
+ Toggle navigation 
+ Home 
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Home 
+ Customer Login / Register 
+ Guest 
+ Tabs
+ Home 
+ Customer Login / Register 
+ Guest 
+ Quick Links
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Contact Us 
+Customer Search 
+CUSTOMER RECORD 
+To create or retrieve a customer record, you must search for an existing profile by completing the Customer Search Criteria below. If no existing record is located, the Create New Customer Record button will be enabled.
+Do not create a new customer record if you have already purchased a license. 
+New customer records are inactivated 24-48 hours after creation if no licenses are purchased. 
+ For assistance, contact CDFW at (916) 928-2537 or LRB@wildlife.ca.gov .
+ Customer Search Criteria 
+All information collected during the registration process is specific to the individual that will be utilizing the license.
+Enter a date of birth and last name of the individual for whom you wish to purchase a license. 
+Do not enter a suffix (Jr, Sr, III, etc.) in the last name field. 
+ Date of Birth (MM/DD/YYYY): 
+ Last Name: 
+ Date of Birth: 
+ Last Name: 
+GUEST CUSTOMERS - NO CUSTOMER RECORD REQUIRED 
+The following items may be purchased without a customer record under the Guest option. 
+Gift Vouchers (not a valid license until redeemed for a resident sport fishing license) 
+2-Day Waterfowl Area Passes (for hunting purposes) 
+1-Day CDFW Lands Passes that allow access to specific CDFW sites (not required with a valid hunting or fishing license) 
+Warden Stamps to help support CDFW Law Enforcement 
+Pay Environmental Filing Fees 
+Pay Scientific Collecting Permit Fees 
+ Guest Customer 
+ Continue as Guest 
+ Select Official Document ID Type 
+ Existing Customers : select the GO ID from the Identity Type dropdown and enter the GO ID number as printed on your existing CDFW license (above the customer name), or select the Identity Type that was used to create the customer record and enter the corresponding number. 
+ New Customers : to create a customer record and obtain a GO ID (permanent CDFW customer number), select one of the Acceptable Identity Types (listed below) from the Identity Type dropdown enter the corresponding identity number for the individual requiring a new customer record. 
+ Acceptable Identity Types : State ID (Driver's License or Identification Card), Passport, Military ID, Green Card, Foreign Government ID. 
+A youth (under 18 years of age) must have their own CDFW customer record (GO ID) created to enroll in California's Hunter Education course or to purchase hunting and fishing items. 
+To create a new youth customer record and obtain a GO ID or to retrieve an existing youth customer record: 
+Enter the youth's first name. 
+Select the appropriate Identification Owner and Identification Type , and enter the corresponding identity number. 
+ Youth Identification : select this option if the youth has their own government issued identification as listed under the Acceptable Identity Types below or is an existing customer with a GO ID (printed on previously issued CDFW license). 
+ Parent/Guardian Identification : select this option if the youth does not have their own government issued identification listed under the Acceptable Identity Types below or is an existing customer and you know the parent/guardian identification type and number that was used to create the customer record. 
+ Acceptable Identity Types : State ID (Driver's License or Identification Card), Passport, Military ID, Green Card, Foreign Government ID. 
+ REMINDER! Youth customers that use a Parent/Guardian Identification will be prompted to update their customer record with their own Acceptable Identity Type when they turn 18 years of age. 
+If you need assistance with a youth customer record, please call us at (916) 928-2537 or email LRB@wildlife.ca.gov . 
+ [Select One] 
+ GO ID 
+ State ID 
+ Passport 
+ Green Card 
+ Military ID 
+ Foreign Government ID 
+Please select Identity Type 
+ Youth's First Name:* 
+ Identification Owner:* 
+ Youth Identification 
+ Parent/Guardian Identification 
+ Identification Type:* 
+ [Select One] 
+ GO ID 
+ State ID 
+ Passport 
+ Green Card 
+ Military ID 
+ Foreign Government ID 
+Please select Identity Type 
+Complete Identity Information 
+ State Issued: 
+ Alabama 
+ Alaska 
+ American Samoa 
+ Arizona 
+ Arkansas 
+ Armed Forces Americas 
+ Armed Forces Eurpoe 
+ Armed Forces Pacific 
+ California 
+ Colorado 
+ Connecticut 
+ Delaware 
+ District Of Columbia 
+ Florida 
+ Georgia 
+ Guam 
+ Hawaii 
+ Idaho 
+ Illinois 
+ Indiana 
+ Iowa 
+ Kansas 
+ Kentucky 
+ Louisiana 
+ Maine 
+ Marshall Islands 
+ Maryland 
+ Massachusetts 
+ Michigan 
+ Micronesia 
+ Minnesota 
+ Mississippi 
+ Missouri 
+ Montana 
+ Nebraska 
+ Nevada 
+ New Hampshire 
+ New Jersey 
+ New Mexico 
+ New York 
+ North Carolina 
+ North Dakota 
+ Northern Mariana Islands 
+ Ohio 
+ Oklahoma 
+ Oregon 
+ Palau 
+ Pennsylvania 
+ Puerto Rico 
+ Rhode Island 
+ South Carolina 
+ South Dakota 
+ Tennessee 
+ Texas 
+ U.S. Minor Outlying Islands 
+ Utah 
+ Vermont 
+ Virgin Islands Of The U.S. 
+ Virginia 
+ Washington 
+ West Virginia 
+ Wisconsin 
+ Wyoming 
+ Country Issued: 
+ United States of America 
+ CANADA 
+ GERMANY 
+ AMERICAN INDIAN TRIBE 
+ OTHER 
+ AFGHANISTAN 
+ &#197;LAND ISLANDS 
+ ALBANIA 
+ ALGERIA 
+ AMERICAN SAMOA 
+ ANDORRA 
+ ANGOLA 
+ ANGUILLA 
+ ANTARCTICA 
+ ANTIGUA AND BARBUDA 
+ ARGENTINA 
+ ARMENIA 
+ ARUBA 
+ AUSTRALIA 
+ AUSTRIA 
+ AZERBAIJAN 
+ BAHAMAS 
+ BAHRAIN 
+ BANGLADESH 
+ BARBADOS 
+ BELARUS 
+ BELGIUM 
+ BELIZE 
+ BENIN 
+ BERMUDA 
+ BHUTAN 
+ BOLIVIA 
+ BOSNIA AND HERZEGOVINA 
+ BOTSWANA 
+ BOUVET ISLAND 
+ BRAZIL 
+ BRITISH INDIAN OCEAN TERRITORY 
+ BRUNEI DARUSSALAM 
+ BULGARIA 
+ BURKINA FASO 
+ BURUNDI 
+ CAMBODIA 
+ CAMEROON 
+ CAPE VERDE 
+ CAYMAN ISLANDS 
+ CENTRAL AFRICAN REPUBLIC 
+ CHAD 
+ CHILE 
+ CHINA 
+ CHRISTMAS ISLAND 
+ COCOS (KEELING) ISLANDS 
+ COLOMBIA 
+ COMOROS 
+ CONGO 
+ CONGO, THE DEMOCRATIC REPUBLIC OF THE 
+ COOK ISLANDS 
+ COSTA RICA 
+ C&#212;TE D'IVOIRE 
+ CROATIA 
+ CUBA 
+ CYPRUS 
+ CZECH REPUBLIC 
+ DENMARK 
+ DJIBOUTI 
+ DOMINICA 
+ DOMINICAN REPUBLIC 
+ ECUADOR 
+ EGYPT 
+ EL SALVADOR 
+ EQUATORIAL GUINEA 
+ ERITREA 
+ ESTONIA 
+ ETHIOPIA 
+ FALKLAND ISLANDS (MALVINAS) 
+ FAROE ISLANDS 
+ FIJI 
+ FINLAND 
+ FRANCE 
+ FRENCH GUIANA 
+ FRENCH POLYNESIA 
+ FRENCH SOUTHERN TERRITORIES 
+ GABON 
+ GAMBIA 
+ GEORGIA 
+ GHANA 
+ GIBRALTAR 
+ GREECE 
+ GREENLAND 
+ GRENADA 
+ GUADELOUPE 
+ GUAM 
+ GUATEMALA 
+ GUERNSEY 
+ GUINEA 
+ GUINEA-BISSAU 
+ GUYANA 
+ HAITI 
+ HEARD ISLAND AND MCDONALD ISLANDS 
+ HOLY SEE (VATICAN CITY STATE) 
+ HONDURAS 
+ HONG KONG 
+ HUNGARY 
+ ICELAND 
+ INDIA 
+ INDONESIA 
+ IRAN, ISLAMIC REPUBLIC OF 
+ IRAQ 
+ IRELAND 
+ ISLE OF MAN 
+ ISRAEL 
+ ITALY 
+ JAMAICA 
+ JAPAN 
+ JERSEY 
+ JORDAN 
+ KAZAKHSTAN 
+ KENYA 
+ KIRIBATI 
+ KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF 
+ KOREA, REPUBLIC OF 
+ KUWAIT 
+ KYRGYZSTAN 
+ LAO PEOPLE'S DEMOCRATIC REPUBLIC 
+ LATVIA 
+ LEBANON 
+ LESOTHO 
+ LIBERIA 
+ LIBYAN ARAB JAMAHIRIYA 
+ LIECHTENSTEIN 
+ LITHUANIA 
+ LUXEMBOURG 
+ MACAO 
+ MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF 
+ MADAGASCAR 
+ MALAWI 
+ MALAYSIA 
+ MALDIVES 
+ MALI 
+ MALTA 
+ MARSHALL ISLANDS 
+ MARTINIQUE 
+ MAURITANIA 
+ MAURITIUS 
+ MAYOTTE 
+ MEXICO 
+ MICRONESIA, FEDERATED STATES OF 
+ MOLDOVA, REPUBLIC OF 
+ MONACO 
+ MONGOLIA 
+ MONTENEGRO 
+ MONTSERRAT 
+ MOROCCO 
+ MOZAMBIQUE 
+ MYANMAR 
+ NAMIBIA 
+ NAURU 
+ NEPAL 
+ NETHERLANDS 
+ NETHERLANDS ANTILLES 
+ NEW CALEDONIA 
+ NEW ZEALAND 
+ NICARAGUA 
+ NIGER 
+ NIGERIA 
+ NIUE 
+ NORFOLK ISLAND 
+ NORTHERN MARIANA ISLANDS 
+ NORWAY 
+ OMAN 
+ PAKISTAN 
+ PALAU 
+ PALESTINIAN TERRITORY, OCCUPIED 
+ PANAMA 
+ PAPUA NEW GUINEA 
+ PARAGUAY 
+ PERU 
+ PHILIPPINES 
+ PITCAIRN 
+ POLAND 
+ PORTUGAL 
+ PUERTO RICO 
+ QATAR 
+ R&#201;UNION 
+ ROMANIA 
+ RUSSIAN FEDERATION 
+ RWANDA 
+ SAINT BARTH&#201;LEMY 
+ SAINT HELENA 
+ SAINT KITTS AND NEVIS 
+ SAINT LUCIA 
+ SAINT MARTIN 
+ SAINT PIERRE AND MIQUELON 
+ SAINT VINCENT AND THE GRENADINES 
+ SAMOA 
+ SAN MARINO 
+ SAO TOME AND PRINCIPE 
+ SAUDI ARABIA 
+ SENEGAL 
+ SERBIA 
+ SEYCHELLES 
+ SIERRA LEONE 
+ SINGAPORE 
+ SLOVAKIA 
+ SLOVENIA 
+ SOLOMON ISLANDS 
+ SOMALIA 
+ SOUTH AFRICA 
+ SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS 
+ SPAIN 
+ SRI LANKA 
+ SUDAN 
+ SURINAME 
+ SVALBARD AND JAN MAYEN 
+ SWAZILAND 
+ SWEDEN 
+ SWITZERLAND 
+ SYRIAN ARAB REPUBLIC 
+ TAIWAN, PROVINCE OF CHINA 
+ TAJIKISTAN 
+ TANZANIA, UNITED REPUBLIC OF 
+ THAILAND 
+ TIMOR-LESTE 
+ TOGO 
+ TOKELAU 
+ TONGA 
+ TRINIDAD AND TOBAGO 
+ TUNISIA 
+ TURKEY 
+ TURKMENISTAN 
+ TURKS AND CAICOS ISLANDS 
+ TUVALU 
+ UGANDA 
+ UKRAINE 
+ UNITED ARAB EMIRATES 
+ UNITED KINGDOM 
+ UNITED STATES MINOR OUTLYING ISLANDS 
+ URUGUAY 
+ UZBEKISTAN 
+ VANUATU 
+ VENEZUELA 
+ VIET NAM 
+ VIRGIN ISLANDS, BRITISH 
+ VIRGIN ISLANDS, U.S. 
+ WALLIS AND FUTUNA 
+ WESTERN SAHARA 
+ YEMEN 
+ ZAMBIA 
+ ZIMBABWE 
+ GO ID: 
+ Cancel 
+ If you are experiencing difficulty using this application and need assistance,
+ Contact Aspira 
+ for support. (Support Hours: Mon-Friday 5AM to 4PM PST Sat – Sun 5AM to 2PM PST). 
+ Back to Top 
+ - Contact CDFW 
+ - Conditions of Use 
+ - Privacy Policy 
+ Copyright © 2026 State of California. All Rights Reserved. Version: 2610.4.9.6103
+
+LINKS (label -> address):
+Find License Agent -> https://www.licenses.wildlife.ca.gov/internetsales/OutletSearch/FindOutlet
+Find Licensed Guide -> https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType
+Scientific Collecting Permit Fees -> https://wildlife.ca.gov/Licensing/Scientific-Collecting

@@ -1,0 +1,24 @@
+200 https://dnr.illinois.gov/ 
+200 https://dnr.illinois.gov/boating/taxrequirementonwatercraft.html 
+200 https://dnr.illinois.gov/safety/huntersafety.html 
+200 https://dnr.illinois.gov/lpr.html 
+200 https://dnr.illinois.gov/lpr/militaryfeeexemptions.html 
+200 https://dnr.illinois.gov/hunting/apprenticelicense.html 
+200 https://dnr.illinois.gov/safety/lostsafetyeducationcard.html 
+200 https://dnr.illinois.gov/safety/bowhuntereducation.html 
+200 https://dnr.illinois.gov/lpr/reprintonlinelicense.html 
+200 https://dnr.illinois.gov/lpr/timberbuyerinformation.html 
+200 https://dnr.illinois.gov/safety/look-up-your-safety-certification.html -> https://dnr2.illinois.gov/SafetyEd/SearchPage 
+200 https://dnr2.illinois.gov/timberbuyers/ 
+200 https://dnr2.illinois.gov/TimberBuyersApplication 
+0 http://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1395&ChapAct=225%26nbsp%3BILCS%26nbsp%3B735%2F&ChapterID=24&ChapterName=PROFESSIONS+AND+OCCUPATIONS&ActName=Timber+Buyers+Licensing+Act%2E TypeError: fetch failed
+0 https://www.ilga.gov/Commission/jcar/admincode/JCARTitlePart.asp?Title=017&Part=1535 TypeError: fetch failed
+200 https://dnr2.illinois.gov/TimberBuyersApplication/Contact 
+200 https://dnr.illinois.gov/hunting/licensed-hunting-preserves.html 
+200 https://dnr.illinois.gov/lpr/customerlicensesandpermits.html 
+200 https://dnr.illinois.gov/lpr/alllicensespermitsstamps.html 
+200 https://dnr.illinois.gov/lpr/youthhuntinglicense.html 
+200 https://dnr.illinois.gov/lpr/combination-licenses.html 
+200 https://dnr.illinois.gov/lpr/commerciallicensesfees.html 
+200 https://dnr.illinois.gov/lpr/deerpermitsfees.html 
+200 https://dnr.illinois.gov/lpr/fishinglicensesfees.html 

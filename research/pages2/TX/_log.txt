@@ -1,0 +1,14 @@
+0 https://tpwd.texas.gov/ TypeError: fetch failed
+0 https://tpwd.texas.gov/regulations/outdoor-annual/ TypeError: fetch failed
+0 https://tpwd.texas.gov/fishboat/fish/ TypeError: fetch failed
+0 https://tpwd.texas.gov/education/ TypeError: fetch failed
+0 https://tpwd.texas.gov/business/licenses/online_sales/ TypeError: fetch failed
+0 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/ TypeError: fetch failed
+0 https://tpwd.texas.gov/education/hunter-education TypeError: fetch failed
+0 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/seasons/county-listing/ TypeError: fetch failed
+0 https://tpwd.texas.gov/regulations/outdoor-annual/hunting/seasons/statewide/ TypeError: fetch failed
+0 https://tpwd.texas.gov/regulations/outdoor-annual/fishing/ TypeError: fetch failed
+0 https://tpwd.texas.gov/fishboat/fish/recreational/fishreport.phtml TypeError: fetch failed
+0 https://tpwd.texas.gov/fishboat/fish/programs/ TypeError: fetch failed
+0 https://tpwd.texas.gov/faq/fishboat/ TypeError: fetch failed
+0 https://tpwd.texas.gov/business/permits/ TypeError: fetch failed

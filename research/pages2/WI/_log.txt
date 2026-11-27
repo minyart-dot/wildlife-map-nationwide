@@ -1,0 +1,22 @@
+200 https://dnr.wisconsin.gov/ 
+200 https://dnr.wisconsin.gov/site/ -> https://dnr.wisconsin.gov/site 
+200 https://dnr.wisconsin.gov/permits 
+200 https://dnr.wisconsin.gov/topic/Hunt 
+200 https://dnr.wisconsin.gov/permits/registrations 
+200 https://dnr.wisconsin.gov/permits/water 
+200 https://dnr.wisconsin.gov/permits/registrations/boat 
+200 https://dnr.wisconsin.gov/permits/registrations/boat/BeforeYouBuy.html 
+200 https://dnr.wisconsin.gov/GoWild/BecomeLicenseAgent 
+200 https://dnr.wisconsin.gov/permits/military.html 
+200 https://dnr.wisconsin.gov/permits/veterans.html 
+200 https://dnr.wisconsin.gov/permits/disabled.html 
+200 https://dnr.wisconsin.gov/permits/SpecialPrivileges 
+200 https://dnr.wisconsin.gov/permits/professionalicenses.html 
+200 https://dnr.wisconsin.gov/permits/permittransfers.html 
+200 https://dnr.wisconsin.gov/education/outdoorskills/mentor -> https://dnr.wisconsin.gov/Education/OutdoorSkills/mentor 
+200 https://dnr.wisconsin.gov/Education/OutdoorSkills/safetyEducation 
+200 https://dnr.wisconsin.gov/Education/OutdoorSkills/mentor 
+200 https://dnr.wisconsin.gov/education/outdoorSkills/mentor -> https://dnr.wisconsin.gov/Education/OutdoorSkills/mentor 
+200 https://dnr.wisconsin.gov/permits/registrations/atv/nonresidentTrailPass.html 
+200 https://dnr.wisconsin.gov/permits/registrations/ohm/nonresidentTrailPass 
+200 https://dnr.wisconsin.gov/permits/registrations/snowmobile/trailpass.html 

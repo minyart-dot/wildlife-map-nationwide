@@ -1,0 +1,26 @@
+200 https://wildlife.ca.gov/ 
+200 https://wildlife.ca.gov/LicenseApp 
+200 https://www.licenses.wildlife.ca.gov/internetsales/CustomerSearch/Begin 
+0 https://www.licenses.wildlife.ca.gov/internetsales/ TypeError: fetch failed
+200 https://wildlife.ca.gov/Licensing/Fishing 
+200 https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days 
+200 https://wildlife.ca.gov/Explore/Organization/LRB -> https://wildlife.ca.gov/Organization/LRB 
+0 https://www.licenses.wildlife.ca.gov/internetsales TypeError: fetch failed
+200 https://www.licenses.wildlife.ca.gov/InternetSales/CustomerSearch/Begin 
+200 https://www.licenses.wildlife.ca.gov/internetsales/OutletSearch/FindOutlet 
+200 https://wildlife.ca.gov/Organization/LRB 
+200 https://wildlife.ca.gov/Licensing/Online-Sales 
+200 https://wildlife.ca.gov/Licensing/Statistics 
+200 https://wildlife.ca.gov/Licensing/Agents 
+200 https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=216843&inline 
+200 https://www.licenses.wildlife.ca.gov/internetsales/Home/ContactAspira 
+200 https://wildlife.ca.gov/Licensing/Online-Sales/Frequently-Asked-Questions 
+200 https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=63154&inline 
+200 https://wildlife.ca.gov/Hunter-Education 
+200 https://wildlife.ca.gov/Hunter-Education/Advanced 
+200 https://wildlife.ca.gov/Explore/Organization/HE -> https://wildlife.ca.gov/Organization/HE 
+200 https://wildlife.ca.gov/Licensing/Hunting 
+200 https://wildlife.ca.gov/Licensing/Hunter-Education 
+200 https://wildlife.ca.gov/Hunter-Education/Classes 
+200 https://wildlife.ca.gov/Explore/Organization/Hunter-Education-Program -> https://wildlife.ca.gov/Organization/HE 
+200 https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType 

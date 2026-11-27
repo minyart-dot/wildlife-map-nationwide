@@ -1,0 +1,957 @@
+URL: https://licenses.dnr.state.mn.us/
+
+Home - Minnesota Department of Natural Resources 
+Help Content 
+ Skip to main content 
+ Minnesota Department of Natural Resources 
+ Fishing 
+ Hunting and Trapping 
+ Education and Safety Training 
+ Regulations 
+ Events & Seasons 
+ Contact MNDNR 
+ Quick Links 
+ Fishing 
+ Hunting and Trapping 
+ Education and Safety Training 
+ Regulations 
+ Events & Seasons 
+ Contact MNDNR 
+Licensing 
+ x.isClientOwned && x.isDisplay)">
+ Account 
+ Cart 
+ 0 
+ Home 
+ FAQs 
+ Harvest Registration 
+ Harvest Registration 
+ Lottery Information 
+ Agent Map 
+ License Regulations 
+ Reports 
+ Recreation Compass 
+ Please fix the following errors and try again: 
+ Attest 
+ Upload up to 10 files 
+ Choose a file 
+ Upload up to 10 files 
+ {{document.Filename}} 
+Do you wish to add another? 
+ Yes, add another 
+How many do you wish to buy? 
+ Quantity Select One... 
+CustomerHasRevocations 
+ What day would you like to purchase this permit for?
+ Date 
+ What start time would you like to purchase this permit for?
+ Time 
+ What start date and time would you like to purchase this permit for?
+ DateTime 
+ What is the desired end date for this product?
+ Date 
+ How much do you wish to donate?
+ $1.00 
+ $3.00 
+ $5.00 
+$ 
+ Custom Amount 
+ How much do you wish to give?
+ $10.50 
+ $20.50 
+ $25.00 
+ $35.50 
+ $70.00 
+ $81.50 
+ $110.00 
+ $350.00 
+ $1000.00 
+$ 
+ Custom 
+{{ crossSellMessage == null ? text.supplementary_items : crossSellMessage}} 
+ {{ item.Code }} - {{ item.Name }} 
+{{text.license_year}}: {{item.LicenseYear}} 
+{{ item.Description }} 
+{{ $filters.currencyOrEmpty(item.Price) }} 
+ {{text.add_to_cart}} 
+ {{text.upgrade_product}}
+ {{ item.Code }} - {{ item.Name }} 
+ {{ item.Description }} 
+{{ $filters.currencyOrEmpty(item.Price) }} 
+ {{text.upgrade}} 
+ Subscription Length: 
+ Recipient 
+ First Name 
+ Last Name 
+ Email 
+ Mailing Address 
+ Street 1 
+ Street 2 
+ City 
+ State/Province Select One... 
+ Alabama 
+ Alaska 
+ American Samoa 
+ Arizona 
+ Arkansas 
+ Armed Forces Americas 
+ Armed Forces Others 
+ Armed Forces Pacific 
+ California 
+ Colorado 
+ Connecticut 
+ D.C. 
+ Delaware 
+ Florida 
+ Georgia 
+ Guam 
+ Hawaii 
+ Idaho 
+ Illinois 
+ Indiana 
+ Iowa 
+ Kansas 
+ Kentucky 
+ Louisiana 
+ Maine 
+ Maryland 
+ Massachusetts 
+ Michigan 
+ Minnesota 
+ Mississippi 
+ Missouri 
+ Montana 
+ Nebraska 
+ Nevada 
+ New Hampshire 
+ New Jersey 
+ New Mexico 
+ New York 
+ North Carolina 
+ North Dakota 
+ Northern Mariana Islands 
+ Ohio 
+ Oklahoma 
+ Oregon 
+ Pennsylvania 
+ Puerto Rico 
+ Rhode Island 
+ South Carolina 
+ South Dakota 
+ Tennessee 
+ Texas 
+ United States Minor Outlying Islands 
+ United States Virgin Islands 
+ Utah 
+ Vermont 
+ Virginia 
+ Washington 
+ West Virginia 
+ Wisconsin 
+ Wyoming 
+ Alberta 
+ British Columbia 
+ Manitoba 
+ New Brunswick 
+ Newfoundland and Labrador 
+ Northwest Territories 
+ Nova Scotia 
+ Nunavut 
+ Ontario 
+ Prince Edward Island 
+ Quebec 
+ Saskatchewan 
+ Yukon 
+ Other 
+ State/Province 
+ Zip/Postal Code 
+ County Select One... 
+ Country Select One... 
+ United States of America 
+ Canada 
+ Afghanistan 
+ &#xC5;land Islands 
+ Albania 
+ Algeria 
+ American Samoa 
+ Andorra 
+ Angola 
+ Anguilla 
+ Antarctica 
+ Antigua and Barbuda 
+ Argentina 
+ Armenia 
+ Aruba 
+ Australia 
+ Austria 
+ Azerbaijan 
+ Bahamas 
+ Bahrain 
+ Bangladesh 
+ Barbados 
+ Belarus 
+ Belgium 
+ Belize 
+ Benin 
+ Bermuda 
+ Bhutan 
+ Bolivia (Plurinational State of) 
+ Bonaire, Sint Eustatius and Saba 
+ Bosnia and Herzegovina 
+ Botswana 
+ Bouvet Island 
+ Brazil 
+ British Indian Ocean Territory 
+ Brunei Darussalam 
+ Bulgaria 
+ Burkina Faso 
+ Burundi 
+ Cabo Verde 
+ Cambodia 
+ Cameroon 
+ Cayman Islands 
+ Central African Republic 
+ Chad 
+ Chile 
+ China 
+ Christmas Island 
+ Cocos (Keeling) Islands 
+ Colombia 
+ Comoros 
+ Congo 
+ Congo (Democratic Republic of the) 
+ Cook Islands 
+ Costa Rica 
+ C&#xF4;te d&#x27;Ivoire 
+ Croatia 
+ Cuba 
+ Cura&#xE7;ao 
+ Cyprus 
+ Czechia 
+ Denmark 
+ Djibouti 
+ Dominica 
+ Dominican Republic 
+ Ecuador 
+ Egypt 
+ El Salvador 
+ Equatorial Guinea 
+ Eritrea 
+ Estonia 
+ Ethiopia 
+ Falkland Islands (Malvinas) 
+ Faroe Islands 
+ Fiji 
+ Finland 
+ France 
+ French Guiana 
+ French Polynesia 
+ French Southern Territories 
+ Gabon 
+ Gambia 
+ Georgia 
+ Germany 
+ Ghana 
+ Gibraltar 
+ Greece 
+ Greenland 
+ Grenada 
+ Guadeloupe 
+ Guam 
+ Guatemala 
+ Guernsey 
+ Guinea 
+ Guinea-Bissau 
+ Guyana 
+ Haiti 
+ Heard Island and McDonald Islands 
+ Holy See 
+ Honduras 
+ Hong Kong 
+ Hungary 
+ Iceland 
+ India 
+ Indonesia 
+ Iran (Islamic Republic of) 
+ Iraq 
+ Ireland 
+ Isle of Man 
+ Israel 
+ Italy 
+ Jamaica 
+ Japan 
+ Jersey 
+ Jordan 
+ Kazakhstan 
+ Kenya 
+ Kiribati 
+ Korea (Democratic People&#x27;s Republic of) 
+ Korea (Republic of) 
+ Kuwait 
+ Kyrgyzstan 
+ Lao People&#x27;s Democratic Republic 
+ Latvia 
+ Lebanon 
+ Lesotho 
+ Liberia 
+ Libya 
+ Liechtenstein 
+ Lithuania 
+ Luxembourg 
+ Macao 
+ Macedonia (the former Yugoslav Republic of) 
+ Madagascar 
+ Malawi 
+ Malaysia 
+ Maldives 
+ Mali 
+ Malta 
+ Marshall Islands 
+ Martinique 
+ Mauritania 
+ Mauritius 
+ Mayotte 
+ Mexico 
+ Micronesia (Federated States of) 
+ Moldova (Republic of) 
+ Monaco 
+ Mongolia 
+ Montenegro 
+ Montserrat 
+ Morocco 
+ Mozambique 
+ Myanmar 
+ Namibia 
+ Nauru 
+ Nepal 
+ Netherlands 
+ New Caledonia 
+ New Zealand 
+ Nicaragua 
+ Niger 
+ Nigeria 
+ Niue 
+ Norfolk Island 
+ Northern Mariana Islands 
+ Norway 
+ Oman 
+ Pakistan 
+ Palau 
+ Palestine, State of 
+ Panama 
+ Papua New Guinea 
+ Paraguay 
+ Peru 
+ Philippines 
+ Pitcairn 
+ Poland 
+ Portugal 
+ Puerto Rico 
+ Qatar 
+ R&#xE9;union 
+ Romania 
+ Russian Federation 
+ Rwanda 
+ Saint Barth&#xE9;lemy 
+ Saint Helena, Ascension and Tristan da Cunha 
+ Saint Kitts and Nevis 
+ Saint Lucia 
+ Saint Martin (French part) 
+ Saint Pierre and Miquelon 
+ Saint Vincent and the Grenadines 
+ Samoa 
+ San Marino 
+ Sao Tome and Principe 
+ Saudi Arabia 
+ Senegal 
+ Serbia 
+ Seychelles 
+ Sierra Leone 
+ Singapore 
+ Sint Maarten (Dutch part) 
+ Slovakia 
+ Slovenia 
+ Solomon Islands 
+ Somalia 
+ South Africa 
+ South Georgia and the South Sandwich Islands 
+ South Sudan 
+ Spain 
+ Sri Lanka 
+ Sudan 
+ Suriname 
+ Svalbard and Jan Mayen 
+ Swaziland 
+ Sweden 
+ Switzerland 
+ Syrian Arab Republic 
+ Taiwan, Province of China[a] 
+ Tajikistan 
+ Tanzania, United Republic of 
+ Thailand 
+ Timor-Leste 
+ Togo 
+ Tokelau 
+ Tonga 
+ Trinidad and Tobago 
+ Tunisia 
+ Turkey 
+ Turkmenistan 
+ Turks and Caicos Islands 
+ Tuvalu 
+ Uganda 
+ Ukraine 
+ United Arab Emirates 
+ United Kingdom of Great Britain and Northern Ireland 
+ United States Minor Outlying Islands 
+ Uruguay 
+ Uzbekistan 
+ Vanuatu 
+ Venezuela (Bolivarian Republic of) 
+ Viet Nam 
+ Virgin Islands (British) 
+ Virgin Islands (U.S.) 
+ Wallis and Futuna 
+ Western Sahara 
+ Yemen 
+ Zambia 
+ Zimbabwe 
+ Latitude 
+ Longitude 
+ Special Directions 
+We were unable to verify the address you provided. Please edit the address and try again. 
+There is a problem with the address provided. We have marked our suggested updates in red below. 
+ Original Address: 
+{{ original.Street1 }} 
+{{ original.Street2 }} 
+{{ original.City }}, {{ original.State }} {{ original.Zip }} 
+{{ original.Country }} 
+ Edit This Address 
+ Verified Address: 
+ , 
+Select the site validation(s) you wish to buy 
+ License Numbers 
+ Assign Customer: 
+ This Multi-Person License is for you and one additional person. How would you like to add them? 
+Select a Linked User 
+Select from accounts you are already linked to as a peer. 
+Search for Existing Customer 
+Find an existing customer account to assign to the license. 
+Create a Spouse Voucher 
+To redeem, customer must present the spouse voucher confirmation, along with their name and date of birth. 
+ Add Linked User: 
+ Assign to your multi-person license. 
+ Linked User Select One... 
+ Customer Search: 
+ Find an existing account to add to your multi-person license. 
+ Identification Type Customer Number 
+ Drivers License 
+ SSN 
+ Foreign Drivers License 
+ SSN Number Alternative 
+ DL Number Alternative 
+ Certification Type 
+ SSN 
+ MNDNR Number 
+ Drivers License Number 
+ Drivers License State Select One... 
+ Alabama 
+ Alaska 
+ American Samoa 
+ Arizona 
+ Arkansas 
+ Armed Forces Americas 
+ Armed Forces Others 
+ Armed Forces Pacific 
+ California 
+ Colorado 
+ Connecticut 
+ D.C. 
+ Delaware 
+ Florida 
+ Georgia 
+ Guam 
+ Hawaii 
+ Idaho 
+ Illinois 
+ Indiana 
+ Iowa 
+ Kansas 
+ Kentucky 
+ Louisiana 
+ Maine 
+ Maryland 
+ Massachusetts 
+ Michigan 
+ Minnesota 
+ Mississippi 
+ Missouri 
+ Montana 
+ Nebraska 
+ Nevada 
+ New Hampshire 
+ New Jersey 
+ New Mexico 
+ New York 
+ North Carolina 
+ North Dakota 
+ Northern Mariana Islands 
+ Ohio 
+ Oklahoma 
+ Oregon 
+ Pennsylvania 
+ Puerto Rico 
+ Rhode Island 
+ South Carolina 
+ South Dakota 
+ Tennessee 
+ Texas 
+ United States Minor Outlying Islands 
+ United States Virgin Islands 
+ Utah 
+ Vermont 
+ Virginia 
+ Washington 
+ West Virginia 
+ Wisconsin 
+ Wyoming 
+ Alberta 
+ British Columbia 
+ Manitoba 
+ New Brunswick 
+ Newfoundland and Labrador 
+ Northwest Territories 
+ Nova Scotia 
+ Nunavut 
+ Ontario 
+ Prince Edward Island 
+ Quebec 
+ Saskatchewan 
+ Yukon 
+ Other 
+ Date of Birth 
+ Last Name 
+ Foreign Drivers License 
+ SSN Number Alternative 
+ DL Number Alternative 
+ Certification Number 
+ Certification Type Select One... 
+ HUNTER EDUCATION AND FIREARM SAFETY (HEFAS) 
+ Search Customer 
+ Clear 
+Search Results 
+ Spouse Voucher Information: 
+ Create a spouse voucher for your spouse to redeem their license. 
+ First Name 
+ Last Name 
+ Date of Birth (DOB) 
+ Optional: Email the spouse voucher confirmation and claim instructions to spouse. 
+ Customer Email 
+ Acknowledgement of License Rules 
+ Select one
+ {{ item.Code }} - {{ item.Name }} 
+ {{ item.Description }} 
+{{ $filters.currencyOrEmpty(item.Price) }} 
+ select 
+ {{text.unavailable}}
+ {{text.unavailable}}
+ PhysicalCopyOfFulfillableItem
+ Physical Copy Select One... 
+ Yes 
+ No 
+ Pay taxes for a Vehicle
+ Vehicle VIN/HIN 
+Tax Calculator 
+You do not have a land profile (or combination of land profiles) meeting the requirements to purchase this product. Eligibility may depend on land type, acreage, or other applicable criteria. To add or edit a land profile, continue below. 
+ Requirements: 
+{{ requirementMessage }} 
+{{ linkedUserNotice }} 
+Your land profile includes one or more properties that may qualify you for this permit based on applicable land ownership requirements. It is your responsibility to understand and follow all landowner rules before completing this purchase. Select Continue to proceed with your purchase. 
+ Loading 
+ {{ landProfileReviewMessage }}
+ Land 
+ Acreage 
+ County 
+ Township, Range, Section 
+ Valid Until 
+ {{ item.LandName }} 
+ {{ item.Acreage }} 
+ {{ item.County }} 
+ {{ item.TownshipRangeSection }} 
+ {{ item.ValidUntil }} 
+ Need to add or update a property? 
+ Manage Landowner Profiles
+{{ text.draw_preference }} 
+ {{ pref.PreferenceName }}
+ {{ text.loading }} 
+ {{ text.qualifies_info }}
+ Land 
+ Acreage 
+ County 
+ Township, Range, Section 
+ Valid Until 
+ {{ item.LandName }} 
+ {{ item.Acreage }} 
+ {{ item.County }} 
+ {{ item.TownshipRangeSection }} 
+ {{ item.ValidUntil }} 
+ {{ text.update_a_property }} 
+ {{ text.manage_landowner_profiles }}
+{{ text.no_qualifying_profile }} 
+ {{ text.requirements }}: 
+ {{ req }}
+{{ linkedUserNotice }} 
+ {{ text.loading }} 
+ {{getCardName()}} 
+ Type Select One... 
+ Weapon Select One... 
+ Residency Select One... 
+ Hunt Area Select One... 
+ Clear 
+{{showHuntsMessageHtml}} 
+ Unselect all 
+ 0">
+ {{item.Name}} 
+ {{item.Description}} 
+ {{getDetails(item)}}
+ {{item.HuntChoiceUnavailable}} 
+ Remove an existing choice to make a new selection
+ {{text.add_to_cart}}
+ Remove an existing choice to make a new selection
+ {{text.add_to_cart}}
+{{text.sold_out}} 
+ = 2" class='fad fa-crosshairs'> 
+ Remove an existing choice to make a new selection
+ {{text.select}} 
+ {{text.add_to_cart}} 
+ {{text.select}} 
+ {{text.selected}} 
+ {{text.apply_for_points_only}}
+ {{text.switch_to_hunt_choices}}
+ {{text.update_choices}}
+ {{text.update_points_only}}
+Please enter a passcode required to place this product in your cart 
+ Depredation Code 
+ Submit Code 
+WARNING: By proceeding, you bypass the following policies 
+ Revocation Section Title
+ Policies Being Bypassed Section Title
+Adding Item To Cart... 
+ Back To 
+ Decline 
+ Back 
+ Skip for Now 
+ Back 
+ Back 
+ Back 
+ Cancel 
+ Skip Product 
+ Skip Group 
+ Continue 
+ Bypass 
+ Continue 
+ Continue 
+ Continue 
+ Yes 
+ No 
+ Customer Profile 
+ Keep Original Address 
+ Use Verified Address 
+ Back 
+ Add to Cart 
+ Create a Land Profile 
+ Continue 
+ Manage Landowner Profiles 
+ Continue 
+ Skip Featured Items 
+ Skip Filters 
+Filter Catalog 
+Filter Products 
+ Groups
+ Clear All
+ {{ tab.TabName }} 
+Activity 
+ Activity
+ Clear All
+ Activity Angling 
+ Activity Hunting 
+ Activity Other 
+ Activity Ski/Trail Passes 
+ Reset
+ Apply
+Customer Search 
+ Customer Search 
+ Please fix the following errors and try again: 
+ Required Field 
+ Identification Type Customer Number 
+ Drivers License 
+ SSN 
+ Foreign Drivers License 
+ SSN Number Alternative 
+ DL Number Alternative 
+ Certification Type 
+ SSN 
+ MNDNR Number 
+ Drivers License Number 
+ Drivers License State Select One... 
+ Alabama 
+ Alaska 
+ American Samoa 
+ Arizona 
+ Arkansas 
+ Armed Forces Americas 
+ Armed Forces Others 
+ Armed Forces Pacific 
+ California 
+ Colorado 
+ Connecticut 
+ D.C. 
+ Delaware 
+ Florida 
+ Georgia 
+ Guam 
+ Hawaii 
+ Idaho 
+ Illinois 
+ Indiana 
+ Iowa 
+ Kansas 
+ Kentucky 
+ Louisiana 
+ Maine 
+ Maryland 
+ Massachusetts 
+ Michigan 
+ Minnesota 
+ Mississippi 
+ Missouri 
+ Montana 
+ Nebraska 
+ Nevada 
+ New Hampshire 
+ New Jersey 
+ New Mexico 
+ New York 
+ North Carolina 
+ North Dakota 
+ Northern Mariana Islands 
+ Ohio 
+ Oklahoma 
+ Oregon 
+ Pennsylvania 
+ Puerto Rico 
+ Rhode Island 
+ South Carolina 
+ South Dakota 
+ Tennessee 
+ Texas 
+ United States Minor Outlying Islands 
+ United States Virgin Islands 
+ Utah 
+ Vermont 
+ Virginia 
+ Washington 
+ West Virginia 
+ Wisconsin 
+ Wyoming 
+ Alberta 
+ British Columbia 
+ Manitoba 
+ New Brunswick 
+ Newfoundland and Labrador 
+ Northwest Territories 
+ Nova Scotia 
+ Nunavut 
+ Ontario 
+ Prince Edward Island 
+ Quebec 
+ Saskatchewan 
+ Yukon 
+ Other 
+ Date of Birth 
+ Last Name 
+ Foreign Drivers License 
+ SSN Number Alternative 
+ DL Number Alternative 
+ Certification Number 
+ Certification Type Select One... 
+ HUNTER EDUCATION AND FIREARM SAFETY (HEFAS) 
+ Search Customer 
+ Clear 
+Search Results 
+No Matching Records 
+ Date Of Birth: {{cust.DOB.includes('*') ? cust.DOB : $filters.formatDate(cust.DOB)}} 
+ Drivers License State: {{cust.DlState}} 
+ Drivers License Number: {{cust.DriversLicenseMask}} 
+ Address: {{cust.Address}} 
+ Last 4 SSN: {{cust.SsnMask}} 
+ {{ tab.TabName }} 
+ 0">
+ Join Lottery Group 
+ Filters / Sort 
+ {{tab.TabName}}
+{{group.GroupName}} 
+#{{item.Code}} 
+ {{item.Name}} {{item.Name}} 
+{{text.license_year}}: {{item.LicenseYear}} 
+ {{text.application_trx_detail_id}}: {{item.WorkflowApplicationTrxDetailId}} 
+ {{text.renewal}}
+{{ item.Description }} 
+ {{text.valid}}: {{$filters.formatDateTime(catalogValidStart(item))}} - {{$filters.formatDateTime(catalogValidEnd(item))}}
+ {{text.details}} 
+{{$filters.currencyOrEmpty(item.Price)}} 
+ {{text.unavailable}}
+{{text.sold_out}} 
+{{item.HuntChoiceRemainingCount}} {{text.remaining}} 
+Decline this award? 
+You are about to decline this draw award. This action is final and cannot be undone from your account. If you are unsure, choose Cancel. 
+ Decline Award
+ Cancel
+ Join Lottery Group 
+Search and join a lottery hunt group using the below form 
+ Last Name (Group Leader) 
+ Group ID 
+ Search 
+ GroupID : {{ drawGroup.GroupId}} Product :
+ {{drawGroup.ProductCode}} - {{drawGroup.ProductName}} - {{ $filters.currencyOrEmpty(getProductPrice()) }}
+Group Members 
+ Group Leader: 
+ Group Member: 
+ {{gm.FirstName}} {{gm.LastName}} 
+ - Point Value: {{gm.Points}} 
+Hunt Choices 
+ Hunt Choice {{index+1}} : {{hc.ChapType}}
+ - {{hc.Weapon}} 
+ - {{hc.Residency}} 
+ - {{hc.HuntAreaName}} 
+{{ text.qualifies_info }} 
+ Land 
+ Acreage 
+ County 
+ Township, Range, Section 
+ Valid Until 
+ {{ item.LandName }} 
+ {{ item.Acreage }} 
+ {{ item.County }} 
+ {{ item.TownshipRangeSection }} 
+ {{ item.ValidUntil }} 
+{{ text.no_qualifying_profile }} 
+ {{ text.requirements }}: 
+{{ req }} 
+ {{ text.manage_landowner_profiles }}
+{{ linkedUserNotice }} 
+ Join 
+ Back to Catalog 
+Delete Dialog 
+ Cancel 
+ Delete 
+ Please create an account or log in to continue. 
+ Continue To Login 
+ MNDNR 
+ Minnesota 
+{{text.cart}} 
+ {{text.cart_empty}} 
+Sign In / Create Account 
+ 1}">
+ {{text.guest_checkout}} 
+ {{cust.Initials}} 
+ {{cust.Name}} 
+ DOB: {{$filters.formatDate(cust.Dob)}} 
+ {{'#'+custItem.Data.Code}} 
+ - 
+ {{custItem.Data.Name}} 
+ Rule Bypass
+ Includes: {{custItem.Data.SpouseCustomerName}} - {{custItem.Data.SpouseCustomerNumber }} 
+ Includes: Redeemable Voucher - {{custItem.Data.SpouseCustomerName}} 
+ Vehicle: {{custItem.Data.VehicleHinOrVinForDisplay}}
+ Expires: {{$filters.formatDate(custItem.Data.GiftCertificateExpirationDate)}}
+ {{text.license_year}}: {{custItem.Data.LicenseYear}} | {{$filters.formatDateTime(custItem.Data.ValidStartDate)}} - {{$filters.formatDateTime(custItem.Data.ValidEndDate)}} 
+ Lifetime 
+ {{text.license_year}}: {{custItem.Data.LicenseYear}} | {{$filters.formatDate(custItem.Data.ValidStartDate)}} - {{$filters.formatDate(custItem.Data.ValidEndDate)}} 
+ {{text.application_trx_detail_id}}: {{custItem.Data.WorkflowApplicationTrxDetailId}} 
+ {{text.renewal}}
+ {{text.group_id}} - {{custItem.Data.DrawGroupId}} 
+ 0" class="card mt-2">
+ {{hc.ChoiceOrder ? text.hunt_choice + ' ' + hc.ChoiceOrder + ' - ' : ''}}{{hc.Name}} 
+ {{text.type}}: {{hc.ChapType}} 
+ {{text.weapon}}: {{hc.Weapon}} 
+ {{text.hunt_area_title}}: {{hc.HuntAreaName}} 
+ {{text.hunt_area_sublocation_title}}: {{hc.HuntAreaSubLocationName}} 
+ {{text.dates}}: {{$filters.formatDate(hc.ValidStartDate)}} - {{$filters.formatDate(hc.ValidEndDate)}} 
+ {{text.points_only}} 
+ {{custItem.Data.ProductExchangeModel.ExchangeMessage}}
+ {{ answer.PrintText }} - {{ answer.PrintAnswer }} 
+ {{text.certification_information}} 
+ {{text.edit}}
+ {{certificationTypeName(group)}} 
+ {{collectedInfoFieldLabel(field)}}: {{collectedInfoFieldValue(field)}} 
+ {{text.replacement}} 
+{{$filters.currencyOrEmpty(custItem.Data.Price)}} 
+{{$filters.currencyOrEmpty(custItem.Data.Price / custItem.Data.SelectedDurationDays)}} × {{custItem.Data.SelectedDurationDays}} {{text.days}} 
+{{$filters.currencyOrEmpty((custItem.Data.Price * custItem.Data.SerializedInventoryTotalItems ))}} 
+Spouse Voucher 
+ {{text.remove}} 
+{{custItem.Data.GiftCertificateDetails.Number}} 
+{{text.currentBalance}}: {{$filters.currencyOrEmpty(custItem.Data.GiftCertificateDetails.CurrentBalance)}} 
+{{text.newBalance}}: {{$filters.currencyOrEmpty(custItem.Data.GiftCertificateDetails.NewBalance)}} 
+ {{text.gift_certificate}} # {{custItem.Data.Number}} 
+ {{$filters.currency(Math.abs(custItem.Data.Price))}} {{text.applied}}. 
+ {{text.remaining_balance}}: {{$filters.currency(custItem.Data.Balance)}} 
+ Rule Bypass
+ {{text.remove}} 
+ 0">
+ {{childItem.Data.Code}} - {{childItem.Data.Name}} 
+ Includes: {{childItem.Data.SpouseCustomerName}} - {{childItem.Data.SpouseCustomerNumber }} 
+ Includes: Redeemable Voucher - {{childItem.Data.SpouseCustomerName}} 
+ {{text.license_year}}: {{childItem.Data.LicenseYear}} | 
+ {{$filters.formatDateTime(childItem.Data.ValidStartDate)}} - {{$filters.formatDateTime(childItem.Data.ValidEndDate)}} 
+ {{text.unavailable}} 
+ Rule Bypass
+ Hunt Choice {{index+1}} - {{hc.Name}} 
+ Dates: {{$filters.formatDate(hc.ValidStartDate)}} - {{$filters.formatDate(hc.ValidEndDate)}} 
+ {{$filters.formatDateTime(childItem.Data.ValidStartDate)}} - {{$filters.formatDateTime(childItem.Data.ValidEndDate)}} 
+ {{text.lifetime}} 
+ {{$filters.formatDate(childItem.Data.ValidStartDate)}} - {{$filters.formatDate(childItem.Data.ValidEndDate)}} 
+ {{text.points_only}} 
+ {{ answer.PrintText }} - {{ answer.PrintAnswer }} 
+ {{$filters.currencyOrEmpty(childItem.Data.Price)}} 
+{{$filters.currencyOrEmpty(childItem.Data.Price / childItem.Data.SelectedDurationDays)}} × {{childItem.Data.SelectedDurationDays}} {{text.days}} 
+ {{custItem.Type === 'VERG' ? text.decal_number : text.tag_number}}: {{childItem.sin}}
+ {{$filters.formatDateTime(childItem.validStartDate)}} - {{$filters.formatDateTime(childItem.validEndDate)}} 
+ {{$filters.currencyOrEmpty(childItem.price)}} 
+ {{text.gift_certificate}} # {{childItem.Data.Number}} 
+ {{$filters.currency(Math.abs(custItem.Data.Price))}} {{text.applied}}. 
+ {{text.remaining_balance}}: {{$filters.currency(childItem.Data.Balance)}} 
+ Rule Bypass
+ {{nestChild.Data.Code}} - {{nestChild.Data.Name}}
+ {{text.unavailable}} 
+ Rule Bypass
+ Hunt Choice {{index+1}} - {{hc.Name}} 
+ Dates: {{$filters.formatDate(hc.ValidStartDate)}} - {{$filters.formatDate(hc.ValidEndDate)}} 
+ {{$filters.formatDateTime(nestChild.Data.ValidStartDate)}} - {{$filters.formatDateTime(nestChild.Data.ValidEndDate)}} 
+ {{text.lifetime}} 
+ {{$filters.formatDate(nestChild.Data.ValidStartDate)}} - {{$filters.formatDate(nestChild.Data.ValidEndDate)}} 
+ {{text.points_only}} 
+ {{$filters.currencyOrEmpty(nestChild.Data.Price)}} 
+ {{text.gift_certificate}} # {{nestChild.Data.Number}} 
+ {{$filters.currency(Math.abs(custItem.Data.Price))}} {{text.applied}}. 
+ {{text.remaining_balance}}: {{$filters.currency(nestChild.Data.Balance)}} 
+ 0" class="cart-sub-total small text-end">
+ {{text.subtotal}}: 
+ {{$filters.currencyOrEmpty(cartItemsSubTotal(cust.CustomerId))}} 
+ {{trxFee.FeeName}}: 
+ {{$filters.currency(trxFee.FeeAmount)}} 
+ {{text.taxes}}: 
+ {{$filters.currency(trxTaxSum)}} 
+ {{text.grand_total}}: 
+ {{$filters.currency(getTotal())}} 
+ {{text.empty_cart}} 
+ {{text.checkout}} 
+Edit Certification Info 
+{{section.name}} 
+ Cancel 
+ Save
+
+LINKS (label -> address):
+Agent Map -> https://www.dnr.state.mn.us/licenses/agents-map.html
+License Regulations -> https://licenses.dnr.state.mn.us/LicenseGuidebooks

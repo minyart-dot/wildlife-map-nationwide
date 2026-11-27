@@ -1,0 +1,23 @@
+200 https://fw.ky.gov/ -> https://fw.ky.gov/Pages/default.aspx 
+200 https://app.fw.ky.gov/Solar/ 
+200 https://app.fw.ky.gov/myprofile/ 
+200 https://fw.ky.gov/Education/Pages/Hunter-Education.aspx 
+200 https://fw.ky.gov/Licenses/Pages/License-Requirements-and-Exemptions-for-Hunting.aspx 
+200 https://fw.ky.gov/Licenses/Pages/Hunting-Method-Exemptions.aspx 
+200 https://app.fw.ky.gov/Solar/default.aspx 
+200 https://fw.ky.gov/Licenses -> https://fw.ky.gov/Licenses/Pages/default.aspx 
+200 https://fw.ky.gov/Hunt/Pages/Which-License-or-Permit-Do-I-Need-to-Hunt.aspx 
+200 https://fw.ky.gov/Licenses/Pages/Commercial-Guide-License-Requirements.aspx 
+200 https://apps.legislature.ky.gov/law/kar/titles/301/003/150/ 
+200 https://app.fw.ky.gov/HECardLookup/Default.aspx 
+200 https://app.fw.ky.gov/edcourse/default.aspx?ctype=1 
+404 https://fw.ky.gov/Licenses/Pages/https& 
+200 https://fw.ky.gov/Licenses/Pages/How-to-Buy-Licenses-and-Permits.aspx 
+200 https://fw.ky.gov/Education/pages/hunter-education.aspx 
+200 https://app.fw.ky.gov/voucher/ -> https://app.fw.ky.gov/voucher/CreateVoucher.aspx 
+200 https://app.fw.ky.gov/license/waonlinefront.aspx -> https://app.fw.ky.gov/solar/ 
+200 https://app.fw.ky.gov/solar/default.aspx 
+200 https://fw.ky.gov/Licenses/Pages/Special-Permits.aspx 
+200 https://fw.ky.gov/Wildlife/Pages/Transportation-and-Holding-of-Captive-Cervids.aspx 
+200 https://fw.ky.gov/Wildlife/Pages/Transportation-and-Holding-of-Live-Native-Wildlife.aspx 
+200 https://fw.ky.gov/Wildlife/Pages/Commercial-Nuisance-Wildlife-Control-Operator.aspx -> https://fw.ky.gov/Wildlife/Pages/Commercial-Wildlife-Control-Operator.aspx 
