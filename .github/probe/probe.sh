@@ -4,26 +4,14 @@ set +e
 UA="wildlife-map-pipeline (open data project; github.com/minyart-dot/wildlife-map-nationwide)"
 get() { curl -sSL -A "$UA" -m 60 "$@"; }
 hdr() { echo; echo "======== $1"; }
-L=https://services7.arcgis.com/2C1NQ7u6M6SXoa8p/arcgis/rest/services/PPQ_GIS_Federal_Quarantine_AGOL_EDIT_Feature_Layer_view/FeatureServer/1
-for f in Quarantine_Program Quarantine_Status Quarantine_Unit Quarantine_Statewide; do
-  hdr "distinct $f"
-  get "$L/query?where=1%3D1&outFields=$f&returnDistinctValues=true&returnGeometry=false&f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print(sorted(str(x['attributes']['$f']) for x in d.get('features',[])))"
-done
-hdr "IFA rows: count + 6 samples"
-W="Quarantine_Program%20LIKE%20%27%25Fire%25%27"
-get "$L/query?where=$W&returnCountOnly=true&f=json"; echo
-get "$L/query?where=$W&outFields=*&returnGeometry=false&resultRecordCount=6&f=json" | python3 -c "
-import sys,json
-d=json.load(sys.stdin)
-for x in d.get('features',[]): print(json.dumps(x['attributes']))"
-hdr "IFA by status/unit/statewide"
-get "$L/query?where=$W&outFields=Quarantine_Status,Quarantine_Unit,Quarantine_Statewide,Quarantine_State_Abbr&returnGeometry=false&resultRecordCount=2000&f=json" | python3 -c "
-import sys,json,collections
-d=json.load(sys.stdin); c=collections.Counter(); s=collections.Counter()
-for x in d.get('features',[]):
-  a=x['attributes']; c[(a['Quarantine_Status'],a['Quarantine_Unit'],a['Quarantine_Statewide'])]+=1; s[a['Quarantine_State_Abbr']]+=1
-print('exceeded:',d.get('exceededTransferLimit')); print(c.most_common()); print(sorted(s.items()))"
-hdr "layer max record count / item info"
-get "$L?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print('maxRecordCount',d.get('maxRecordCount'),'| lastEditDate', (d.get('editingInfo') or {}).get('lastEditDate'), '| desc:', (d.get('description') or '')[:400])"
-get "https://www.arcgis.com/sharing/rest/content/items/0b45a3cc214c4abf9be8a783a477a568?f=json" | python3 -c "import sys,json; d=json.load(sys.stdin); print({k:d.get(k) for k in ['title','owner','modified','snippet','accessInformation','licenseInfo','description']})" | head -c 1500
+sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1; pdftotext -v 2>&1 | head -1
+hdr "APHIS federal IFA quarantine PDF"
+get -D /tmp/h -o /tmp/ifa.pdf "https://www.aphis.usda.gov/sites/default/files/federal-imported-fire-ant-quarantine.pdf"; grep -i -E '^(HTTP|content-type|content-length|last-modified)' /tmp/h
+pdfinfo /tmp/ifa.pdf | head -20
+pdftotext -layout /tmp/ifa.pdf /tmp/ifa.txt; echo "lines=$(wc -l </tmp/ifa.txt)"
+sed -n '1,140p' /tmp/ifa.txt
+echo "..."; echo "---- lines mentioning Texas / partial / portion:"; grep -n -i -E 'texas|portion|partial|part of|that portion' /tmp/ifa.txt | head -30
+echo "---- tail:"; tail -40 /tmp/ifa.txt
+hdr "Federal Register 2026-18616 (Sept 2026 quarantine notice)"
+get "https://www.federalregister.gov/api/v1/documents/2026-18616.json?fields[]=title&fields[]=publication_date&fields[]=abstract&fields[]=raw_text_url&fields[]=pdf_url" | head -c 1500; echo
 exit 0
