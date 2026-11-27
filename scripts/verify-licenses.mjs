@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Check licence facts against saved official page text before publishing.
-//   node scripts/verify-licenses.mjs <facts.json> [researchDir=research/pages] [--write <out.json>]
+//   node scripts/verify-licenses.mjs <facts.json> [researchDir[,dir2...]=research/pages] [--write <out.json>]
 // Every fact must cite a source URL whose saved page (line 1 "URL: ...") contains the quote
 // verbatim (whitespace-insensitive). Facts that fail are dropped (set null / removed) and
 // reported; --write saves the cleaned result. Exit 1 if anything failed.
@@ -14,9 +14,9 @@ const norm = (s) => String(s ?? "").replace(/[‘’]/g, "'").replace(/[“”]/
 
 // url -> normalized page text
 const pages = new Map();
-for (const st of existsSync(dir) ? readdirSync(dir) : []) {
-  for (const f of readdirSync(join(dir, st)).filter((f) => /^\d+\.txt$/.test(f))) {
-    const t = readFileSync(join(dir, st, f), "utf8");
+for (const d of dir.split(",")) for (const st of existsSync(d) ? readdirSync(d) : []) {
+  for (const f of readdirSync(join(d, st)).filter((f) => /^\d+\.txt$/.test(f))) {
+    const t = readFileSync(join(d, st, f), "utf8");
     const url = t.split("\n")[0].replace(/^URL:\s*/, "").trim();
     pages.set(url, (pages.get(url) ?? "") + " " + norm(t));
   }
