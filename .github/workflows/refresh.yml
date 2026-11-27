@@ -4,6 +4,7 @@
 #   Daily  14:17 UTC  screwworm (TAHC infested-zone list)
 #   Weekly Thu 18:23 UTC  drought (U.S. Drought Monitor, released Thursdays 8:30 ET)
 #                         + wildfire (USFS Wildfire Risk to Communities; yearly release, unchanged files skipped)
+#                         + tx_deer tx_turkey tx_dove (TPWD county season pages; one shared download)
 #   Monthly 3rd 09:37 UTC  endangered (USFWS ECOS species by current range county)
 #                          + lyme (CDC county data, updated about yearly; unchanged files skipped)
 #
@@ -48,7 +49,7 @@ jobs:
         id: pick
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then L="${{ inputs.layers }}"
-          elif [ "${{ github.event.schedule }}" = "23 18 * * 4" ]; then L="drought wildfire"
+          elif [ "${{ github.event.schedule }}" = "23 18 * * 4" ]; then L="drought wildfire tx_deer tx_turkey tx_dove"
           elif [ "${{ github.event.schedule }}" = "37 9 3 * *" ]; then L="endangered lyme"
           else L="screwworm"; fi
           echo "layers=$L" >> "$GITHUB_OUTPUT"

@@ -1,0 +1,15 @@
+{
+  "snapshots": [
+    {
+      "file": "2026-11-27.json.gz",
+      "date": "2026-11-27",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/counties/<county>",
+      "sha256": "5ab219298010594cb3a4d4cab5e0d4a871abfa21b778926ec1ce8bd3b19de2b8",
+      "bytes": 143094,
+      "retrieved": "2026-11-27",
+      "from": "research crawl",
+      "seasonYear": "2026-2027",
+      "pages": 253
+    }
+  ]
+}

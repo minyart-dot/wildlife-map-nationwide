@@ -60,6 +60,36 @@
       "points": 0,
       "bytes": 63390
     },
+    "tx_deer": {
+      "file": "tx_deer.4638d9c8.json",
+      "title": "Texas white-tailed deer (2026–27)",
+      "group": "Land, rules and risk",
+      "asOf": "2026-11-27",
+      "refresh": "annual",
+      "counties": 253,
+      "points": 0,
+      "bytes": 109761
+    },
+    "tx_dove": {
+      "file": "tx_dove.7e0a70a6.json",
+      "title": "Texas dove zones (2026–27)",
+      "group": "Land, rules and risk",
+      "asOf": "2026-11-27",
+      "refresh": "annual",
+      "counties": 253,
+      "points": 0,
+      "bytes": 90199
+    },
+    "tx_turkey": {
+      "file": "tx_turkey.a8f8359c.json",
+      "title": "Texas wild turkey (2026–27)",
+      "group": "Land, rules and risk",
+      "asOf": "2026-11-27",
+      "refresh": "annual",
+      "counties": 253,
+      "points": 0,
+      "bytes": 96459
+    },
     "wildfire": {
       "file": "wildfire.09fbcb96.json",
       "title": "Wildfire risk to homes",
