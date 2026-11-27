@@ -1,18 +1,23 @@
 #!/usr/bin/env bash
-# Temporary: find Lyme (CDC) and HPAI (USDA APHIS) county data sources. Removed when done.
+# Temporary: Lyme (CDC Socrata) + HPAI (USDA dashboard CSV) + Census population formats. Removed when done.
 set +e
 UA="wildlife-map-pipeline (open data project; github.com/minyart-dot/wildlife-map-nationwide)"
-get() { curl -sSL -A "$UA" -m 45 "$@"; }
-st() { printf '%-4s %s\n' "$(curl -sSL -A "$UA" -m 30 -o /tmp/b -w '%{http_code}' "$1")" "$1"; grep -o -i '<title>[^<]*' /tmp/b | head -1; }
+get() { curl -sSL -A "$UA" -m 60 "$@"; }
 hdr() { echo; echo "======== $1"; }
-
-hdr "CDC Lyme pages"
-for u in https://www.cdc.gov/lyme/data-research/facts-stats/index.html https://www.cdc.gov/lyme/data-research/facts-stats/lyme-disease-case-map.html https://www.cdc.gov/lyme/data-research/facts-stats/surveillance-data-1.html ; do st "$u"; get "$u" | grep -o -i -E 'href="[^"]*\.(csv|xlsx|zip)[^"]*"' | sort -u | head -10; done
-hdr "data.cdc.gov catalog search: lyme county"
-get "https://data.cdc.gov/api/catalog/v1?q=lyme%20county&limit=10" | python3 -c "import sys,json; d=json.load(sys.stdin); [print(r['resource']['id'],'|',r['resource']['name'],'|',r['resource'].get('updatedAt'),'|',(r['resource'].get('columns_name') or [])[:12]) for r in d.get('results',[])]"
-
-hdr "APHIS HPAI pages"
-for u in https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/wild-birds https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections ; do st "$u"; get "$u" | grep -o -i -E 'href="[^"]*\.(csv|xlsx|zip)[^"]*"|https://[a-z0-9.]*(tableau|arcgis|publicdashboards)[^" ]*' | sort -u | head -10; done
-hdr "ArcGIS search: HPAI detections"
-get "https://www.arcgis.com/sharing/rest/search?f=json&num=12&q=HPAI%20detections%20county%20USDA" | python3 -c "import sys,json; d=json.load(sys.stdin); [print(r['type'],'|',r['title'],'|',r['owner'],'|',r.get('url'),'|',r['id']) for r in d.get('results',[])]"
+hdr "CDC x5j9-wybp metadata"
+get "https://data.cdc.gov/api/views/x5j9-wybp.json" | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('name')); print('license:',d.get('license'), d.get('licenseId')); print('desc:',(d.get('description') or '')[:900]); print('cols:',[(c['fieldName'],c['dataTypeName']) for c in d.get('columns',[])])"
+hdr "CDC sample rows"
+get "https://data.cdc.gov/resource/x5j9-wybp.json?\$limit=5"; echo
+hdr "CDC grouped by fips,year"
+get "https://data.cdc.gov/resource/x5j9-wybp.json?\$select=fips,year,sum(frequency)%20as%20cases&\$group=fips,year&\$order=fips&\$limit=6"; echo
+get "https://data.cdc.gov/resource/x5j9-wybp.json?\$select=count(distinct%20fips)%20as%20n,min(fips),max(fips)"; echo
+get "https://data.cdc.gov/resource/x5j9-wybp.json?\$select=case_status,count(*)&\$group=case_status"; echo
+get "https://data.cdc.gov/resource/x5j9-wybp.json?\$select=fips,state&\$where=length(fips)!=5&\$limit=5"; echo
+hdr "HPAI dashboard CSV export"
+for u in "https://publicdashboards.dl.usda.gov/t/MRP_PUB/views/VS_Avian_HPAIConfirmedDetections2022/HPAI2022ConfirmedDetections.csv" "https://publicdashboards.dl.usda.gov/t/MRP_PUB/views/VS_Avian_HPAIConfirmedDetections2022/HPAI2022ConfirmedDetections.csv?:showVizHome=no"; do
+  get -D /tmp/h -o /tmp/hpai "$u"; echo "$u"; grep -i -E '^(HTTP|content-type|content-length)' /tmp/h; head -c 1200 /tmp/hpai; echo; echo "lines=$(wc -l </tmp/hpai)"; done
+hdr "APHIS HPAI page text around dashboard / data notes"
+get "https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks" | sed -e 's/<[^>]*>/ /g' | tr -s ' \t\n' ' ' | grep -o -i -E '.{150}(download|data table|restricted|need-to-know|disclaimer).{200}' | head -6
+hdr "Census county population estimates file"
+for y in 2024 2023; do u="https://www2.census.gov/programs-surveys/popest/datasets/2020-$y/counties/totals/co-est$y-alldata.csv"; get -D /tmp/h -o /tmp/pop "$u"; echo "$u"; head -1 /tmp/h; head -c 400 /tmp/pop | tr ',' ' ' | head -c 400; echo; done
 exit 0
