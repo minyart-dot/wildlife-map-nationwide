@@ -50,7 +50,7 @@ echo "Converting states"
   -proj wgs84 \
   -o format=geojson "$WORK/states.geojson"
 
-N=$(node -e "console.log(require('$WORK/counties.geojson').features.length)")
+N=$(node -e "console.log(JSON.parse(require('fs').readFileSync(process.argv[1],'utf8')).features.length)" "$WORK/counties.geojson")
 echo "Counties: $N"
 # 50 states + DC have ~3,144 county equivalents (CT planning regions since 2022). Guard against a bad download.
 if [ "$N" -lt 3100 ] || [ "$N" -gt 3200 ]; then echo "Unexpected county count $N" >&2; exit 1; fi
