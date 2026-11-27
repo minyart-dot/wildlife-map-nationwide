@@ -243,7 +243,7 @@ export function renderLicenses(lic, stateName) {
   return [
     `<section aria-labelledby="h-lic"><h2 id="h-lic">Licences in ${esc(stateName)}</h2>`,
     `<ul class="links">${items.join("\n")}</ul>`,
-    lic.buy ? `<p><a class="cta" href="${esc(lic.buy.url)}" rel="noopener">Buy a licence (${esc(lic.agency)})</a></p>` : "",
+    lic.buy ? `<p><a class="cta" href="${esc(lic.buy.url)}" rel="noopener">Buy a licence online</a></p>` : "",
     `<p class="meta">From ${esc(lic.agency)}'s website, checked ${esc(formatDate(lic.checked))}. Residents; rules change each licence year. Not legal advice: confirm with the agency.</p>`,
     `</section>`,
   ].join("\n");

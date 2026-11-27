@@ -9,6 +9,6 @@
 .wm-lic-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--wm-accent); }
 .wm-lic-more summary:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
 .wm-lic-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.wm-lic-actions .wm-textbtn { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--wm-fg); }
+.wm-lic-actions .wm-textbtn { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; white-space: normal; text-decoration: none; color: var(--wm-fg); }
 .wm-lic-buy { border-color: var(--wm-accent) !important; }
 .wm-lic-note { margin: 8px 0 0; font-size: 0.78rem; color: var(--wm-muted); }

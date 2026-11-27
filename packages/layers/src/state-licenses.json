@@ -1,4 +1,1662 @@
 {
   "_about": "Hunting and fishing licence basics per state, compiled from each state wildlife agency's official website. Every fact carries the official source URL, a short supporting quote and the date it was checked. Re-check before each licence year. Informational only; not legal advice.",
-  "states": {}
+  "states": {
+    "AK": {
+      "agency": "Alaska Department of Fish and Game",
+      "licenseYear": {
+        "text": "Licences are valid from purchase through December 31 of the calendar year (trapping licences run to September 30 of the next year).",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=license.general",
+        "quote": "Licenses are valid from the date of purchase through December 31st of each calendar year."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 18,
+        "summary": "Residents need a hunting licence from age 18; residents under 18 do not, unless proxying or guiding.",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=license.general",
+        "quote": "Residents under the age of 18 do not need a hunting, sport fishing, or trapping license, unless they are proxying or guiding."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 18,
+        "summary": "Residents 18 and older need a sport fishing licence for sport and personal-use fishing, in both fresh and marine waters; a king salmon stamp is also needed for king salmon.",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
+        "quote": "All residents age 18 or older and nonresidents age 16 or older must purchase and possess a sport fishing license to participate in Alaska sport and personal use fisheries."
+      },
+      "hunterEd": {
+        "summary": "Needed only for certain areas and hunts: in Units 7, 13, 14, 15 and 20, hunters 18+ born after January 1, 1986 must have it; under-18s need it or a qualified supervising hunter. Youth Hunts also require it.",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=huntered.basichunter",
+        "quote": "If you were born after January 1, 1986 and are 18 years old or older , you must have successfully completed a hunter education course before you hunt in the units listed above."
+      },
+      "exemptions": [
+        {
+          "text": "Residents under 18 need no hunting, sport fishing or trapping licence unless proxying or guiding.",
+          "source": "https://www.adfg.alaska.gov/index.cfm?adfg=license.general",
+          "quote": "Residents under the age of 18 do not need a hunting, sport fishing, or trapping license, unless they are proxying or guiding."
+        },
+        {
+          "text": "Residents 60 and older and resident disabled veterans may sport fish without a licence but must hold an ADF&G Identification Card.",
+          "source": "https://www.adfg.alaska.gov/index.cfm?adfg=sportlicense.main",
+          "quote": "Alaska residents age 60 or older and Alaska disabled veterans who maintain their residency may participate in sport fisheries without a sport fishing license"
+        },
+        {
+          "text": "The senior identification card and the disabled veteran's licence are free once an application is approved.",
+          "source": "https://www.adfg.alaska.gov/index.cfm?adfg=license.general",
+          "quote": "Both the identification card and disabled veteran's license are issued without charge once an application has been completed and approved"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=license.main",
+        "source": "https://www.adfg.alaska.gov/index.cfm?adfg=license.main"
+      },
+      "checked": "2026-11-27"
+    },
+    "AL": {
+      "agency": "Alabama Department of Conservation and Natural Resources",
+      "licenseYear": {
+        "text": "All recreational licences expire every year on August 31.",
+        "source": "https://www.outdooralabama.com/license-information",
+        "quote": "All Recreational Licenses Expire Annually on August 31 Annually."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents aged 16–64 need a hunting licence; residents 65 and older and those under 16 do not.",
+        "source": "https://www.outdooralabama.com/licenses/license-faqs",
+        "quote": "Residents 16-64 years of age and all Non-Residents 16 years of age and over must have the appropriate license."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents aged 16–64 need a fishing licence for public waters; saltwater fishing is a separate saltwater licence.",
+        "source": "https://www.outdooralabama.com/licenses/license-faqs",
+        "quote": "Residents 16-64 years of age and all Non-Residents 16 years of age and over must have the appropriate license."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after August 1, 1977 must pass hunter education before buying a licence, or hunt under \"supervision required\" status near a licensed hunter 21 or older.",
+        "source": "https://www.outdooralabama.com/HunterSafetyEducation",
+        "quote": "If you were born on or after August 1, 1977, you must complete an approved hunter education program before purchasing a license."
+      },
+      "exemptions": [
+        {
+          "text": "Resident landowners and their resident immediate family need no hunting licence to hunt on land they own.",
+          "source": "https://www.outdooralabama.com/licenses/license-faqs",
+          "quote": "Residents of Alabama and their immediate family (who are still residents) are not required to purchase a hunting license to hunt on property they own."
+        },
+        {
+          "text": "Residents 65 and older do not have to buy hunting, freshwater or saltwater fishing licences.",
+          "source": "https://www.outdooralabama.com/licenses/license-faqs",
+          "quote": "Residents of Alabama 65 years of age and older are not required to purchase recreational hunting, freshwater fishing, saltwater fishing licenses"
+        },
+        {
+          "text": "Resident active-duty military home on leave may hunt and fish without a licence, carrying proof of leave.",
+          "source": "https://www.outdooralabama.com/licenses/license-faqs",
+          "quote": "Residents on active duty home on leave may hunt and fish without license (must have proof of leave in their possession)."
+        },
+        {
+          "text": "No licence is needed to fish from the bank with ordinary hook and line in your county of residence.",
+          "source": "https://www.outdooralabama.com/licenses/license-faqs",
+          "quote": "A license is not required to fish from the bank only in the county of residence with ordinary hook and line."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "One Saturday in June each year is Free Fishing Day (June 13 in 2026): anyone may fish public waters, including saltwater, without a licence.",
+        "source": "https://www.outdooralabama.com/FreeFishingDay",
+        "quote": "Each year, the Alabama Department of Conservation and Natural Resources (ADCNR) designates a Saturday in June as Free Fishing Day, allowing the public to fish recreationally in public waters statewide without needing a fishing license."
+      },
+      "buy": {
+        "url": "https://www.myoutdooralabama.com/",
+        "source": "https://www.myoutdooralabama.com/"
+      },
+      "checked": "2026-11-27"
+    },
+    "AR": {
+      "agency": "Arkansas Game and Fish Commission",
+      "licenseYear": {
+        "text": "Annual fishing licences last one year from the purchase date; hunting licences expire each June 30.",
+        "source": "https://www.agfc.com/news/renewing-your-hunting-license-contributes-to-conservation/",
+        "quote": "Arkansas annual fishing licenses expire one year from the date of purchase, but hunting licenses expired June 30."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anyone 16 or older needs an Arkansas hunting licence, except on a licensed game-bird shooting resort with pen-raised birds.",
+        "source": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "quote": "If you are 16 or older, an Arkansas hunting license is required to hunt wildlife unless you are on a licensed game-bird shooting resort that supplies pen-raised birds."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anyone 16 or older needs a fishing licence, except in a licensed put-and-take pay lake; a trout permit is also needed to keep trout or fish certain waters.",
+        "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+        "quote": "If you are 16 or older, you must carry a valid fishing license to take or attempt to take aquatic wildlife in Arkansas, unless you are fishing in a licensed “put-and-take” pay lake."
+      },
+      "hunterEd": {
+        "summary": "Anyone born after 1968 must be hunter-education certified; under-16s may hunt under direct supervision of a licensed hunter 21+, and a free Deferred Hunter Education code covers hunters 16+ hunting under supervision.",
+        "source": "https://www.agfc.com/education/hunter-education/",
+        "quote": "Anyone born after 1968 must be hunter education certified to hunt in Arkansas."
+      },
+      "exemptions": [
+        {
+          "text": "No hunting licence is needed on a licensed game-bird shooting resort that supplies pen-raised birds.",
+          "source": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+          "quote": "an Arkansas hunting license is required to hunt wildlife unless you are on a licensed game-bird shooting resort that supplies pen-raised birds."
+        },
+        {
+          "text": "No fishing licence is needed in a licensed put-and-take pay lake.",
+          "source": "https://www.agfc.com/resources/licensing/fishing-license-descriptions-and-fees/",
+          "quote": "you must carry a valid fishing license to take or attempt to take aquatic wildlife in Arkansas, unless you are fishing in a licensed “put-and-take” pay lake."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://ar-licensing.s3licensing.com/",
+        "source": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/"
+      },
+      "checked": "2026-11-27"
+    },
+    "CA": {
+      "agency": "California Department of Fish and Wildlife",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "Anyone hunting birds or mammals needs a California hunting licence. There is no minimum age, but buyers must show proof of hunter education.",
+        "source": "https://wildlife.ca.gov/Licensing/Hunting",
+        "quote": "A California hunting license is required for any person taking birds or mammals. Hunters must carry licenses and be prepared to show them on request."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Everyone 16 and older needs a licence to take fish, reptiles or amphibians for non-commercial purposes (Fish and Game Code 7145(a)).",
+        "source": "https://wildlife.ca.gov/LicenseApp",
+        "quote": "requires every person 16 years of age or older who takes any fish, reptile, or amphibian for any purpose other than profit to first obtain a valid license"
+      },
+      "hunterEd": {
+        "summary": "You need proof of hunter education to buy a hunting licence. A past California hunting licence, or a hunting licence from another state in the last two years, also counts.",
+        "source": "https://wildlife.ca.gov/Licensing/Hunter-Education",
+        "quote": "To purchase a California hunting license or related items, you must have proof of hunter education completion on your CDFW customer profile."
+      },
+      "exemptions": [
+        {
+          "text": "No sport fishing licence is needed to fish with hook and line from a public pier in ocean waters (report cards still apply).",
+          "source": "https://wildlife.ca.gov/Licensing/Fishing",
+          "quote": "A sport fishing license is not required to take fish for any purpose other than profit by means of angling from a public pier in the ocean waters of the state."
+        },
+        {
+          "text": "Blind, mobility-impaired and developmentally disabled anglers, and low-income Native American residents, can get a free sport fishing licence.",
+          "source": "https://wildlife.ca.gov/Licensing/Fishing",
+          "quote": "Fish and Game Code, Section 7151, authorizes the CDFW to issue Free Sport Fishing Licenses to anglers who meet specific criteria."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "Two Free Fishing Days a year with no licence needed; in 2027 they are Saturday July 3 and Saturday September 4.",
+        "source": "https://wildlife.ca.gov/Licensing/Fishing/Free-Fishing-Days",
+        "quote": "Free Fishing Days for 2027 are Saturday, July 3, and Saturday, September 4."
+      },
+      "buy": {
+        "url": "https://wildlife.ca.gov/Licensing",
+        "source": "https://wildlife.ca.gov/Licensing"
+      },
+      "checked": "2026-11-27"
+    },
+    "CO": {
+      "agency": "Colorado Parks and Wildlife",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Youth under 16 fish without a licence; residents 16 and older need one (youth licence 16–17, adult 18–63, senior 64+).",
+        "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+        "quote": "All youth under 16 can take a full bag and possession limit without a license."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after January 1, 1949 must pass hunter education before buying a hunting licence; hunters 50+ and U.S. military can test out, and a free one-year Apprentice Hunter Certificate lets new hunters hunt with a mentor.",
+        "source": "https://cpw.state.co.us/activities/hunting/education-and-outreach",
+        "quote": "Colorado law requires that anyone born on or after January 1, 1949, complete an approved hunter education course before applying for or buying a Colorado hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Youth under 16 may fish without a licence.",
+          "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+          "quote": "All youth under 16 can take a full bag and possession limit without a license."
+        },
+        {
+          "text": "Colorado residents on active duty out of state may fish free without a licence while home on leave, up to 30 days a year.",
+          "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+          "quote": "Colorado residents on active duty with U.S. armed forces out of state can fish free without a license while here on temporary leave, maximum of 30 days a year."
+        },
+        {
+          "text": "Resident veterans with a service-connected disability can get a free lifetime fishing licence or lifetime fishing and small game combination licence.",
+          "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+          "quote": "offer a free Lifetime Fishing License or a Lifetime Fishing and Small Game Hunting Combination License (VA combo license) to veterans with a service-connected disability."
+        },
+        {
+          "text": "Resident first responders with a permanent occupational disability can apply for a free lifetime fishing or small game combination licence.",
+          "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates",
+          "quote": "are eligible to apply for a free lifetime fishing or small game combo license and parks pass"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://cpwshop.com/",
+        "source": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
+      },
+      "checked": "2026-11-27"
+    },
+    "CT": {
+      "agency": "Connecticut Department of Energy and Environmental Protection",
+      "licenseYear": {
+        "text": "Fishing licences are issued per calendar year and expire December 31.",
+        "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+        "quote": "Licenses are issued on a calendar year basis and expire on December 31st."
+      },
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anyone 16 or older fishing the Inland District needs an inland licence; the Marine District needs a separate marine licence, or buy an All Waters licence.",
+        "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+        "quote": "Inland fishing licenses are required for anyone 16 years of age or older fishing in the Inland District ."
+      },
+      "hunterEd": null,
+      "exemptions": [
+        {
+          "text": "Residents 65 and older get inland and marine fishing licences free, renewed each year.",
+          "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+          "quote": "CT resident age 65 and older is FREE (requires annual renewal)"
+        },
+        {
+          "text": "Residents who are blind or intellectually disabled can get a free fishing licence with a physician's certificate.",
+          "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+          "quote": "Issuance of a free license to CT residents who are blind or intellectually disabled requires proof of disability"
+        },
+        {
+          "text": "Residents who have lost, or lost the use of, one or more limbs can get a free fishing or hunting licence.",
+          "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+          "quote": "has permanently lost the use of one or more limbs may be issued a fishing or hunting license free-of-charge"
+        }
+      ],
+      "freeFishingDays": {
+        "text": "2026: Saturday May 9 is Free Fishing Day (no licence needed); Sunday June 21 and Saturday August 8 are Free Fishing License Days, which need a free 1-day licence from the licensing system.",
+        "source": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits",
+        "quote": "Saturday May 9, 2026 is Free Fishing Day . No fishing license is required."
+      },
+      "buy": {
+        "url": "https://ct.aspirafocus.com/internetsales",
+        "source": "https://portal.ct.gov/deep/permits-and-licenses/recreational-and-natural-resources-licenses-and-permits"
+      },
+      "checked": "2026-11-27"
+    },
+    "DE": {
+      "agency": "Delaware Division of Fish and Wildlife",
+      "licenseYear": {
+        "text": "Waterfowl hunting year runs July 1 – June 30.",
+        "source": "https://dnrec.delaware.gov/fish-wildlife/education-outreach/waterfowl-stamps/",
+        "quote": "will be featured on the Delaware Waterfowl Stamp issued for the July 1, 2028, to June 30, 2029, hunting year."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 13,
+        "summary": "Hunters 13 and older need a licence. Children under 13 are exempt but must be with a licensed hunter; licence-exempt hunters need a free License Exempt Number.",
+        "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/",
+        "quote": "Children under the age of 13 are exempt from the hunting license requirements but must be accompanied by a person who is the lawful holder of a hunting license or has the lawful right to hunt."
+      },
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Anyone born after January 1, 1967 must pass an approved hunter education course before applying for a hunting licence; courses from other states count.",
+        "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/",
+        "quote": "All persons born after January 1, 1967 must satisfactorily complete an approved  Hunter Education Course before applying for a Delaware Hunting License."
+      },
+      "exemptions": [
+        {
+          "text": "Residents 65 and older are exempt from buying the Delaware Waterfowl Stamp.",
+          "source": "https://dnrec.delaware.gov/fish-wildlife/education-outreach/waterfowl-stamps/",
+          "quote": "Delaware residents ages 65 and older are exempt from purchasing a Delaware Waterfowl Stamp."
+        },
+        {
+          "text": "Residents 65 and older are exempt from buying the Delaware Trout Stamp.",
+          "source": "https://dnrec.delaware.gov/fish-wildlife/education-outreach/trout-stamps/",
+          "quote": "Delaware residents ages 65 and older are exempt from purchasing a Delaware Trout Stamp."
+        },
+        {
+          "text": "Residents 65 and older need no hunting or trapping licence, with proof of age and residency.",
+          "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/",
+          "quote": "Residents of the State of Delaware age 65 years and older are exempt from hunting and trapping license requirements, but must have proof of age and residency."
+        },
+        {
+          "text": "Residents who own or live on a farm of 20+ acres, and their resident family, may hunt and trap on that farm without a licence.",
+          "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/",
+          "quote": "Any resident who owns or lives on a farm in Delaware containing 20 or more acres and the members of his or her immediate family who reside on the farm may hunt or trap on that farm"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://epermitting.dnrec.delaware.gov/",
+        "source": "https://dnrec.delaware.gov/fish-wildlife/licenses/"
+      },
+      "checked": "2026-11-27"
+    },
+    "FL": {
+      "agency": "Florida Fish and Wildlife Conservation Commission",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents need a Florida hunting licence when hunting; youth under 16 are exempt.",
+        "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+        "quote": "Florida residents and  visitors  are required to possess a Florida  hunting ,  freshwater fishing  or  saltwater fishing  license when engaged in fishing and hunting activities."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents need a freshwater fishing licence (and a separate saltwater licence for saltwater) to attempt to take fish, even catch-and-release; youth under 16 are exempt.",
+        "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+        "quote": "Florida residents and  visitors  are required to possess a Florida  hunting ,  freshwater fishing  or  saltwater fishing  license when engaged in fishing and hunting activities."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after June 1, 1975 must pass a hunter safety course to buy a hunting licence; hunters 16+ can defer it by hunting with a qualified licensed hunter 21 or older.",
+        "source": "https://myfwc.com/license/recreational/hunter-safety-requirement/",
+        "quote": "Persons born on or after June 1, 1975, must have successfully completed a hunter safety course to buy a license allowing them to hunt in Florida with a firearm, gun (including a muzzleloading gun), bow or crossbow."
+      },
+      "exemptions": [
+        {
+          "text": "Resident seniors 65 and older are exempt with proof of age and residency.",
+          "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+          "quote": "Resident seniors age 65 or older with proof of age or  residency"
+        },
+        {
+          "text": "People freshwater fishing or hunting on their own homestead in their county of residence are exempt.",
+          "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+          "quote": "Those freshwater fishing or hunting in your county of residence on your homestead (or the homestead of your spouse or minor child)"
+        },
+        {
+          "text": "Resident armed forces members stationed outside Florida and home on leave for 30 days or less are exempt.",
+          "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+          "quote": "Florida residents who are members of the Armed Forces of the United States, who are not stationed in this state and home on leave for 30 days or less"
+        },
+        {
+          "text": "Residents certified totally and permanently disabled who hold the Resident Disabled Person's Hunting and Fishing License are exempt.",
+          "source": "https://myfwc.com/license/recreational/do-i-need-one/",
+          "quote": "Florida residents certified as totally and permanently disabled who possess a  Florida Resident Disabled Person's Hunting and Fishing License ."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://gooutdoorsflorida.com/",
+        "source": "https://myfwc.com/license/recreational/how-to-order/"
+      },
+      "checked": "2026-11-27"
+    },
+    "GA": {
+      "agency": "Georgia Department of Natural Resources, Wildlife Resources Division",
+      "licenseYear": {
+        "text": "Annual licences cover 365 days from the purchase date and can be stacked for longer.",
+        "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+        "quote": "Annual Licenses cover the 365 days after date of purchase and may be stacked to create a license of any year duration."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Hunters 16 and older need a hunting licence, except residents hunting their own or immediate family's land.",
+        "source": "https://georgiawildlife.com/hunting/huntereducation",
+        "quote": "Hunters 16 years of age or older must have a hunting license to hunt"
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents 16–64 need a fishing licence for fresh and salt water; saltwater also needs a free SIP permit and mountain trout a Trout License.",
+        "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+        "quote": "Residents age 16–64 must have a fishing license to fish in fresh and salt waters of Georgia."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after January 1, 1961 must pass hunter education before buying a season hunting licence; not needed for Apprentice or short-term licences or for hunting your own or a parent's land.",
+        "source": "https://georgiawildlife.com/hunting/huntereducation",
+        "quote": "Residents and non-residents born on or after January 1, 1961, must successfully complete a hunter education course prior to purchasing a season hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Residents hunting on their own land or land of an immediate family member need no hunting licence.",
+          "source": "https://georgiawildlife.com/hunting/huntereducation",
+          "quote": "unless they are resident hunters hunting either on their own land or lands of an immediate family member"
+        },
+        {
+          "text": "Seniors born before July 1, 1952 are eligible for a free lifetime licence.",
+          "source": "https://georgiawildlife.com/licenses-permits-passes/choose",
+          "quote": "Seniors born before July 1, 1952 are eligible for a free lifetime license."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://gooutdoorsgeorgia.com/",
+        "source": "https://georgiawildlife.com/hunting/huntereducation"
+      },
+      "checked": "2026-11-27"
+    },
+    "HI": {
+      "agency": "Hawaii Department of Land and Natural Resources, Division of Forestry and Wildlife",
+      "licenseYear": {
+        "text": "Hunting licences are valid from purchase through the end of the fiscal year (June 30, 2027).",
+        "source": "https://hunting.ehawaii.gov/hunting/license.html",
+        "quote": "Licenses purchased are valid from the date of purchase through Fiscal Year 2027 (Date of purchase - June 30, 2027)"
+      },
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "A valid Hawaii hunting licence is required for all hunting; no age threshold is stated.",
+        "source": "https://hunting.ehawaii.gov/hunting/license.html",
+        "quote": "A valid Hawaii hunting license is required for all hunting in the state"
+      },
+      "fishing": null,
+      "hunterEd": {
+        "summary": "All hunting licence applicants must show a recognised hunter education course, except people born before January 1, 1972 who had a Hawaii hunting licence before July 1, 1990.",
+        "source": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "quote": "All hunting license applicants must show proof of having successfully completed a hunter education course that is recognized by the National Hunter Education Association."
+      },
+      "exemptions": [],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://hunting.ehawaii.gov/hunting/license.html",
+        "source": "https://hunting.ehawaii.gov/hunting/license.html"
+      },
+      "checked": "2026-11-27"
+    },
+    "ID": {
+      "agency": "Idaho Department of Fish and Game",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "A hunting license is required to hunt in Idaho; some species also need a tag or permit.",
+        "source": "https://idfg.idaho.gov/licenses",
+        "quote": "To hunt in Idaho you need a hunting license."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 14,
+        "summary": "Anyone 14 or older must have a valid fishing license; salmon/steelhead fishing and fishing with two poles need special permits.",
+        "source": "https://idfg.idaho.gov/licenses",
+        "quote": "To fish in Idaho any person 14 years of age or older must have a valid fishing license."
+      },
+      "hunterEd": {
+        "summary": "Hunter education certification is required to buy a hunting license for anyone born on or after January 1, 1975; courses are open to ages 9 and up.",
+        "source": "https://idfg.idaho.gov/hunt/education",
+        "quote": "Hunter Ed Certification is required for all hunters born on or after January 1, 1975, in order to purchase an Idaho hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Anglers younger than 14 do not need a fishing license; a resident child under 14 has their own separate fishing limit.",
+          "source": "https://idfg.idaho.gov/licenses",
+          "quote": "Anglers younger than 14 do not need a license"
+        },
+        {
+          "text": "Hunters who can show a previously held hunting license or a hunter education certificate from Idaho or another state are exempt from the hunter education requirement.",
+          "source": "https://idfg.idaho.gov/hunt/education",
+          "quote": "Hunters who show proof of a previously held hunting license or hunter education certificate from Idaho or another state are exempt."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://idfg.idaho.gov/buy-online",
+        "source": "https://idfg.idaho.gov/licenses/purchase-options"
+      },
+      "checked": "2026-11-27"
+    },
+    "IL": {
+      "agency": "Illinois Department of Natural Resources",
+      "licenseYear": {
+        "text": "Licences run on a license year that ends March 31; licences for the new year go on sale March 1.",
+        "source": "https://dnr.illinois.gov/lpr/fishinglicensesfees.html",
+        "quote": "Any licenses purchased prior to March 1, 2026, are for the 2025 license year and will expire March 31, 2026."
+      },
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Anyone born on or after January 1, 1980 must have a hunter safety certificate (or proof of a prior-year Illinois hunting licence) before buying a hunting licence; youth and apprentice licences are exceptions.",
+        "source": "https://dnr.illinois.gov/safety/huntersafety.html",
+        "quote": "Anyone born on or after January 1, 1980 is required to complete hunter safety education certification (certificate of competency) or provide evidence of holding a hunting license issued by the State of Illinois in a prior year before purchasing a hunting license"
+      },
+      "exemptions": [
+        {
+          "text": "Illinois residents on active military duty may hunt without a licence while on leave, but still need the federal waterfowl stamp and state habitat stamp.",
+          "source": "https://dnr.illinois.gov/lpr/militaryfeeexemptions.html",
+          "quote": "a person on active duty in the Armed Forces, who entered the service from Illinois and is an Illinois resident, may, while on ordinary or emergency leave, hunt without a license"
+        },
+        {
+          "text": "Beginners of any age can buy an Apprentice Hunter License and hunt while supervised by a licensed hunter 21 or older.",
+          "source": "https://dnr.illinois.gov/hunting/apprenticelicense.html",
+          "quote": "An Apprentice Hunter License may be issued to a person of any age, including residents and nonresidents."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://exploremoreil.com/",
+        "source": "https://dnr.illinois.gov/lpr.html"
+      },
+      "checked": "2026-11-27"
+    },
+    "IN": {
+      "agency": "Indiana Department of Natural Resources, Division of Fish and Wildlife",
+      "licenseYear": {
+        "text": "Annual licences are valid April 1 through March 31 of the following year.",
+        "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+        "quote": "All annual licenses and stamp privileges are valid from April 1 of the current year through March 31 of the following year."
+      },
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Anyone born after December 31, 1986 must pass a DNR hunter education class to buy a hunting licence (apprentice licences excepted).",
+        "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+        "quote": "Anyone born after Dec. 31, 1986, must successfully complete a DNR-offered hunter education class to purchase a hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Indiana residents born before April 1, 1943 do not need a fishing licence.",
+          "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+          "quote": "Indiana residents who were born before April 1, 1943, are exempt from needing a fishing license when fishing in Indiana waters"
+        },
+        {
+          "text": "Nonresident youth 17 or younger do not need a fishing licence (they do need a hunting licence to hunt).",
+          "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+          "quote": "Nonresident youth age 17 or younger are exempt from a fishing license, state migratory waterfowl stamp, and gamebird habitat stamp."
+        },
+        {
+          "text": "Apprentice hunting licences let people of any age try hunting without hunter education, up to 3 in a lifetime, with a licensed adult 18 or older nearby.",
+          "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees/",
+          "quote": "Apprentice licenses allow individuals to experience hunting without having to take a hunter education class."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://www.gooutdoorsin.com/",
+        "source": "https://www.in.gov/dnr/fish-and-wildlife/licenses-and-permits/"
+      },
+      "checked": "2026-11-27"
+    },
+    "KY": {
+      "agency": "Kentucky Department of Fish and Wildlife Resources",
+      "licenseYear": {
+        "text": "The license year runs March 1 through the last day of February; new licenses are required annually.",
+        "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+        "quote": "Kentucky license year begins March 1 and continues through the last day of February."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 12,
+        "summary": "Anyone taking game is subject to licensing unless exempted by law; youth younger than 12 do not need to buy hunting licenses or permits (except the elk lottery application).",
+        "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+        "quote": "Resident and nonresident youth younger than age 12 are not required to purchase licenses or permits to hunt (except the elk lottery application)."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anyone taking fish is subject to licensing unless exempted by law; youth 15 and younger do not need to buy fishing licenses or permits.",
+        "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+        "quote": "Resident and nonresident youth ages 15 and younger are not required to purchase licenses or permits to fish."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after January 1, 1975 must complete hunter education before hunting; certification is required from age 12. A one-time, one-year exemption permit lets new hunters try it under supervision.",
+        "source": "https://fw.ky.gov/Education/Pages/Hunter-Education.aspx",
+        "quote": "anyone born on or after January 1, 1975, is required to complete a Hunter Education Course before hunting in Kentucky."
+      },
+      "exemptions": [
+        {
+          "text": "Youth younger than 12 do not need to buy licenses or permits to hunt, except for the elk lottery application.",
+          "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+          "quote": "Resident and nonresident youth younger than age 12 are not required to purchase licenses or permits to hunt"
+        },
+        {
+          "text": "Youth 15 and younger do not need to buy licenses or permits to fish.",
+          "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+          "quote": "Resident and nonresident youth ages 15 and younger are not required to purchase licenses or permits to fish."
+        },
+        {
+          "text": "Seniors 65 and older can buy a discounted (not free) Senior License, and a Disabled License good for the license year is offered.",
+          "source": "https://fw.ky.gov/Licenses/Pages/default.aspx",
+          "quote": "We offer a discounted Senior License (65 years of age and older) and a Disabled License that is good for the license year."
+        },
+        {
+          "text": "Resident farmland owners, their spouse and dependent children (and resident working tenants) need no licence to hunt or fish on that land.",
+          "source": "https://fw.ky.gov/Licenses/Pages/License-Requirements-and-Exemptions-for-Hunting.aspx",
+          "quote": "Resident owners of farmland, their spouse and dependent children hunting or fishing on their land."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "Free Fishing Days are the first Saturday and Sunday in June; no licence or permit is needed to fish.",
+        "source": "https://fw.ky.gov/Licenses/Pages/License-Requirements-and-Exemptions-for-Hunting.aspx",
+        "quote": "Persons fishing on the first Saturday and Sunday in June during Free Fishing Days are not required to have a license or permit."
+      },
+      "buy": {
+        "url": "https://app.fw.ky.gov/Solar/",
+        "source": "https://fw.ky.gov/Licenses/Pages/How-to-Buy-Licenses-and-Permits.aspx"
+      },
+      "checked": "2026-11-27"
+    },
+    "MA": {
+      "agency": "Massachusetts Division of Fisheries and Wildlife (MassWildlife)",
+      "licenseYear": {
+        "text": "Licences follow the calendar year: hunting licences expire at the end of the year (December 31).",
+        "source": "https://www.mass.gov/how-to/buy-your-hunting-license",
+        "quote": "All hunting licenses expire at the end of the calendar year."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 15,
+        "summary": "Hunters 15 and older need a hunting licence. The minimum hunting age is 12; hunters 12–14 must be with a licensed hunter 18 or older.",
+        "source": "https://www.mass.gov/info-details/hunting-licenses-permits-and-stamps",
+        "quote": "If you are age 15 or older, you need a hunting license. The minimum age for hunting in Massachusetts is 12."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 15,
+        "summary": "Anyone 15 or older needs a freshwater fishing licence; it is free for residents 15–17 and 70 and over. Licences expire December 31.",
+        "source": "https://www.mass.gov/info-details/who-needs-a-freshwater-fishing-license",
+        "quote": "If you are 15 years of age or older, you need a license to fish. Licenses are FREE for Massachusetts residents 15-17 years of age, and those 70 and over."
+      },
+      "hunterEd": {
+        "summary": "Adults 18 and older buying their first-ever hunting licence must complete Basic Hunter Education, unless they already hold a hunter education certificate or held a hunting licence before 2007.",
+        "source": "https://www.mass.gov/info-details/who-needs-basic-hunter-education",
+        "quote": "If you are 18 years of age or older and you want to purchase your first-ever hunting license, you must complete a Basic Hunter Education course."
+      },
+      "exemptions": [
+        {
+          "text": "Minors under 18 do not need Basic Hunter Education, though it lets 15–17 year olds hunt without direct supervision.",
+          "source": "https://www.mass.gov/info-details/who-needs-basic-hunter-education",
+          "quote": "While minors are not required to complete a Basic Hunter Education course, it is a prerequisite for the youth turkey hunt program"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://massfishhunt.mass.gov/",
+        "source": "https://www.mass.gov/how-to/buy-your-freshwater-fishing-license"
+      },
+      "checked": "2026-11-27"
+    },
+    "MD": {
+      "agency": "Maryland Department of Natural Resources, Wildlife and Heritage Service",
+      "licenseYear": {
+        "text": "Hunting licenses go on sale August 1 each year and are valid from the date of issue to July 31 (except the 3-day nonresident license).",
+        "source": "https://dnr.maryland.gov/wildlife/Pages/Licenses/home.aspx",
+        "quote": "Hunting licenses go on sale each year on August 1 and are valid from the date of issue to July 31, except the 3-day non-resident license."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "A hunting licence is required unless you are exempt, for example resident landowners hunting their own land or Maryland service members on leave. Hunter safety rules still apply to exempt hunters.",
+        "source": "https://dnr.maryland.gov/wildlife/pages/hunt_trap/nolicenseneeded.aspx",
+        "quote": "It is unlawful to hunt without a valid hunting license in your possession unless you are exempt from this requirement as described in this section."
+      },
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Since 1977 first-time hunters must show a one-time Certificate of Competency (hunter safety) to buy their first Maryland hunting license, unless they held a license before July 1, 1977 or qualify for an exception such as the Apprentice License.",
+        "source": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx",
+        "quote": "In 1977 the Maryland legislature made it mandatory for all first-time hunters to provide a “Certificate of Competency” in order to purchase a Maryland hunting license for the first time."
+      },
+      "exemptions": [
+        {
+          "text": "Hunters who buy an Apprentice Hunter License (residents and nonresidents) and follow its rules do not need hunter education certification.",
+          "source": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx",
+          "quote": "does NOT apply to those who purchase the “Apprentice License”"
+        },
+        {
+          "text": "Anyone who held a hunting license issued before July 1, 1977 can certify that instead of showing a hunter safety certificate.",
+          "source": "https://dnr.maryland.gov/wildlife/Pages/Licenses/home.aspx",
+          "quote": "Certification that you held a hunting license issued prior to July 1, 1977, or"
+        },
+        {
+          "text": "Hunter education certificates from all other U.S. states are accepted.",
+          "source": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx",
+          "quote": "Maryland accepts hunter education certifications from all other U.S. States."
+        },
+        {
+          "text": "Active-duty or honorably discharged U.S. military stationed in or permanently resident in Maryland may get a waiver of the Field Day Workshop part of the hybrid hunter education course (the online part is still required).",
+          "source": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx",
+          "quote": "Active-duty or honorably discharged members of the U.S. military who are stationed in the State of Maryland or who are permanent Maryland residents."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://mdoutdoors.maryland.gov/login",
+        "source": "https://mdoutdoors.maryland.gov/login"
+      },
+      "checked": "2026-11-27"
+    },
+    "MN": {
+      "agency": "Minnesota Department of Natural Resources",
+      "licenseYear": {
+        "text": "Hunting and fishing licences are valid from March 1 through the end of February the following year.",
+        "source": "https://www.dnr.state.mn.us/licenses/hunting/index.html",
+        "quote": "Hunting and fishing licenses are valid from March 1 through February 28 of the following year."
+      },
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "A Minnesota fishing license is required from age 16; trout, salmon or sturgeon fishing costs extra, and all nonresidents need a license regardless of age.",
+        "source": "https://www.dnr.state.mn.us/fishing/index.html",
+        "quote": "You need to buy a Minnesota fishing license if you're 16 or older."
+      },
+      "hunterEd": {
+        "summary": "Anyone born after December 31, 1979 and over 12 must complete a hunter education and firearm safety course (or a similar course from another state) to buy a firearms hunting license; the certificate is valid at age 12, and an apprentice hunter validation is offered.",
+        "source": "https://www.dnr.state.mn.us/safety/index.html",
+        "quote": "anyone born after December 31, 1979 and is over 12 years old, must complete a hunter education and firearm safety course"
+      },
+      "exemptions": [
+        {
+          "text": "In most cases, Minnesotans don't need a fishing license when fishing in a state park.",
+          "source": "https://www.dnr.state.mn.us/fishing/index.html",
+          "quote": "In most cases, Minnesotans don't need a license if they're fishing in a state park"
+        },
+        {
+          "text": "Anglers under 16 do not need a license (a license is required from 16).",
+          "source": "https://www.dnr.state.mn.us/fishing/index.html",
+          "quote": "You need to buy a Minnesota fishing license if you're 16 or older."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://licenses.dnr.state.mn.us/",
+        "source": "https://www.dnr.state.mn.us/licenses/online-sales.html"
+      },
+      "checked": "2026-11-27"
+    },
+    "MO": {
+      "agency": "Missouri Department of Conservation",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Hunters need the right permit unless exempt. Anyone 15 or younger may hunt without a permit except for deer and turkey, which always need a permit.",
+        "source": "https://mdc.mo.gov/permits/permit-exemptions",
+        "quote": "Anyone age 15 and younger (resident or nonresident) may fish and hunt (except deer and turkey) without permit."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anglers need a fishing permit unless exempt. Anyone 15 or younger, and Missouri residents 65 or older, may fish without one (trout permits or daily tags still apply where required).",
+        "source": "https://mdc.mo.gov/permits/permit-exemptions",
+        "quote": "Anyone age 15 and younger (resident or nonresident) may fish and hunt (except deer and turkey) without permit."
+      },
+      "hunterEd": {
+        "summary": "Hunter education is required for any hunter born on or after Jan. 1, 1967 who hunts in a firearms season or acts as an adult mentor, unless an exception applies (e.g. youth 15 or younger or Apprentice Hunter Authorization holders 16+ hunting with a permitted mentor 18+).",
+        "source": "https://mdc.mo.gov/hunting-trapping/hunter-education",
+        "quote": "Missouri's hunter education course is required for any hunter born on or after Jan. 1, 1967 ."
+      },
+      "exemptions": [
+        {
+          "text": "No fishing permit is needed to fish privately stocked waters, and customers of private licensed trout areas may fish for trout without a permit.",
+          "source": "https://mdc.mo.gov/permits/fishing-permits",
+          "quote": "a fishing permit is not required to fish privately stocked waters"
+        },
+        {
+          "text": "U.S. military members assigned as patients to a Warrior Transition Brigade/Unit or a military medical center may fish without a permit (a trout permit or daily tag is still needed where prescribed).",
+          "source": "https://mdc.mo.gov/permits/fishing-permits",
+          "quote": "you now may take fish, live bait, clams, mussels, turtles, and frogs without permit"
+        },
+        {
+          "text": "Landowners hunting on their own land with Resident Landowner permits do not need hunter education certification.",
+          "source": "https://mdc.mo.gov/hunting-trapping/hunter-education",
+          "quote": "You are the landowner hunting on land you own using Resident Landowner permits."
+        },
+        {
+          "text": "Youth younger than 16 do not need hunter education to hunt any game species until they are ready to hunt alone.",
+          "source": "https://mdc.mo.gov/hunting-trapping/hunter-education",
+          "quote": "Youths younger than 16 DO NOT need hunter education to hunt any game species in Missouri until they are ready to hunt alone."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "Free Fishing Days are the Saturday and Sunday after the first Monday in June; anyone may fish state waters without an MDC permit or daily tag.",
+        "source": "https://mdc.mo.gov/fishing/get-started-fishing/free-fishing-days",
+        "quote": "During the Saturday and Sunday following the first Monday in June, any person may fish state waters without an MDC fishing permit, trout permit, and prescribed area daily tag."
+      },
+      "buy": {
+        "url": "https://mdc-web.s3licensing.com/",
+        "source": "https://mdc.mo.gov/permits"
+      },
+      "checked": "2026-11-27"
+    },
+    "MS": {
+      "agency": "Mississippi Department of Wildlife, Fisheries, and Parks",
+      "licenseYear": {
+        "text": "Annual licenses (e.g. Resident All Game Hunting/Freshwater Fishing) are valid for one year from the license start date.",
+        "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+        "quote": "This license is valid for one year from license start date."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents aged 16 through 64 must have a hunting license, except when hunting on land titled in their own name; those 65 or older or otherwise exempt must carry documentation while hunting.",
+        "source": "https://www.mdwfp.com/licenses-permits/hunting-license-requirements",
+        "quote": "Each resident of the State of Mississippi ages sixteen (16) through sixty-four (64), must obtain a hunting license, except while hunting on lands titled in his name."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents aged 16 through 64 must buy a fishing license for public fresh or marine waters (not privately owned ponds and streams); a saltwater license is required south of U.S. Highway 90, and residents 65 or older must buy a lifetime recreational saltwater license.",
+        "source": "https://www.mdwfp.com/licenses-permits/fishing-license-requirements",
+        "quote": "Each resident of the State of Mississippi ages sixteen (16) through sixty-four (64), fishing in the fresh or marine waters of Mississippi"
+      },
+      "hunterEd": {
+        "summary": "Everyone born after January 1, 1972 must complete hunter education before buying a hunting license; hunters aged 12 to 15 need a certificate to hunt alone but may hunt without one under supervision of a licensed or exempt hunter at least 21.",
+        "source": "https://www.mdwfp.com/enforcement-education/hunter-education",
+        "quote": "All persons born after January 1, 1972 Must complete a hunter education course before purchasing a Mississippi hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Residents who are visually impaired, paraplegic, multiple amputees, totally disabled (Social Security) or totally service-connected disabled (Veterans Administration) do not have to buy a hunting or fishing license, but must carry proof.",
+          "source": "https://www.mdwfp.com/licenses-permits/hunting-license-requirements",
+          "quote": "adjudged totally disabled by the Social Security Administration or totally service connected disabled by the Veterans Administration are not required to purchase a HUNTING OR FISHING LICENSE."
+        },
+        {
+          "text": "Residents do not need a hunting license while hunting on land titled in their own name.",
+          "source": "https://www.mdwfp.com/licenses-permits/hunting-license-requirements",
+          "quote": "except while hunting on lands titled in his name"
+        },
+        {
+          "text": "The resident hunting license requirement covers ages 16 through 64; people 65 or older, like other exempt persons, must carry documentation while hunting.",
+          "source": "https://www.mdwfp.com/licenses-permits/hunting-license-requirements",
+          "quote": "Any person sixty-five (65) or older, or any person otherwise exempted from obtaining a hunting license, must have documentation with him/her at all times while hunting"
+        },
+        {
+          "text": "A one-time apprentice license lets a resident who has not completed hunter education hunt when accompanied by a licensed or exempt resident hunter at least 21.",
+          "source": "https://www.mdwfp.com/licenses-permits/hunting-and-fishing-license-prices",
+          "quote": "An apprentice license may be issued only one time to a resident who has not completed hunter's education."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://licensing.outdoors.ms/",
+        "source": "https://licensing.outdoors.ms/"
+      },
+      "checked": "2026-11-27"
+    },
+    "MT": {
+      "agency": "Montana Fish, Wildlife and Parks",
+      "licenseYear": {
+        "text": "March 1 through the end of February of the following year (stated for the full-season fishing license; regulations valid March 1, 2026 to February 28, 2027).",
+        "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+        "quote": "The Full Season Fishing license enables you to fish from March 1 through the end of February of the following year."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "To hunt you need a Conservation licence, the annual base hunting licence, and the licence or tag for the species you hunt.",
+        "source": "https://fwp.mt.gov/buyandapply/hunting-licenses/base-requirements",
+        "quote": "Required to hunt in Montana 1. Conservation license Montana's Conservation License is a prerequisite for all resident and nonresident licenses."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 12,
+        "summary": "A fishing license is required for anyone 12 or older; most anglers need a Conservation license plus a base fishing license, and every angler also needs the Aquatic Invasive Species Prevention Pass.",
+        "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+        "quote": "A valid fishing license is required for all types of fishing on state waters for anyone 12 or older."
+      },
+      "hunterEd": {
+        "summary": "Anyone born after January 1, 1985 must show proof of hunter education to buy or apply for a hunting licence. Apprentice hunters 10 and older may hunt up to two years with a mentor instead.",
+        "source": "https://fwp.mt.gov/buyandapply/hunting-licenses/base-requirements",
+        "quote": "To purchase or apply for a Montana hunting license, any person born after January 1, 1985, must provide proof of having successfully completed a hunter education course"
+      },
+      "exemptions": [
+        {
+          "text": "Anglers 11 or younger need no fishing license, Conservation license or AIS Prevention Pass, but must follow all limits and regulations.",
+          "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+          "quote": "Anyone 11 years old or younger is not required to have a fishing license, including a Conservation or AIS Prevention Pass."
+        },
+        {
+          "text": "Residents awarded a Purple Heart may fish and hunt upland game birds with only a Conservation License (FWP offices only, proof required).",
+          "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+          "quote": "Residents who have been awarded a Purple Heart, regardless of age, may fish and hunt upland game birds with a Conservation License issued by FWP."
+        },
+        {
+          "text": "Legion of Valor members may fish with only a Conservation License (FWP offices only).",
+          "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+          "quote": "A Conservation License allows both residents and nonresidents, regardless of age, to fish."
+        },
+        {
+          "text": "Free fishing permits are available on-site for patients at VA hospitals and residents of state institutions (except the state penitentiary).",
+          "source": "https://fwp.mt.gov/buyandapply/fishinglicenses",
+          "quote": "Permits are available for patients residing at VA Hospitals and residents of State institutions, except the State penitentiary."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://ols.fwp.mt.gov/",
+        "source": "https://fwp.mt.gov/buyandapply/conservation-license"
+      },
+      "checked": "2026-11-27"
+    },
+    "NC": {
+      "agency": "North Carolina Wildlife Resources Commission",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Youth under 16 are exempt from the hunting license if they follow the youth rules (accompanied by a licensed adult unless they hold a hunter safety Certificate of Competency); license-exempt youth still need a free License-Exempt Big Game Harvest Report Card for deer, bear or turkey.",
+        "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+        "quote": "Youth under age 16 are exempt from the requirement of a hunting license provided they comply with the following:"
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Youth under 16 need no fishing or trout privilege license; for coastal or joint waters, anyone 16 or older needs a NC Coastal Recreational Fishing License.",
+        "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+        "quote": "Youth under age 16 are exempt from the requirements of any fishing license and trout privilege license."
+      },
+      "hunterEd": null,
+      "exemptions": [
+        {
+          "text": "Youth under 16 are exempt from hunting, fishing, trout privilege and trapping licenses (hunting subject to youth conditions).",
+          "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+          "quote": "Youth under age 16 are exempt from the requirement of a trapping license."
+        },
+        {
+          "text": "Landowners, their spouses and dependents under 18 are referred to as exempt from the hunting license requirement (they can get a free Bear Management E-Stamp from NCWRC).",
+          "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+          "quote": "Landowners, their spouses, and their dependents under 18 exempt from the hunting license requirement may also obtain the e-stamp at no charge"
+        },
+        {
+          "text": "Holders of a NCWRC Lifetime Sportsman or Lifetime Comprehensive fishing license bought before January 1, 2006 need no Coastal Recreational Fishing License.",
+          "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+          "quote": "All license holders who purchased a NCWRC Lifetime Sportsman or Lifetime Comprehensive fishing license prior to January 1, 2006, are exempted from purchasing the CRFL."
+        },
+        {
+          "text": "People exempt by law from the hunting license do not need HIP certification.",
+          "source": "https://www.ncwildlife.gov/hunting/license-types-and-fees",
+          "quote": "Persons exempt by law from the hunting license requirement are not required to obtain the HIP certification."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://license.gooutdoorsnorthcarolina.com/Licensing/CustomerLookup.aspx",
+        "source": "https://www.ncwildlife.gov/"
+      },
+      "checked": "2026-11-27"
+    },
+    "ND": {
+      "agency": "North Dakota Game and Fish Department",
+      "licenseYear": {
+        "text": "April 1 through March 31 of the following year.",
+        "source": "https://gf.nd.gov/fishing/licensing",
+        "quote": "Licenses are valid for one year starting April 1 and ending March 31 of the following year."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "Hunters and trappers must buy licenses; there is no minimum hunting age for small game, waterfowl or furbearers, but anyone under 15 afield with firearms must be licensed and directly supervised by a parent, guardian or authorized adult.",
+        "source": "https://gf.nd.gov/hunting/licensing",
+        "quote": "Hunters and trappers are required to purchase licenses."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Residents and nonresidents 16 and older need fishing licenses; residents under 16 may fish without one.",
+        "source": "https://gf.nd.gov/fishing/licensing",
+        "quote": "Residents and nonresidents age 16 and older need fishing licenses."
+      },
+      "hunterEd": {
+        "summary": "Hunters born after December 31, 1961 must pass a certified hunter education course to buy a hunting license; exceptions are people hunting only land they own or operate, youth under 12, and an apprentice validation (age 12+) for small game and deer for one license year.",
+        "source": "https://gf.nd.gov/hunting/licensing",
+        "quote": "Hunters born after December 31, 1961 must have passed a certified state or provincial hunter education course in order to purchase a North Dakota hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "Residents (and family living with them) may hunt small game, trap or use cable devices in season without a license on land they own or lease.",
+          "source": "https://gf.nd.gov/hunting/licensing",
+          "quote": "may hunt small game, trap or use cable devices during the open season without a license upon land owned or leased by him or her"
+        },
+        {
+          "text": "Residents on leave from active U.S. military duty may hunt small game or trap without a license.",
+          "source": "https://gf.nd.gov/hunting/licensing",
+          "quote": "A resident who is on leave and on active duty with the United States military may hunt small game or trap during the season without a license."
+        },
+        {
+          "text": "Residents need no license to take unprotected species (prairie dogs, rabbits, skunks, ground squirrels).",
+          "source": "https://gf.nd.gov/hunting/licensing",
+          "quote": "Residents do not need a license to take unprotected species of wildlife (prairie dogs, rabbits, skunks, ground squirrels)."
+        },
+        {
+          "text": "Residents under 16 may take and possess a limit of fish without a fishing license.",
+          "source": "https://gf.nd.gov/fishing/licensing",
+          "quote": "Residents under age 16 may take and possess a limit of fish without a fishing license."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://gf.nd.gov/buy-apply",
+        "source": "https://gf.nd.gov/buy-apply"
+      },
+      "checked": "2026-11-27"
+    },
+    "NM": {
+      "agency": "New Mexico Department of Wildlife",
+      "licenseYear": {
+        "text": "April 1 through March 31 of the following year.",
+        "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+        "quote": "Licenses are valid April 1 through March 31 of the following year."
+      },
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 12,
+        "summary": "Anglers 12 and older need a New Mexico Fishing License or Game-hunting & Fishing License; anglers 11 and younger need none. Adults also need a Habitat Management & Access Validation, and a Habitat Stamp on USFS/BLM land.",
+        "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+        "quote": "While fishing in New Mexico, anglers 12 years and older must possess a valid New Mexico Fishing License or Game-hunting & Fishing License."
+      },
+      "hunterEd": {
+        "summary": "Before buying a game-hunting license, hunters 17 and younger must have a hunter education number (NM or another state) or a New Mexico mentor-youth number; the mentor-youth number only covers deer, pronghorn, turkey, javelina and small game.",
+        "source": "https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/exceptions-license-information/",
+        "quote": "all hunters 17 years of age and younger must obtain a hunter education number issued by New Mexico or another state or possess a New Mexico mentor-youth number"
+      },
+      "exemptions": [
+        {
+          "text": "Anglers 11 or younger (resident or nonresident) need no fishing license.",
+          "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+          "quote": "Licenses not required for resident and nonresident anglers 11 years of age or younger."
+        },
+        {
+          "text": "Residents 70 and older can get a free fishing license (not available to nonresidents).",
+          "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+          "quote": "Free Licenses for New Mexico residents 70 years and older are available online, by phone and at license vendors and all NMDOW offices."
+        },
+        {
+          "text": "No New Mexico fishing license is needed on tribal reservations or private Class-A lakes.",
+          "source": "https://wildlife.dgf.nm.gov/fishing/licenses-permits/",
+          "quote": "A New Mexico Fishing License is not required on tribal reservations and private Class-A lakes."
+        },
+        {
+          "text": "Residents who are 100% disabled from military service can get a free lifetime game-hunting and fishing license (Disabled Veteran card).",
+          "source": "https://wildlife.dgf.nm.gov/hunting/licenses-and-permits/exceptions-license-information/",
+          "quote": "New Mexico residents who are 100% disabled as a result of having served in the armed services are eligible for a free lifetime game-hunting"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": null,
+      "checked": "2026-11-27"
+    },
+    "NV": {
+      "agency": "Nevada Department of Wildlife",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 12,
+        "summary": "Anyone 12 or older must carry a fishing license; anyone assisting an angler must also have a license regardless of age.",
+        "source": "https://www.ndow.org/apply-buy/fishing/",
+        "quote": "anyone 12 years of age or older is required to have a fishing license in their possession while in the field."
+      },
+      "hunterEd": {
+        "summary": "Hunter education is required before a hunting license can be issued unless the hunter was born before 1960.",
+        "source": "https://www.ndow.org/get-outside/",
+        "quote": "Hunter education is required before a hunting license can be issued unless you were born prior to 1960."
+      },
+      "exemptions": [
+        {
+          "text": "Some species (coyote, black-tailed jackrabbit, badger, weasel, skunks, raccoon, ring-tailed cat) may be hunted year-round without a hunting license; trapping them needs a trapping license.",
+          "source": "https://www.ndow.org/rules-regulations/",
+          "quote": "Some species can be hunted year-round in Nevada without a hunting license, but a trapping license is required to trap them."
+        },
+        {
+          "text": "Nevada residents under 12 do not need the (free) HIP validation number for migratory game birds.",
+          "source": "https://www.ndow.org/apply-buy/apply-buy-hunting/",
+          "quote": "Any person, except Nevada residents under age 12, who plans to hunt any kind of migratory game bird"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://www.ndowlicensing.com",
+        "source": "https://www.ndow.org/apply-buy/apply-buy-hunting/"
+      },
+      "checked": "2026-11-27"
+    },
+    "NY": {
+      "agency": "New York State Department of Environmental Conservation",
+      "licenseYear": {
+        "text": "Hunting and trapping licenses: September 1 - August 31 each year; new annual licenses go on sale in August.",
+        "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/decals",
+        "quote": "Hunting and Trapping licenses are valid from September 1 - August 31 annually."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 12,
+        "summary": "Anyone 12 and older hunting with a firearm or bow needs a hunting licence; children under 12 cannot hunt.",
+        "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/hunting-license",
+        "quote": "12 years and older and using a firearm or bow to hunt or take wild game. Persons under age 12 cannot hunt."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anglers 16 and older need a fishing licence for freshwater fish; saltwater and migratory sea fish need a marine fishing registration instead.",
+        "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+        "quote": "You need a fishing license if you are 16 years and older and fishing for:"
+      },
+      "hunterEd": null,
+      "exemptions": [
+        {
+          "text": "Recreational shellfish diggers need no DEC permit but must follow daily harvest limits.",
+          "source": "https://dec.ny.gov/things-to-do/shellfishing",
+          "quote": "Recreational shellfish diggers are not required to hold a permit from DEC but are subject to the daily harvesting limits for shellfish."
+        },
+        {
+          "text": "Resident farmers, their lessees and immediate family need no fishing licence on farm land they occupy and cultivate.",
+          "source": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/fishing-license",
+          "quote": "A resident landowner primarily engaged in farming (including lessees and members of their immediate families) when fishing on farm lands they are occupying and cultivating."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://decals.east.licensing.app/",
+        "source": "https://dec.ny.gov/"
+      },
+      "checked": "2026-11-27"
+    },
+    "OK": {
+      "agency": "Oklahoma Department of Wildlife Conservation",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": 18,
+        "summary": "Hunters 18 and older need a hunting licence. Youth 17 and under are exempt for most small game, but need a Youth Annual Super Hunting License for deer, elk, antelope, bear, turkey, waterfowl or trapping.",
+        "source": "https://www.wildlifedepartment.com/licensing/regs/license-exemptions",
+        "quote": "Hunting license (some seasons require a Youth Annual Super Hunting License, please check License Requirements )"
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 18,
+        "summary": "Anyone 18 or older needs an Oklahoma fishing licence and must carry it (or proof of exemption) with ID while fishing; electronic licences are allowed.",
+        "source": "https://www.wildlifedepartment.com/licensing/regs/license-requirements",
+        "quote": "An Oklahoma fishing license is required of all persons 18 or older who take, attempt to take or possess fish or other aquatic dwelling organisms by any method in Oklahoma."
+      },
+      "hunterEd": null,
+      "exemptions": [
+        {
+          "text": "Youth under 18 hunting waterfowl need the youth super hunting license and HIP but are exempt from the Oklahoma Waterfowl license.",
+          "source": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+          "quote": "They are exempt from the Oklahoma Waterfowl license only."
+        },
+        {
+          "text": "Youth under 18 hunting migratory birds other than waterfowl are exempt from HIP.",
+          "source": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+          "quote": "Youth under 18 not hunting waterfowl but hunting other migratory birds are exempt from the Harvest Information Permit (HIP)."
+        },
+        {
+          "text": "Lifetime fishing license holders need no annual fishing license (Lake Texoma Texas side, land access and paddlefish permits may still apply).",
+          "source": "https://www.wildlifedepartment.com/licensing/lifetime-license",
+          "quote": "Lifetime fishing license holders are exempt from purchasing an annual fishing license."
+        },
+        {
+          "text": "Lifetime hunting license holders need no annual hunting license, waterfowl stamp, conservation passport, fur or trapping license, or big game/turkey licenses.",
+          "source": "https://www.wildlifedepartment.com/licensing/lifetime-license",
+          "quote": "Lifetime hunting license holders are exempt from purchasing an annual hunting license; Oklahoma waterfowl stamp; Wildlife Conservation Passport; Fur License; Annual Trapping License;"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://gooutdoorsoklahoma.com",
+        "source": "https://www.wildlifedepartment.com/licensing/new-licensing-system-faq"
+      },
+      "checked": "2026-11-27"
+    },
+    "PA": {
+      "agency": "Pennsylvania Game Commission",
+      "licenseYear": {
+        "text": "July 1 - June 30 (2026-27 licenses valid July 1, 2026 through June 30, 2027).",
+        "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits",
+        "quote": "Licenses are valid July 1, 2026, through June 30, 2027."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "A license is needed to hunt unless hunting through the Mentored Hunting permit program; mentored hunters who have been in the program three years before turning 12 must then obtain a license.",
+        "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/licensing-faqs",
+        "quote": "Individuals who have participated in the program for at least three years before turning 12 are unable to continue as a mentored hunter and must obtain a license."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "Anglers 16 and older need a Pennsylvania fishing licence (from the Fish and Boat Commission); trout and Lake Erie waters also need a Trout or Lake Erie permit.",
+        "source": "https://www.pa.gov/agencies/fishandboat/fishing/buy-fishing-license-permit",
+        "quote": "A valid Pennsylvania fishing license is required of persons age 16 and over."
+      },
+      "hunterEd": {
+        "summary": "Mentored hunters 12 or older may stay in the mentored program for up to three licence years; after that they must pass a Hunter-Trapper Education class to get a licence.",
+        "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/licensing-faqs",
+        "quote": "After that period, they must take and pass a Hunter-Trapper Education class in order to obtain a license."
+      },
+      "exemptions": [
+        {
+          "text": "The Mentored Hunting Program lets unlicensed hunters of any age hunt on a mentored permit without first taking Hunter Education.",
+          "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits",
+          "quote": "The Mentored Hunting Program has expanded to offer opportunities to unlicensed hunters of all ages."
+        },
+        {
+          "text": "Resident war/armed-conflict veterans whose service-incurred disability is loss (or loss of use) of a limb, or total disability, qualify for a hunting/furtaker license fee exemption.",
+          "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/permits-for-hunters-with-disabilities",
+          "quote": "Disability must consist of the loss of one or more limbs, or the loss of the use of one or more limbs, or medically certified as totally disabled."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://www.huntfish.pa.gov/",
+        "source": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits"
+      },
+      "checked": "2026-11-27"
+    },
+    "SC": {
+      "agency": "South Carolina Department of Natural Resources",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": 16,
+        "summary": "A hunting licence is required from age 16; youth under 16 need no licence but must still have any required tags, and deer, bear and turkey also need a big game permit and tags.",
+        "source": "https://www.dnr.sc.gov/licenses/huntinglicense.html",
+        "quote": "Youth under 16 years of age are not required to have a license however, all hunting and fishing tags are required."
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "A fishing licence is required from age 16 (youth under 16 are exempt, but tags are still required).",
+        "source": "https://www.dnr.sc.gov/licenses/huntinglicense.html",
+        "quote": "Youth under 16 years of age are not required to have a license however, all hunting and fishing tags are required."
+      },
+      "hunterEd": {
+        "summary": "Everyone born after June 30, 1979 must complete a hunter education course before a hunting licence can be obtained; other states' and Canadian certifications are accepted. No apprentice/deferral option is stated.",
+        "source": "https://www.dnr.sc.gov/education/hunted.html",
+        "quote": "All residents and nonresidents born after June 30, 1979, must complete a hunter education course before a hunting license can be obtained."
+      },
+      "exemptions": [
+        {
+          "text": "Youth under 16 do not need a hunting or fishing licence, but all tags are still required (a licence is required for commercial activity or nongame fish devices).",
+          "source": "https://www.dnr.sc.gov/licenses/huntinglicense.html",
+          "quote": "Youth under 16 years of age are not required to have a license however, all hunting and fishing tags are required."
+        },
+        {
+          "text": "South Carolina residents receiving disability benefits may be eligible for a free hunting and fishing licence.",
+          "source": "https://www.dnr.sc.gov/purchase.html",
+          "quote": "If you are a resident of South Carolina receiving disability benefits, you may be eligible for a free hunting and fishing license."
+        },
+        {
+          "text": "Residents 64 and older can buy a lifetime licence at a discounted rate (a discount, not an exemption).",
+          "source": "https://www.dnr.sc.gov/licenses/huntinglicense.html",
+          "quote": "For SC residents age 64 and older we offer a lifetime license at a discounted rate."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://license.gooutdoorssouthcarolina.com/Licensing/CustomerLookup.aspx",
+        "source": "https://www.dnr.sc.gov/purchase.html"
+      },
+      "checked": "2026-11-27"
+    },
+    "SD": {
+      "agency": "South Dakota Game, Fish and Parks",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "HuntSAFE certification is required for hunters aged 12 through 15 (under-16s taking the online course must also attend an in-person Field Day); the mentored hunter program is the stated alternative for under-16s.",
+        "source": "https://gfp.sd.gov/hunter-education/",
+        "quote": "The HuntSAFE certification is required for persons age 12 through 15"
+      },
+      "exemptions": [
+        {
+          "text": "Resident landowners and their immediate family may hunt small game, furbearers, predators/varmints and waterfowl on their own land without a state hunting licence (a Federal Waterfowl Stamp is still needed for ducks and geese).",
+          "source": "https://gfp.sd.gov/resident-license/",
+          "quote": "Landowners are exempt from state licensing requirements for waterfowl hunting on their property but must purchase a Federal Waterfowl Stamp"
+        },
+        {
+          "text": "Residents on active military duty stationed outside South Dakota may fish and hunt small game without a licence or fee (migratory bird certificate and federal stamp still required).",
+          "source": "https://gfp.sd.gov/resident-license/",
+          "quote": "on active duty in the armed forces of the United States and who is stationed at a location outside the state may fish and hunt small game without payment"
+        },
+        {
+          "text": "Resident youth under 18 need no Predator/Varmint or Furbearer licence.",
+          "source": "https://gfp.sd.gov/resident-license/",
+          "quote": "No license is required for resident youth under age 18."
+        },
+        {
+          "text": "Residents with qualifying disabilities (and qualifying disabled veterans) can get a four-year Disability Licence equivalent to the fishing and small game licences.",
+          "source": "https://gfp.sd.gov/resident-license/",
+          "quote": "Disability License that is equivalent to the Fishing License and Small Game License and is valid for four years"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://gfp.sd.gov/hunt-fish-license/",
+        "source": "https://gfp.sd.gov/hunt-fish-license/"
+      },
+      "checked": "2026-11-27"
+    },
+    "TN": {
+      "agency": "Tennessee Wildlife Resources Agency",
+      "licenseYear": {
+        "text": "Annual licences and permits are valid 365 days from the date of purchase unless otherwise noted (e.g. Migratory Bird/HIP permit expires June 30).",
+        "source": "https://www.tn.gov/twra/license-sales.html",
+        "quote": "Annual licenses and permits are valid 365 days from the date of purchase unless otherwise noted."
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 13,
+        "summary": "A licence is required to hunt or fish; no licence is required for ages 12 and under (some permits may still apply).",
+        "source": "https://www.tn.gov/twra/license-sales.html",
+        "quote": "No license is required for ages 12 and under"
+      },
+      "fishing": {
+        "required": true,
+        "minAge": 13,
+        "summary": "A fishing licence is required from age 13; anglers aged 13 to 15 need a Junior Fish/Hunt licence and adults 16-64 an annual licence such as the Hunt/Fish combination.",
+        "source": "https://www.tn.gov/twra/license-sales.html",
+        "quote": "Anglers under the age of 16 do not need a lake permit, but anglers ages 13 to 15 are required to have a Junior Fish/Hunt license."
+      },
+      "hunterEd": {
+        "summary": "Hunters born on or after January 1, 1969 must carry proof of hunter education (under-10s exempt if accompanied by an adult 21+); an apprentice licence (age 10+) defers the requirement for one year, up to three consecutive years.",
+        "source": "https://www.tn.gov/twra/license-sales.html",
+        "quote": "All hunters, resident or nonresident, born on or after January 1, 1969, must possess proof that they have successfully completed a Hunter Education course."
+      },
+      "exemptions": [
+        {
+          "text": "Resident farmland owners, their spouses, children and children's spouses fishing or hunting on their own farmland are licence-exempt (Farmland Owner License Exemption form).",
+          "source": "https://www.tn.gov/twra/license-sales.html",
+          "quote": "Landowners, their spouses, children, and children's spouses who fish or hunt on their own farmland"
+        },
+        {
+          "text": "Residents born before March 1, 1926 are exempt (must carry proof of age and residency).",
+          "source": "https://www.tn.gov/twra/license-sales.html",
+          "quote": "A resident who was born before March 1, 1926."
+        },
+        {
+          "text": "Members of the Tennessee Army and Air National Guard can receive a no-cost Sportsman Licence.",
+          "source": "https://www.tn.gov/twra/license-sales.html",
+          "quote": "Members of the Tennessee Army and Air National Guard can receive a no-cost Sportsman License."
+        },
+        {
+          "text": "Residents or nonresidents under 13 need no licence.",
+          "source": "https://www.tn.gov/twra/license-sales.html",
+          "quote": "Residents or nonresidents under 13 years of age."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "Free Fishing Day is June 12, 2027; during Free Fishing Week (June 12-18, 2027) children 15 and younger can fish for free.",
+        "source": "https://www.tn.gov/twra/license-sales.html",
+        "quote": "All children, ages 15 and younger, can fish for free between June 12-18, 2027."
+      },
+      "buy": {
+        "url": "https://gooutdoorstennessee.com/",
+        "source": "https://gooutdoorstennessee.com/"
+      },
+      "checked": "2026-11-27"
+    },
+    "TX": {
+      "agency": "Texas Parks and Wildlife Department",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Hunters born before September 2, 1971 are exempt from hunter education; hunters 17 or older may buy a one-time $10 deferral (valid to the end of that licence year) if accompanied by a certified or exempt hunter; minimum certification age is 9.",
+        "source": "https://tpwd.texas.gov/education/hunter-education",
+        "quote": "is exempt from the requirement (born before September 2, 1971)"
+      },
+      "exemptions": [],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://tpwd.texas.gov/business/licenses/online_sales/",
+        "source": "https://tpwd.texas.gov/business/licenses/online_sales/"
+      },
+      "checked": "2026-11-27"
+    },
+    "UT": {
+      "agency": "Utah Division of Wildlife Resources",
+      "licenseYear": {
+        "text": "Licences are valid for 365 days from the purchase date; multiyear licences last longer.",
+        "source": "https://wildlife.utah.gov/fees",
+        "quote": "Licenses are valid for 365 days from the date of purchase, unless you buy a multiyear license, which will be valid for longer."
+      },
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 12,
+        "summary": "Anyone 12 or older needs a fishing licence; under-12s fish free.",
+        "source": "https://wildlife.utah.gov/fishing",
+        "quote": "In Utah, everyone under the age of 12 can fish for free! If you're 12 or older, a license is required"
+      },
+      "hunterEd": {
+        "summary": "A basic hunter education course is required to obtain a hunting licence if born after December 31, 1965 (online course plus field day, or in-person course).",
+        "source": "https://wildlife.utah.gov/huntereducation",
+        "quote": "Completion of a basic hunter education course is required to obtain a hunting license in Utah if you were born after Dec. 31, 1965."
+      },
+      "exemptions": [
+        {
+          "text": "Children under 12 can fish without a licence.",
+          "source": "https://wildlife.utah.gov/fishing",
+          "quote": "In Utah, everyone under the age of 12 can fish for free!"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://wildlife.utah.gov/licenses",
+        "source": "https://wildlife.utah.gov/licenses"
+      },
+      "checked": "2026-11-27"
+    },
+    "VA": {
+      "agency": "Virginia Department of Wildlife Resources",
+      "licenseYear": {
+        "text": "Licences are valid one year from purchase, except bear and deer/turkey licences and the state waterfowl stamp (July 1-June 30), the apprentice licence (2 years) and lifetime licences.",
+        "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "quote": "Resident and nonresident licenses are valid for one year from the date of purchase except the bear license, deer/turkey license, and the Virginia Migratory Waterfowl Conservation Stamp"
+      },
+      "hunting": {
+        "required": true,
+        "minAge": 12,
+        "summary": "A hunting licence is required unless exempt; resident hunters under 12 need neither a licence nor hunter education but must be accompanied and supervised by a licensed adult.",
+        "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "quote": "Resident hunters under the age of 12 are not required to have a hunting license or hunter education."
+      },
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Hunter safety must be met before buying a hunting licence (residents under 12 exempt); first-time hunters may instead buy a one-time two-year apprentice licence, hunt under direct adult supervision, and take the course within two years. No birth-date cutoff is stated.",
+        "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "quote": "Apprentice license holders have two years to take an approved Hunter Safety course."
+      },
+      "exemptions": [
+        {
+          "text": "Landowners (resident or nonresident) and their spouses, children, grandchildren and parents need no licence to hunt, trap or fish (inland waters) on their own land.",
+          "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+          "quote": "do not need a license to hunt, trap or fish (on inland waters) within the boundaries of their own lands."
+        },
+        {
+          "text": "Residents 65 and over need no licence to hunt or trap on private property in their county or city of residence.",
+          "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+          "quote": "Residents, 65 years of age and over, do not need a license to hunt or trap on private property in their county or city of residence."
+        },
+        {
+          "text": "Tenants, renters or lessees on land they live on need no licence but must have the landowner's written permission.",
+          "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+          "quote": "Tenants, renters, or lessees on lands they reside on, are not required to have a license, but must have the written permission of the landowner."
+        },
+        {
+          "text": "Members of Virginia-recognized tribes living in Virginia need no hunting or trapping licence (must carry tribal identification).",
+          "source": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+          "quote": "member of the Virginia-recognized tribes who resides in the Commonwealth is not required to have a hunting or trapping license"
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://dwr.virginia.gov/licenses/",
+        "source": "https://dwr.virginia.gov/licenses/"
+      },
+      "checked": "2026-11-27"
+    },
+    "VT": {
+      "agency": "Vermont Fish and Wildlife Department",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "A hunter education course must be completed before buying a first hunting licence (online-only classes are for Vermont residents 18+); no birth-date cutoff is stated.",
+        "source": "https://vtfishandwildlife.com/hunt/hunter-education",
+        "quote": "Looking to purchase your first hunting, archery or trapping license? Step one is successfully completing the corresponding course."
+      },
+      "exemptions": [
+        {
+          "text": "First-time hunters without hunter education can buy a $10 mentored hunting licence and hunt beside a licensed adult 21 or older, for up to two years.",
+          "source": "https://vtfishandwildlife.com/licenses-and-lotteries/license-center/other-licenses/mentored-hunting-license",
+          "quote": "A mentored hunting license is available to a resident or nonresident who: Has never successfully completed a hunter safety course."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://www.vtfwdsales.com/online/cid_entry.php",
+        "source": "https://vtfishandwildlife.com/"
+      },
+      "checked": "2026-11-27"
+    },
+    "WA": {
+      "agency": "Washington Department of Fish and Wildlife",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Hunters born after Jan. 1, 1972 must show proof of hunter education before buying their first Washington hunting licence.",
+        "source": "https://wdfw.wa.gov/hunting/requirements/education",
+        "quote": "All hunters born after Jan. 1, 1972 must show proof of hunter education course completion before purchasing their first Washington hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "New hunters 10 and older can get a one-time, one-year deferral of hunter education if they hunt with a licensed hunter 18 or older.",
+          "source": "https://wdfw.wa.gov/hunting/requirements/education/deferral-program",
+          "quote": "allows a one-year, once-in-a-lifetime deferral of hunter education training for individuals new to hunting who are accompanied by an experienced hunter."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://fishhunt.dfw.wa.gov/",
+        "source": "https://wdfw.wa.gov/hunting/requirements/important-dates"
+      },
+      "checked": "2026-11-27"
+    },
+    "WI": {
+      "agency": "Wisconsin Department of Natural Resources",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": {
+        "required": true,
+        "minAge": 16,
+        "summary": "A fishing licence is required from age 16; kids 15 and under and anglers born before 1927 fish without a licence.",
+        "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+        "quote": "In Wisconsin, kids 15 and under fish without a license every day and anglers born before 1927."
+      },
+      "hunterEd": {
+        "summary": "Anyone born on or after Jan. 1, 1973 needs a hunter education certificate to buy a hunting licence, unless hunting under the mentorship program or with proof of military basic training.",
+        "source": "https://dnr.wisconsin.gov/Education/OutdoorSkills/safetyEducation",
+        "quote": "Anyone born on or after Jan. 1, 1973, must complete a hunter education course and have a hunter education safety certificate on file to purchase any hunting license in Wisconsin."
+      },
+      "exemptions": [
+        {
+          "text": "Kids 15 and under and anglers born before 1927 fish without a licence.",
+          "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+          "quote": "In Wisconsin, kids 15 and under fish without a license every day and anglers born before 1927."
+        },
+        {
+          "text": "Resident armed forces members in active service on furlough or leave get a free fishing and small game licence.",
+          "source": "https://dnr.wisconsin.gov/topic/Fishing/outreach/FishingLicenses",
+          "quote": "Fishing & Small Game, Armed Forces - resident in active service on furlough or leave 0.00"
+        },
+        {
+          "text": "Anyone can get a mentored-only hunting licence and hunt without hunter education, staying within arm's reach of a licensed mentor.",
+          "source": "https://dnr.wisconsin.gov/Education/OutdoorSkills/mentor",
+          "quote": "Anyone can now obtain a mentored-only hunting license and hunt without first completing a hunter education course."
+        }
+      ],
+      "freeFishingDays": {
+        "text": "Free Fishing Weekend: Jan. 16-17, 2027.",
+        "source": "https://dnr.wisconsin.gov/topic/Fishing",
+        "quote": "Free Fishing Weekend - Jan. 16-17, 2027"
+      },
+      "buy": {
+        "url": "https://dnr.wisconsin.gov/permits",
+        "source": "https://dnr.wisconsin.gov/permits"
+      },
+      "checked": "2026-11-27"
+    },
+    "WV": {
+      "agency": "West Virginia Division of Natural Resources",
+      "licenseYear": null,
+      "hunting": null,
+      "fishing": null,
+      "hunterEd": {
+        "summary": "All hunters born on or after January 1, 1975 must complete a certified hunter education course before buying a base hunting licence; under-10s do not get permanent certification.",
+        "source": "https://wvdnr.gov/programs-publications/hunter-education/",
+        "quote": "All hunters born on or after Jan. 1, 1975 must complete a certified Hunter Education Course before they can purchase a base hunting license."
+      },
+      "exemptions": [
+        {
+          "text": "West Virginia resident children may hunt on their resident parents’ property, and parents on their children’s property, without a licence.",
+          "source": "https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/",
+          "quote": "WV resident children may hunt on their resident parents’ property without a license."
+        },
+        {
+          "text": "Residents on military leave or furlough may hunt without a licence by carrying leave papers, but must buy the extra resident stamps.",
+          "source": "https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/",
+          "quote": "Active military leave or furlough papers must be carried in lieu of a hunting license."
+        },
+        {
+          "text": "Residents reaching 65 on or after Jan. 1, 2012 must hold the Class XS lifetime senior licence, except landowners and lifetime licence holders.",
+          "source": "https://wvdnr.gov/hunting/hunting-regulations/",
+          "quote": "with the exception of landowners and lifetime license holders."
+        },
+        {
+          "text": "First-time hunters and anglers can buy an apprentice licence and go out with a licensed hunter without first taking hunter education.",
+          "source": "https://wvdnr.gov/license-guide/",
+          "quote": "This unique license allows first-time hunters and anglers to join a licensed hunter for their first outing without completing a hunter education course."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://wvdnr.gov/buy-a-license/",
+        "source": "https://wvdnr.gov/buy-a-license/"
+      },
+      "checked": "2026-11-27"
+    },
+    "WY": {
+      "agency": "Wyoming Game and Fish Department",
+      "licenseYear": null,
+      "hunting": {
+        "required": true,
+        "minAge": null,
+        "summary": "Every hunter needs a valid licence for the species hunted, plus a conservation stamp. Children under 14 need no licence for game birds.",
+        "source": "https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt",
+        "quote": "All persons must have a valid hunting license for the species they are hunting at all times while in the field."
+      },
+      "fishing": null,
+      "hunterEd": {
+        "summary": "Proof of hunter education is not needed to apply for a licence, but hunters must carry it in the field; no birth-date cutoff is stated.",
+        "source": "https://wgfd.wyo.gov/licenses-applications",
+        "quote": "Proof of hunter education is not required to submit an application. Hunters are required to carry proof of hunters education in the field while hunting."
+      },
+      "exemptions": [
+        {
+          "text": "Wyoming residents on active duty deployed to a combat zone and home on leave get complimentary general elk, general deer, game bird/small game and daily fishing licences.",
+          "source": "https://wgfd.wyo.gov/licenses-applications/licensing-veterans",
+          "quote": "Complimentary resident general elk, resident general deer, resident game bird/small game and resident daily fishing licenses shall be issued to any Wyoming resident serving on active duty"
+        },
+        {
+          "text": "Hunters under 14 need no licence to hunt game birds.",
+          "source": "https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt",
+          "quote": "Hunters under 14 years of age will not need a permit as they do not require a license to hunt game birds."
+        },
+        {
+          "text": "New hunters can hunt for one year without hunter education under a temporary exception, with a qualified mentor (big game from age 12).",
+          "source": "https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption",
+          "quote": "Anyone who plans to hunt in Wyoming may participate in the hunter education temporary exception."
+        }
+      ],
+      "freeFishingDays": null,
+      "buy": {
+        "url": "https://wgfd.wyo.gov/licenses-applications",
+        "source": "https://wgfd.wyo.gov/licenses-applications"
+      },
+      "checked": "2026-11-27"
+    }
+  }
 }

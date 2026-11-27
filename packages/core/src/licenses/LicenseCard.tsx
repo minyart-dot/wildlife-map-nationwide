@@ -83,7 +83,8 @@ export function LicenseCard({ st, stateName }: { st: string; stateName: string }
       <div className="wm-lic-actions">
         {data.buy && (
           <a className="wm-textbtn wm-lic-buy" href={data.buy.url} target="_blank" rel="noopener">
-            Buy a licence ({data.agency || agency?.agency})
+            Buy a licence online
+            <span className="wm-visually-hidden"> from {data.agency || agency?.agency} (opens in a new tab)</span>
           </a>
         )}
         {agency?.regulations && (
