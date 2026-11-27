@@ -1,0 +1,1380 @@
+URL: https://wgfd.wyo.gov/licenses-applications/license-fee-list
+
+License Fee List | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ License Fee List
+A list of license prices and fees. 
+ Home 
+ Licenses & Applications 
+ License Fee List 
+License Prices and Fees 
+ Licence Category 
+ ALL ANTELOPE APPLICATION FEE ARCHERY BIGHORN SHEEP BIRD/SMALL GAME BISON BLACK BEAR COMBAT COMMISSIONER DECAL DEER DISABLED DISABLED RESIDENT VETERAN DUPLICATES ELK FALCON FISH FUR DEALER FURBEARING GRAY WOLF INTERSTATE GAME TAGS LIFETIME MOOSE MOUNTAIN GOAT MOUNTAIN LION PERMIT PIONEER PREFERENCE POINTS STAMP TAXIDERMIST TURKEY 
+ Antelope 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ ANTELOPE 
+ NONRESIDENT ANTELOPE 
+ $326.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT ANTELOPE LANDOWNER 
+ $326.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT ANTELOPE SPECIAL 
+ $1,200.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT ANTELOPE YOUTH 
+ $110.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT ANTELOPE YOUTH LANDOWNER 
+ $110.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT DOE/FAWN ANTELOPE 
+ $34.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT DOE/FAWN ANTELOPE LANDOWNER 
+ $34.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT DOE/FAWN ANTELOPE YOUTH 
+ $19.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ NONRESIDENT DOE/FAWN ANTELOPE YOUTH LANDOWNER 
+ $19.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE 
+ $37.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE LANDOWNER 
+ $37.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE PIO HERITAGE LND 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE PIONEER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE PIONEER HERITAGE 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE PIONEER LANDOWNER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE YOUTH 
+ $15.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT ANTELOPE YOUTH LANDOWNER 
+ $15.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE LANDOWNER 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE PIO HERITAGE LANDOWNER 
+ $18.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE PIONEER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE PIONEER HERITAGE 
+ $18.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE PIONEER LANDOWNER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE YOUTH 
+ $14.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ANTELOPE 
+ RESIDENT DOE/FAWN ANTELOPE YOUTH LANDOWNER 
+ $14.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Application fee 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ APPLICATION FEE 
+ NONRESIDENT APPLICATION FEE 
+ $15.00 
+ APPLICATION FEE 
+ RESIDENT APPLICATION FEE 
+ $5.00 
+ Archery 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ ARCHERY 
+ NONRESIDENT ARCHERY 
+ $72.00 
+ ARCHERY 
+ NONRESIDENT ARCHERY YOUTH 
+ $12.00 
+ ARCHERY 
+ RESIDENT ARCHERY 
+ $16.00 
+ ARCHERY 
+ RESIDENT ARCHERY YOUTH 
+ $6.00 
+ Bighorn sheep 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ BIGHORN SHEEP 
+ NONRESIDENT BIGHORN SHEEP 
+ $3,002.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ BIGHORN SHEEP 
+ NONRESIDENT EWE/LAMB BIGHORN SHEEP 
+ $240.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ BIGHORN SHEEP 
+ NONRESIDENT EWE/LAMB BIGHORN SHEEP YOUTH 
+ $100.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ BIGHORN SHEEP 
+ RESIDENT BIGHORN SHEEP 
+ $152.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ BIGHORN SHEEP 
+ RESIDENT EWE/LAMB BIGHORN SHEEP 
+ $36.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ BIGHORN SHEEP 
+ RESIDENT EWE/LAMB BIGHORN SHEEP YOUTH 
+ $20.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Bird/small game 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ BIRD/SMALL GAME 
+ DUPLICATE DISABLED VETERAN BIRD/SMALL GAME & FISH 
+ $0.00 
+ BIRD/SMALL GAME 
+ DUPLICATE GAME BIRD FARM 
+ $7.00 
+ BIRD/SMALL GAME 
+ DUPLICATE HON. DISCHARGE VET BRD/SM GAME AND FISH 
+ $0.00 
+ BIRD/SMALL GAME 
+ DUPLICATE PURPLE HEART BIRD/SMALL GAME & FISH 
+ $0.00 
+ BIRD/SMALL GAME 
+ GAME BIRD FARM 
+ $136.00 
+ BIRD/SMALL GAME 
+ GAME BIRD FARM - NEW 
+ $136.00 
+ BIRD/SMALL GAME 
+ HON DISCHARGED VET BIRD/SMALL GAME AND FISH (100%) 
+ $0.00 
+ BIRD/SMALL GAME 
+ NONRESIDENT GAME BIRD/SMALL GAME 12-MONTH 
+ $74.00 
+ BIRD/SMALL GAME 
+ NONRESIDENT GAME BIRD/SMALL GAME DAILY 
+ $22.00 
+ BIRD/SMALL GAME 
+ NONRESIDENT GAME BIRD/SMALL GAME YOUTH 
+ $40.00 
+ BIRD/SMALL GAME 
+ PURPLE HEART MEDAL BIRD/SMALL GAME & FISH 
+ $0.00 
+ BIRD/SMALL GAME 
+ RESIDENT GAME BIRD 12-MONTH 
+ $16.00 
+ BIRD/SMALL GAME 
+ RESIDENT GAME BIRD/SMALL GAME 12-MONTH 
+ $27.00 
+ BIRD/SMALL GAME 
+ RESIDENT GAME BIRD/SMALL GAME DAILY 
+ $9.00 
+ BIRD/SMALL GAME 
+ RESIDENT SMALL GAME 12-MONTH 
+ $16.00 
+ Bison 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ BISON 
+ NONRESIDENT WILD BISON - FEMALE OR CALF 
+ $2,752.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ BISON 
+ NONRESIDENT WILD BISON--ANY 
+ $6,002.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ BISON 
+ RESIDENT WILD BISON - FEMALE OR CALF 
+ $260.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ BISON 
+ RESIDENT WILD BISON--ANY 
+ $414.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Black bear 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ BLACK BEAR 
+ NONRESIDENT BLACK BEAR 
+ $373.00 
+ BLACK BEAR 
+ RESIDENT BLACK BEAR 
+ $47.00 
+ Combat 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ COMBAT 
+ RESIDENT DEER MILITARY COMBAT 
+ $0.00 
+ COMBAT 
+ RESIDENT ELK MILITARY COMBAT 
+ $0.00 
+ COMBAT 
+ RESIDENT FISH DAILY MILITARY COMBAT 
+ $0.00 
+ COMBAT 
+ RESIDENT GAME BIRD/SMALL GAME MILITARY COMBAT 
+ $0.00 
+ Commissioner 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ COMMISSIONER 
+ NONRESIDENT ANTELOPE COMMISSIONER 
+ $326.00 
+ COMMISSIONER 
+ NONRESIDENT DEER COMMISSIONER 
+ $374.00 
+ COMMISSIONER 
+ NONRESIDENT ELK COMMISSIONER 
+ $692.00 
+ COMMISSIONER 
+ RESIDENT ANTELOPE COMMISSIONER 
+ $37.00 
+ COMMISSIONER 
+ RESIDENT DEER COMMISSIONER 
+ $42.00 
+ COMMISSIONER 
+ RESIDENT ELK COMMISSIONER 
+ $57.00 
+ Decal 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ DECAL 
+ NONRESIDENT AQUATIC INVASIVE MOTORIZED DECAL 
+ $30.00 
+ DECAL 
+ NONRESIDENT AQUATIC INVASIVE NONMOTORIZED DECAL 
+ $15.00 
+ DECAL 
+ RESIDENT AQUATIC INVASIVE MOTORIZED DECAL - 1 YEAR 
+ $10.00 
+ DECAL 
+ RESIDENT AQUATIC INVASIVE NON-MOTORIZED DECAL 
+ $5.00 
+ Deer 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ DEER 
+ NONRESIDENT DEER 
+ $374.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DEER LANDOWNER 
+ $374.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DEER SPECIAL 
+ $1,200.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DEER YOUTH 
+ $110.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DEER YOUTH LANDOWNER 
+ $110.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DOE/FAWN DEER 
+ $34.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DOE/FAWN DEER LANDOWNER 
+ $34.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DOE/FAWN DEER YOUTH 
+ $19.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ NONRESIDENT DOE/FAWN DEER YOUTH LANDOWNER 
+ $19.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ DEER 
+ RESIDENT DEER 
+ $42.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER LANDOWNER 
+ $42.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER PIO HERITAGE LND 
+ $26.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER PIONEER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER PIONEER HERITAGE 
+ $26.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER PIONEER LANDOWNER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER YOUTH 
+ $15.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DEER YOUTH LANDOWNER 
+ $15.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER LANDOWNER 
+ $22.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER PIONEER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER PIONEER HERITAGE 
+ $18.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER PIONEER HERITAGE LANDOWNER 
+ $18.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER PIONEER LANDOWNER 
+ $2.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER YOUTH 
+ $14.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ DEER 
+ RESIDENT DOE/FAWN DEER YOUTH LANDOWNER 
+ $14.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Disabled 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ DISABLED 
+ DISABLED HUNTER 
+ $0.00 
+ DISABLED 
+ DISABLED HUNTER COMPANION PERMIT 
+ $5.00 
+ Disabled resident veteran 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ DISABLED RESIDENT VETERAN 
+ DISABLED VETERAN DISABLED HUNTER 
+ $0.00 
+ DISABLED RESIDENT VETERAN 
+ DISABLED VETERAN FISH (50%) 
+ $0.00 
+ Duplicates 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ DUPLICATES 
+ DUPLICATE COMMERCIAL 
+ $7.00 
+ DUPLICATES 
+ DUPLICATE MULTI PURPOSE 
+ $7.00 
+ DUPLICATES 
+ DUPLICATE WITHOUT COUPON 
+ $7.00 
+ DUPLICATES 
+ DWC 
+ $7.00 
+ Elk 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ ELK 
+ NONRESIDENT COW/CALF ELK 
+ $288.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT COW/CALF ELK YOUTH 
+ $100.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT COW/CALF ELK YOUTH LANDOWNER 
+ $100.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT ELK & FISHING PRIV 
+ $692.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT ELK LANDOWNER & FISHING PRIV 
+ $692.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT ELK SPECIAL & FISHING PRIV 
+ $1,950.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT ELK YOUTH & FISHING PRIV 
+ $275.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT ELK YOUTH LANDOWNER & FISHING PRIV 
+ $275.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ NONRESIDENT LANDOWNER COW/CALF ELK 
+ $288.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ ELK 
+ RESIDENT COW/CALF ELK 
+ $43.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK LANDOWNER 
+ $43.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK PIONEER 
+ $5.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK PIONEER HERITAGE 
+ $27.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK PIONEER HERITAGE LANDOWNER 
+ $27.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK PIONEER LANDOWNER 
+ $5.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK YOUTH 
+ $20.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT COW/CALF ELK YOUTH LANDOWNER 
+ $20.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK 
+ $57.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK LANDOWNER 
+ $57.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK PIONEER 
+ $5.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK PIONEER HERITAGE 
+ $35.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK PIONEER HERITAGE LANDOWNER 
+ $35.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK PIONEER LANDOWNER 
+ $5.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK YOUTH 
+ $25.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ ELK 
+ RESIDENT ELK YOUTH LANDOWNER 
+ $25.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Falcon 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ FALCON 
+ FALCON HUNT WITH 
+ $16.00 
+ FALCON 
+ NONRESIDENT RAPTOR CAPTURE 
+ $249.00 
+ FALCON 
+ RESIDENT RAPTOR CAPTURE 
+ $39.00 
+ Fish 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ FISH 
+ COMMERCIAL FISH HATCHERY 
+ $187.00 
+ FISH 
+ DEAL LIVE BAIT 
+ $69.00 
+ FISH 
+ FISHING PRESERVE 
+ $136.00 
+ FISH 
+ NONRESIDENT FISH 12-MONTH 
+ $102.00 
+ FISH 
+ NONRESIDENT FISH DAILY 
+ $14.00 
+ FISH 
+ NONRESIDENT FISH YOUTH 12-MONTH 
+ $15.00 
+ FISH 
+ NONRESIDENT FIVE (5) DAY FISHING 
+ $56.00 
+ FISH 
+ RESIDENT FISH 12-MONTH 
+ $27.00 
+ FISH 
+ RESIDENT FISH DAILY 
+ $6.00 
+ FISH 
+ RESIDENT FISH YOUTH 12-MONTH 
+ $3.00 
+ FISH 
+ SEINE TRAP FISH 
+ $21.00 
+ Fur dealer 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ FUR DEALER 
+ NONRESIDENT FUR DEALER 
+ $285.00 
+ FUR DEALER 
+ RESIDENT FUR DEALER 
+ $54.00 
+ Furbearing 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ FURBEARING 
+ DUP RES CAPT FURBEARING ANIMAL FOR DOMESTICATION 
+ $7.00 
+ FURBEARING 
+ NONRESIDENT FURBEARER HUNTING OR TRAPPING 
+ $249.00 
+ FURBEARING 
+ RES CAPTURE FURBEARING ANIMAL FOR DOMESTICATION 
+ $21.00 
+ FURBEARING 
+ RESIDENT FURBEARER HUNTING OR TRAPPING 
+ $45.00 
+ FURBEARING 
+ RESIDENT FURBEARER HUNTING OR TRAPPING YOUTH 
+ $6.00 
+ Gray wolf 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ GRAY WOLF 
+ NONRESIDENT GRAY WOLF 
+ $187.00 
+ GRAY WOLF 
+ RESIDENT GRAY WOLF 
+ $21.00 
+ Interstate game tags 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ INTERSTATE GAME TAGS 
+ INTERSTATE GAME TAG 
+ $8.00 
+ Lifetime 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ LIFETIME 
+ LIFETIME CONSERVATION STAMP 
+ $185.50 
+ LIFETIME 
+ RESIDENT LIFE GAMEBIRD/SMALLGAME/FISH&CSTAMP 
+ $681.50 
+ LIFETIME 
+ RESIDENT LIFETIME ARCHERY 
+ $208.00 
+ LIFETIME 
+ RESIDENT LIFETIME FISH AND CONSERVATION STAMP 
+ $496.50 
+ LIFETIME 
+ RESIDENT LIFETIME FISHING 
+ $311.00 
+ LIFETIME 
+ RESIDENT LIFETIME GAME BIRD/SMALL GAME 
+ $311.00 
+ LIFETIME 
+ RESIDENT LIFETIME GAME BIRD/SMALL GAME & CSTAMP 
+ $496.50 
+ LIFETIME 
+ RESIDENT LIFETIME GAME BIRD/SMALL GAME & FISH 
+ $496.00 
+ Moose 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ MOOSE 
+ NONRESIDENT MOOSE 
+ $2,752.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ MOOSE 
+ RESIDENT MOOSE 
+ $152.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Mountain goat 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ MOUNTAIN GOAT 
+ NONRESIDENT MOUNTAIN GOAT 
+ $2,752.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $15.00. 
+ MOUNTAIN GOAT 
+ RESIDENT MOUNTAIN GOAT 
+ $152.00 
+ If applying for license through drawing, application fee must also be remitted. Application Fee $5.00. 
+ Mountain lion 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ MOUNTAIN LION 
+ NONRESIDENT MOUNTAIN LION 
+ $373.00 
+ MOUNTAIN LION 
+ NONRESIDENT REDUCED PRICE MOUNTAIN LION 
+ $92.00 
+ MOUNTAIN LION 
+ RESIDENT MOUNTAIN LION 
+ $32.00 
+ MOUNTAIN LION 
+ RESIDENT REDUCED PRICE MOUNTAIN LION 
+ $20.00 
+ Permit 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ PERMIT 
+ DUPLICATE NON-RES SAGE GROUSE HUNTING PERMIT 
+ $0.00 
+ PERMIT 
+ DUPLICATE RES SAGE GROUSE HUNTING PERMIT 
+ $0.00 
+ PERMIT 
+ ELK SPECIAL MANAGEMENT PERMIT 
+ $15.50 
+ PERMIT 
+ HARVEST INFORMATION PERMIT 
+ $0.50 
+ PERMIT 
+ NON-RESIDENT SAGE GROUSE HUNTING PERMIT 
+ $0.00 
+ PERMIT 
+ PHEASANT SPECIAL MANAGEMENT PERMIT 
+ $15.50 
+ PERMIT 
+ RESIDENT GUIDE 
+ $0.00 
+ PERMIT 
+ RESIDENT LIGHT GOOSE MANAGEMENT PERMIT 
+ $15.50 
+ PERMIT 
+ RESIDENT MOUNTAIN LION PURSUIT PERMIT 
+ $15.50 
+ PERMIT 
+ RESIDENT SAGE GROUSE HUNTING PERMIT 
+ $0.00 
+ Pioneer 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ PIONEER 
+ PIONEER BIRD/SMALL GAME & FISH 
+ $0.00 
+ Preference points 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ PREFERENCE POINTS 
+ Nonresident Antelope Preference Points 
+ $31.00 
+ PREFERENCE POINTS 
+ Nonresident Bighorn Sheep Pref Pnt 
+ $150.00 
+ PREFERENCE POINTS 
+ Nonresident Deer Preference Points 
+ $41.00 
+ PREFERENCE POINTS 
+ Nonresident Elk Pref Point 
+ $52.00 
+ PREFERENCE POINTS 
+ Nonresident Moose Preference Points 
+ $150.00 
+ PREFERENCE POINTS 
+ Nonresident Youth Antelope Pref Pnt 
+ $10.00 
+ PREFERENCE POINTS 
+ Nonresident Youth Deer Pref Point 
+ $10.00 
+ PREFERENCE POINTS 
+ Nonresident Youth Elk Pref Point 
+ $10.00 
+ PREFERENCE POINTS 
+ Resident Bighorn Sheep Preference Points 
+ $7.00 
+ PREFERENCE POINTS 
+ Resident Moose Preference Points 
+ $7.00 
+ Stamp 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ STAMP 
+ CONSERVATION STAMP 
+ $21.50 
+ STAMP 
+ RECIPROCITY STAMP (FLAMING GORGE ONLY) 
+ $30.00 
+ Taxidermist 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ TAXIDERMIST 
+ NONRESIDENT TAXIDERMIST 
+ $723.00 
+ TAXIDERMIST 
+ RESIDENT TAXIDERMIST 
+ $69.00 
+ Turkey 
+ Category 
+ License Type 
+ Price 
+ Comment 
+ TURKEY 
+ NONRESIDENT TURKEY FALL 
+ $74.00 
+ TURKEY 
+ NONRESIDENT TURKEY FALL LANDOWNER 
+ $74.00 
+ TURKEY 
+ NONRESIDENT TURKEY SPRING 
+ $74.00 
+ TURKEY 
+ NONRESIDENT TURKEY SPRING LANDOWNER 
+ $74.00 
+ TURKEY 
+ RES FALL TURKEY PIONEER HERITAGE 
+ $10.00 
+ TURKEY 
+ RES SPRING TURKEY PIONEER HERITAGE 
+ $10.00 
+ TURKEY 
+ RESIDENT FALL TURKEY PIONEER 
+ $2.00 
+ TURKEY 
+ RESIDENT FALL TURKEY PIONEER HERITAGE LANDOWNER 
+ $10.00 
+ TURKEY 
+ RESIDENT FALL TURKEY PIONEER LANDOWNER 
+ $2.00 
+ TURKEY 
+ RESIDENT SPRING TURKEY PIONEER 
+ $2.00 
+ TURKEY 
+ RESIDENT SPRING TURKEY PIONEER HERITAGE LANDOWNER 
+ $10.00 
+ TURKEY 
+ RESIDENT SPRING TURKEY PIONEER LANDOWNER 
+ $2.00 
+ TURKEY 
+ RESIDENT TURKEY FALL 
+ $16.00 
+ TURKEY 
+ RESIDENT TURKEY FALL LANDOWNER 
+ $16.00 
+ TURKEY 
+ RESIDENT TURKEY SPRING 
+ $16.00 
+ TURKEY 
+ RESIDENT TURKEY SPRING LANDOWNER 
+ $16.00 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+
+LINKS (label -> address):
+Skip to main content -> https://wgfd.wyo.gov/licenses-applications/license-fee-list
+Apply or Buy -> https://wgfd.wyo.gov/licenses-applications
+Gov Wild Bison Raffle -> https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle
+Super Tag Raffle -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Licenses & Applications -> https://wgfd.wyo.gov/licenses-applications
+Application Dates & Deadlines -> https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines
+Application Process -> https://wgfd.wyo.gov/licenses-applications/application-process
+Draw Results & Odds -> https://wgfd.wyo.gov/licenses-applications/draw-results-odds
+License Fee List -> https://wgfd.wyo.gov/licenses-applications/license-fee-list
+Leftover Licenses -> https://wgfd.wyo.gov/licenses-applications/leftover-licenses
+User Account Information -> https://wgfd.wyo.gov/licenses-applications/user-account-information
+Governor and Commissioner Licenses -> https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+Shooting Range Grant Application -> https://wgfd.wyo.gov/licenses-applications/shooting-range-grants
+Licensing for Veterans -> https://wgfd.wyo.gov/licenses-applications/licensing-veterans
+Landowner Licenses -> https://wgfd.wyo.gov/licenses-applications/landowner-licenses
+License Selling Agents -> https://wgfd.wyo.gov/licenses-applications/license-selling-agents
+Am I a Wyoming Resident -> https://wgfd.wyo.gov/licenses-applications/am-i-wyoming-resident
+Super Tag -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Permits -> https://wgfd.wyo.gov/licenses-applications/permits
+Falconry Permits -> https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits
+Permit Form & Applications -> https://wgfd.wyo.gov/licenses-applications/permits/permit-forms-applications
+Possessing Wildlife -> https://wgfd.wyo.gov/licenses-applications/permits/possessing-wildlife
+Roadkill Collection -> https://wgfd.wyo.gov/licenses-applications/permits/roadkill-collection
+FAQs -> https://wgfd.wyo.gov/licenses-applications/licensing-and-applications-faqs
+What do I Need to Hunt? -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Purchase a Fishing License -> https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx
+Purchase an AIS Decal -> https://wgfapps.wyo.gov/elso/elsoaiswelcome.aspx
+Hunter Education -> https://wgfd.wyo.gov/education-camps/hunter-education
+Hunter Education Courses -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-courses
+Hunter Education Exemptions -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Replacement Hunter Education Card -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-cards
+Become a Hunter Education Instructor -> https://wgfd.wyo.gov/education-camps/hunter-education/become-hunter-education-instructor
+Bowhunter Education -> https://wgfd.wyo.gov/education-camps/bowhunter-education
+Hunter Education in Schools Program -> https://wgfd.wyo.gov/education-camps/conservation-education/conservation-education-schools/hunter-education-schools
+Licenses & Applications Overview -> https://wgfd.wyo.gov/licenses-applications
+Permits Overview -> https://wgfd.wyo.gov/licenses-applications/permits
+Hunter Education Overview -> https://wgfd.wyo.gov/education-camps/hunter-education

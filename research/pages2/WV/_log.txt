@@ -1,0 +1,19 @@
+200 https://wvdnr.gov/ 
+200 https://wvdnr.gov/programs-publications/hunter-education/ 
+200 https://wvdnr.gov/buy-a-license/ 
+200 https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/ 
+200 https://wvdnr.gov/lifetime-licenses/ 
+200 https://wvdnr.gov/plants-animals/scientific-collecting-permit/ 
+200 https://wvdnr.gov/lands-waters/whitewater-commission/licenses-and-forms/ 
+200 https://wvdnr.gov/license-guide/ 
+200 https://wvdnr.gov/hunting/ 
+200 https://wvdnr.gov/fishing/ 
+200 https://wvdnr.gov/hunting/hunting-regulations/ 
+200 https://wvdnr.gov/authorized-hunting-and-fishing-license-agents/ 
+200 https://wvdnr.gov/lands-waters/whitewater-commission/state-law-and-regulation/ 
+200 https://wvdnr.gov/fishing/fishing-regulations/ 
+200 https://wvdnr.gov/fishing/class-q-fishing/ 
+200 https://wvdnr.gov/programs-publications/national-hunting-and-fishing-day/ 
+200 https://wvdnr.gov/boater-education/ 
+200 https://wvdnr.gov/fishing/fish-stocking/ 
+200 http://wvdnr.gov/fishing/fishing-regulations/ -> https://wvdnr.gov/fishing/fishing-regulations/ 

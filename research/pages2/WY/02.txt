@@ -1,0 +1,594 @@
+URL: https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+
+What do I need to hunt? | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ What do I need to hunt?
+This is a condensed summary of what you will likely need with you in the field to be legal while hunting in Wyoming. This is not a complete reference, and is not intended to alter the intent or statutory content of applicable wildlife laws and Wyoming Game and Fish Commission regulations. Read the entire regulation brochure for the species you will be hunting. 
+ Home 
+ Hunting & Trapping 
+ What Do I Need To Hunt? 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Disclaimer
+Regulations are available online and in-print at Game and Fish offices. 
+ View regulations
+The following information is a condensed summary of what you will likely need in the field to be legal while hunting in Wyoming. It is not a complete reference material and is not intended to alter the intent or statutory content of applicable wildlife laws and Wyoming Game and Fish Commission regulations. 
+Please read the entire regulation brochure for the species you will be hunting online, or from your local Game and Fish office or license-selling agent. 
+ View regulations
+ Hunting license 
+ Conservation stamp 
+ Proof of Hunter Safety 
+ Fluorescent orange/pink 
+ Archery license information 
+ Hunter Management Areas (HMA) 
+ Permission to hunt, fish or trap 
+ Other stamps and permits 
+ Do I need an outfitter? 
+ Species-specific hunting information 
+ Horses and horse inspections 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Hunting licenses
+All persons must have a valid hunting license for the species they are hunting at all times while in the field. 
+ Apply or buy
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Conservation stamp
+ Each person licensed to hunt or fish in Wyoming shall purchase one conservation stamp valid for one year. The stamp shall be in possession of the person while HUNTING OR FISHING . 
+ Purchase a conservation stamp
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Proof of hunter education
+No person born on or after Jan. 1, 1966, may take wildlife by the use of firearms on land other than that of their own family, unless that person can demonstrate they have obtained a certificate of competency and safety in the use and handling of firearms. 
+ Learn more about hunter education
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Fluorescent orange/pink 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Big and trophy game
+No person, other than archers and crossbow hunters hunting during a special archery season or limited quota archery only Type 9 season, shall hunt any big or trophy game animal without wearing in a visible manner one or more exterior garments that shall include a hat, shirt, jacket, coat, vest or sweater of a fluorescent orange/pink color. Fluorescent orange/pink camouflage is legal. Muzzle‐loader hunters participating in limited quota muzzle‐loading seasons must meet the fluorescent orange/pink requirements. 
+ Game birds and small game
+The wearing of fluorescent orange/pink clothing while hunting small game and game birds is recommended as a safety measure. It is required when hunting pheasants on Wyoming Game and Fish Department Wildlife Habitat Management Areas or Bureau of Reclamation Withdrawal lands bordering and including Glendo State Park. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Archery license/important information 
+In addition to a general or limited quota license, one must purchase an archery license before hunting during a special archery season. Only one archery license per year is required, and it is valid for all big and trophy game special archery seasons. Archery licenses are available online, local Game and Fish offices and license-selling agents. Archery equipment can be used during the regular season, but all hunters hunting during the regular season must wear hunter orange. 
+Some limited quota hunting seasons are restricted to archery hunting only. Archers possessing a Type 9 archery only license are not required to purchase an archery permit. However, they can only hunt in the hunt area(s) and during the dates their license is valid, and may not hunt during a later regular season if unsuccessful. 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Access Yes - Hunter Management Areas (HMA)
+If you are hunting private land with access provided through the Access Yes Hunter Management Area program, you must apply for and receive a permission slip for the HMA online . You must print two copies of the permission slip: one to be displayed on the dash of your vehicle while in the HMA, and the other to be carried on your person while in the field. Some HMAs have unlimited permission slips, while others must be applied for through a draw. Please visit the Public Access section of the website for additional information, and to apply for a permission slip. Permission slips are NOT required while hunting private lands enrolled in the Walk-In Area program. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Permission to hunt, fish, trap or collect antlers or horns
+ No person shall enter upon, travel through or return across the private property of any person to take wildlife, hunt, fish, trap or collect antlers or horns without the permission of the landowner or person in charge of the property. The license must bear the signature of the landowner, lessee or agent of the landowner on whose private property the person is accessing or other legitimate proof as evidence that permission to hunt, fish trap or collect antlers or horns has been granted. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Other stamps and permits 
+ Elk special management permit
+ This is required to hunt elk in some hunt areas in northwest Wyoming. Areas where this permit is required can be found in the elk hunting regulations in section 6.
+ Pheasant special management permit
+ This is required to hunt pheasants on some Wyoming Game and Fish Department wildlife habitat management areas, some lands enrolled in the PLPW program, and some state lands. Revenue from this permit helps finance pheasant rearing and stocking at our two bird farms in the state. Areas requiring this permit are listed in the Upland Game Bird regulations under section 4 of the pheasant hunting section.
+ Federal migratory bird hunting stamp
+ Hunters 16 years of age and older must purchase a federal migratory bird hunting stamp before hunting waterfowl (ducks and geese). Hunting sandhill cranes, mourning doves, coots, snipe, rails or crows is not required. These stamps will be available on the Game and Fish website before the opening of waterfowl season. Duck Stamps are also available through the U.S. Postal Service.
+ Harvest Information Program (HIP) permit
+ All licensed hunters - including pioneers - who hunt migratory game birds such as waterfowl, sandhill cranes, mourning doves, coots, snipe and rails shall possess and exhibit a National Migratory Bird Harvest Information Program (HIP) permit. HIP permits acquired from another state are not transferable to Wyoming. A new HIP permit must be completed for each state hunted. 
+ Light goose conservation order special management permit
+ A light goose special management permit is required to hunt for light geese in the Central Flyway of Wyoming during the spring hunting season. Season information for the light goose conservation order is available in the Migratory Game Bird regulation brochure, and Chapter 14 of Commission regulations.
+ Sage-grouse permit
+ All licensed sage-grouse hunters will be required to carry the sage-grouse permit in addition to their game bird license. This requirement applies to daily, annual, Pioneer, and lifetime license holders. Hunters under 14 years of age will not need a permit as they do not require a license to hunt game birds.
+ Find the permits you need 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Do I need an outfitter? 
+Nonresident big and trophy game hunters must obtain a professional outfitter or resident guide while hunting in any federally designated wilderness area. The Wyoming Board of Outfitters and Professional Guides must license all outfitters. 
+A resident guide license may be obtained from the Wyoming Game and Fish Departent by any resident possessing a valid big or trophy game license. A resident guide may only take up to two nonresidents in a wilderness area per year, provided they do not accept any gratuity or compensation. 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Species-specific hunting information
+For more information on the species you wish to hunt, please review the brochures accompanying regulations when purchasing a license. 
+ Big game
+ Trophy game
+ Small game, upland and migratory game birds
+ Trapping
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Horses and horse inspections
+ The Wyoming Livestock Board reminds hunters that horses, asses and mules are REQUIRED to be inspected. 
+ Learn more
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+
+LINKS (label -> address):
+Apply or Buy -> https://wgfd.wyo.gov/licenses-applications
+Gov Wild Bison Raffle -> https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle
+Super Tag Raffle -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Licenses & Applications -> https://wgfd.wyo.gov/licenses-applications
+Application Dates & Deadlines -> https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines
+Application Process -> https://wgfd.wyo.gov/licenses-applications/application-process
+Draw Results & Odds -> https://wgfd.wyo.gov/licenses-applications/draw-results-odds
+License Fee List -> https://wgfd.wyo.gov/licenses-applications/license-fee-list
+Leftover Licenses -> https://wgfd.wyo.gov/licenses-applications/leftover-licenses
+User Account Information -> https://wgfd.wyo.gov/licenses-applications/user-account-information
+Governor and Commissioner Licenses -> https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+Shooting Range Grant Application -> https://wgfd.wyo.gov/licenses-applications/shooting-range-grants
+Licensing for Veterans -> https://wgfd.wyo.gov/licenses-applications/licensing-veterans
+Landowner Licenses -> https://wgfd.wyo.gov/licenses-applications/landowner-licenses
+License Selling Agents -> https://wgfd.wyo.gov/licenses-applications/license-selling-agents
+Am I a Wyoming Resident -> https://wgfd.wyo.gov/licenses-applications/am-i-wyoming-resident
+Super Tag -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Permits -> https://wgfd.wyo.gov/licenses-applications/permits
+Falconry Permits -> https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits
+Permit Form & Applications -> https://wgfd.wyo.gov/licenses-applications/permits/permit-forms-applications
+Possessing Wildlife -> https://wgfd.wyo.gov/licenses-applications/permits/possessing-wildlife
+Roadkill Collection -> https://wgfd.wyo.gov/licenses-applications/permits/roadkill-collection
+FAQs -> https://wgfd.wyo.gov/licenses-applications/licensing-and-applications-faqs
+What do I Need to Hunt? -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Purchase a Fishing License -> https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx
+Purchase an AIS Decal -> https://wgfapps.wyo.gov/elso/elsoaiswelcome.aspx
+Hunter Education -> https://wgfd.wyo.gov/education-camps/hunter-education
+Hunter Education Courses -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-courses
+Hunter Education Exemptions -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Replacement Hunter Education Card -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-cards
+Become a Hunter Education Instructor -> https://wgfd.wyo.gov/education-camps/hunter-education/become-hunter-education-instructor
+Bowhunter Education -> https://wgfd.wyo.gov/education-camps/bowhunter-education
+Hunter Education in Schools Program -> https://wgfd.wyo.gov/education-camps/conservation-education/conservation-education-schools/hunter-education-schools
+Licenses & Applications Overview -> https://wgfd.wyo.gov/licenses-applications
+Permits Overview -> https://wgfd.wyo.gov/licenses-applications/permits
+Hunter Education Overview -> https://wgfd.wyo.gov/education-camps/hunter-education
+Hunting license -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Proof of Hunter Safety -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Archery license information -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Other stamps and permits -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Do I need an outfitter? -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Apply or buy -> https://wgfd.wyo.gov/licenses-applications
+Purchase a conservation stamp -> https://wgfapps.wyo.gov/elso/ELSOWelcome2.aspx
+Learn more about hunter education -> https://wgfd.wyo.gov/education-camps/hunter-education
+Find the permits you need -> https://wgfd.wyo.gov/licenses-applications/permits/permit-forms-applications

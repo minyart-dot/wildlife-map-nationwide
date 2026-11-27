@@ -1,0 +1,22 @@
+200 https://mdc.mo.gov/ 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/apprentice-hunter-program 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/bowhunter-education 
+200 https://mdc.mo.gov/hunting-trapping/hunter-education/hunter-ed-study-guide-order-form 
+200 https://mdc.mo.gov/permits/apprentice-hunter-authorization 
+200 https://mdc.mo.gov/buypermits -> https://mdc-web.s3licensing.com/ 
+200 https://mdc.mo.gov/apprentice-hunter-program -> https://mdc.mo.gov/hunting-trapping/hunter-education/apprentice-hunter-program 
+200 https://mdc.mo.gov/permits 
+200 https://mdc.mo.gov/permits/permit-exemptions 
+200 https://mdc12.mdc.mo.gov/applications/groupfishingpermit 
+200 https://mdc.mo.gov/hunting-trapping/species/dove 
+200 https://mdc.mo.gov/hunting-trapping/species/quail 
+200 https://mdc.mo.gov/hunting-trapping/species/bear/bear-application-draw-process 
+200 https://mdc.mo.gov/hunting-trapping/species/elk/elk-application-process 
+200 https://mdc.mo.gov/permits/how-check-bear-elk-permit-application-results 
+200 https://mdc.mo.gov/permits/fishing-permits 
+200 https://mdc.mo.gov/permits/hunting-and-fishing-permit-exemptions -> https://mdc.mo.gov/permits/permit-exemptions 
+200 https://mdc.mo.gov/fishing/get-started-fishing/free-fishing-days 
+200 https://mdc.mo.gov/permits/hunting-permits 
+200 https://mdc.mo.gov/permits/landowner-permits 
+200 https://mdc.mo.gov/permits/special-use-permits 

@@ -1,0 +1,23 @@
+200 https://doee.dc.gov/ 
+200 https://doee.dc.gov/service/buy-green-power 
+0 http://apps3.eere.energy.gov/greenpower/buying/buying_power.shtml?state=DC&print%29 TypeError: fetch failed
+200 https://doee.dc.gov/service/environmental-applications-licenses-and-permits 
+200 https://doee.dc.gov/node/568472 -> https://doee.dc.gov/page/district-columbia-brownfield-revitalization-act 
+200 https://doee.dc.gov/release/notice-public-comment-period-draft-air-quality-permit-7366-us-general-services 
+200 https://doee.dc.gov/release/notice-public-comment-period-draft-air-quality-permit-6902-r2-hirshhorn-museum-and 
+200 https://doee.dc.gov/release/department-buildings-launches-instant-permits-residential-solar 
+200 https://doee.dc.gov/release/notice-public-comment-period-draft-air-quality-permit-7447-joint-base-anacostia-bolling 
+200 https://doee.dc.gov/release/notice-public-comment-period-draft-air-quality-permit-7443-cbna-halmar-clean-rivers-jv 
+200 https://doee.dc.gov/event/clearing-air-vulcan-materials-air-quality-permit 
+200 https://doee.dc.gov/service/notice-public-comment-period-draft-air-quality-permit-7442-cbna-halmar-clean-rivers-jv 
+200 https://doee.dc.gov/service/apply-air-pollutant-permit 
+200 https://doee.dc.gov/node/1548156 -> https://doee.dc.gov/service/major-source-requirements-title-v-facilities 
+200 https://doee.dc.gov/node/28202 -> https://doee.dc.gov/publication/general-requirements-obtain-approval-permit 
+200 https://doee.dc.gov/service/major-source-requirements-title-v-facilities 
+200 https://doee.dc.gov/publication/general-requirements-obtain-approval-permit 
+200 https://doee.dc.gov/service/asbestos-permitting 
+200 https://doee.dc.gov/service/flood-zone-building-permits 
+200 https://doee.dc.gov/service/pesticide-licensing 
+200 https://doee.dc.gov/service/lead-based-paint-accreditation-certification-and-permitting 
+200 https://doee.dc.gov/publication/work-discipline-requirements-lead-based-paint-activities 
+200 https://doee.dc.gov/service/separate-storm-sewer-system-ms4-permit 

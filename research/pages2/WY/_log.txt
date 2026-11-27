@@ -1,0 +1,26 @@
+200 https://wgfd.wyo.gov/ 
+200 https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt 
+200 https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption 
+200 https://wgfd.wyo.gov/licenses-applications 
+0 https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx TypeError: fetch failed
+200 https://wgfapps.wyo.gov/elso/elsoaiswelcome.aspx 
+200 https://wgfd.wyo.gov/education-camps/hunter-education 
+200 https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-courses 
+200 https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-cards 
+200 https://wgfd.wyo.gov/education-camps/hunter-education/become-hunter-education-instructor 
+200 https://wgfd.wyo.gov/education-camps/bowhunter-education 
+200 https://wgfd.wyo.gov/education-camps/conservation-education/conservation-education-schools/hunter-education-schools 
+0 https://wgfapps.wyo.gov/elso/ELSOWelcome2.aspx TypeError: fetch failed
+200 https://wgfapps.wyo.gov/huntermentor/application/frmConfirmation.aspx 
+200 https://wgfapps.wyo.gov/huntermentor/application/frmMainPage.aspx 
+0 https://wgfapps.wyo.gov/elso/elsowelcome.aspx TypeError: fetch failed
+200 https://wgfd.wyo.gov/media/33410/download?inline 
+200 https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle 
+200 https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle 
+200 https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines 
+200 https://wgfd.wyo.gov/licenses-applications/application-process 
+200 https://wgfd.wyo.gov/licenses-applications/draw-results-odds 
+200 https://wgfd.wyo.gov/licenses-applications/license-fee-list 
+200 https://wgfd.wyo.gov/licenses-applications/leftover-licenses 
+200 https://wgfd.wyo.gov/licenses-applications/user-account-information 
+200 https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses 

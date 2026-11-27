@@ -1,0 +1,22 @@
+200 https://vtfishandwildlife.com/ 
+200 https://vtfishandwildlife.com/hunt/hunter-education 
+200 https://vtfishandwildlife.com/licenses-and-lotteries/gift-certificates 
+200 https://vtfishandwildlife.com/vthabitatstamp 
+200 https://www.vtfishandwildlife.com/about-us/fish-wildlife-store 
+200 https://vtfishandwildlife.com/hunt/hunter-education/find-a-hunter-ed-course 
+200 https://vtfishandwildlife.com/hunt/hunter-education/hunter-ed-faqs 
+200 https://vtfishandwildlife.com/hunt/hunter-education/becoming-a-hunter-education-instructor 
+200 https://anrweb.vt.gov/FWD/FW/HunterEducationCard.aspx 
+200 https://vtfishandwildlife.com/node/133 -> https://www.vtfishandwildlife.com/hunt/hunter-education/hunter-ed-faqs 
+200 https://www.vtfishandwildlife.com/hunt/hunter-education 
+200 https://www.vtfishandwildlife.com/licenses-and-lotteries/gift-certificates 
+200 https://www.vtfishandwildlife.com/vthabitatstamp 
+200 https://www.vtfishandwildlife.com/hunt/hunter-education/find-a-hunter-ed-course 
+200 https://vtfishandwildlife.com/licenses-and-lotteries/license-center/other-licenses/mentored-hunting-license 
+200 https://vtfishandwildlife.com/licenses-and-lotteries/license-center/hunting-license-requirements 
+200 https://www.vtfishandwildlife.com/hunt/hunter-education/hunter-ed-faqs 
+200 https://www.vtfishandwildlife.com/hunt/hunter-education/becoming-a-hunter-education-instructor 
+200 https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/other-licenses/mentored-hunting-license 
+200 https://www.vtfishandwildlife.com/licenses-and-lotteries/license-center/hunting-license-requirements 
+200 https://www.vtfishandwildlife.com/node/133 -> https://www.vtfishandwildlife.com/hunt/hunter-education/hunter-ed-faqs 
+200 https://vtfishandwildlife.com/licenses-and-lotteries/license-center/buy-your-license-at-montpelier-office 

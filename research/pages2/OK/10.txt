@@ -1,0 +1,40 @@
+URL: https://mdc-web.s3licensing.com/
+
+Online-Sales | Missouri Department of Conservation 
+ Home 
+ Regulations 
+ Hunting/Trapping 
+ Deer Hunting 
+ Turkey Hunting 
+ Fishing 
+ Phone Sales: 1-800-392-4115 
+Welcome to MDC online! 
+ Your one stop shop for all your Missouri licensing needs. 
+Buying permit(s) and updating your customer account is now more convenient than ever before. This site will allow you quick and easy access to hunting and fishing permits, your customer account, regulations and other important information about outdoor recreation in Missouri. 
+ Note: This website uses cookies during the sales process; ensure cookies are enabled on your browser. 
+ Select from the tiles below to get started. 
+Credit Cards Accepted 
+ Purchase Your Permits & Applications 
+ Manage Your Account
+NEW! 
+Landowner 
+Permit Application 
+ Need Hunter Education? 
+ Telecheck Your Deer or Turkey 
+ Subscribe to the Conservationist 
+ Discover Nature - Events 
+ Bear and Elk Applications Now Available! 
+Apply during the month of May for a chance to draw a 2026 Missouri Black Bear Hunting Permit and a Missouri Antlered Elk Hunting Permit. To get started, select " Purchase Your Permits and Applications " on the next screen. 
+For more information on bear hunting in MO, visit www.mdc.mo.gov/bearhunting
+ For more information on elk hunting in MO, visit www.mdc.mo.gov/elkhunting 
+ Close 
+ If you are experiencing difficulty while using this application and need assistance, email
+ us at MDC@payitgov.com . If you need to purchase your permit immediately please call phone sales at 1-800-392-4115.
+ v 1.0.0.38068 
+ State of Missouri 
+ Terms of Use 
+ Privacy Policy 
+ Accessibility
+
+LINKS (label -> address):
+(no label) -> https://mdc.mo.gov/permits/landowner-permits

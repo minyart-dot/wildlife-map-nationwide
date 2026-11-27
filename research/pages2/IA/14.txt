@@ -1,0 +1,341 @@
+URL: https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes
+
+Wastewater Permitting - NPDES | Department of Natural Resources 
+ Skip to main content
+ Official State of Iowa Website 
+ Agencies A-Z 
+ Programs & Services 
+ Department of Natural Resources 
+ Search 
+ Menu 
+Main navigation 
+ Programs & Services 
+ Programs & Services sub-navigation 
+ Aquatic Invasive Species 
+ Beach Monitoring 
+ Beginning Farming & Habitat Leases 
+ Business Regulatory Assistance 
+ Conservation Law Enforcement 
+ Disaster Assistance 
+ Education & Learning 
+ Engineering 
+ Forestry Resources 
+ Forms & Applications 
+ GIS Analysis & Support 
+ Geology & Oil Regulation 
+ Help Us Stop Hunger (HUSH) 
+ Iowa&#039;s Wildlife 
+ Lake Restoration 
+ Natural Resources License Plates 
+ Prairie Resource Center 
+ Realty & Land Services 
+ Resource Enhancement & Protection (REAP) 
+ Section 401 Water Quality Certification 
+ Vehicle Registration & Bonding 
+ Volunteer Opportunities 
+ Wildlife Diversity Program 
+ Wildlife Landowner Assistance 
+ Wildlife Rehabilitation 
+ Places to Go 
+ Places to Go sub-navigation 
+ Lakes, Ponds, and Reservoirs 
+ State Forests 
+ State Parks 
+ State Preserves 
+ Shooting Ranges 
+ OHV Parks & Riding Areas 
+ Water Trails 
+ Wildlife Management Areas 
+ Things to Do 
+ Things to Do sub-navigation 
+ Bird Watching 
+ Boating 
+ Camping 
+ Equestrian 
+ Iowa’s Accessible Outdoors 
+ Paddling & River Recreation 
+ Create a Backyard Habitat 
+ Fishing 
+ Geocaching 
+ Hiking & Biking 
+ Hunting & Trapping 
+ Off-Highway Vehicles 
+ Shooting Sports 
+ Snowmobiling 
+ Swimming 
+ Environmental Protection 
+ Environmental Protection sub-navigation 
+ Air Quality 
+ Animal Feeding Operations 
+ Environmental Field Offices 
+ Household Hazardous Materials 
+ Land Quality 
+ Spills & Emergency Planning 
+ Water Quality 
+ About 
+ About sub-navigation 
+ Go Outdoors Iowa 
+ Iowa DNR Staff Org Chart 
+ Administrative Rules 
+ Boards & Commissions 
+ Contact 
+ Donations 
+ Employment 
+ Enforcement Actions 
+ Environmental Field Offices 
+ Fisheries Management 
+ Fisheries Research Teams 
+ Forestry Services 
+ Forms & Applications 
+ Grants & Funding 
+ Hatcheries 
+ Land Donors Reception 
+ License Vendors 
+ Mission, Vision & Leadership 
+ Nondiscrimination, Accessibility & Language Access 
+ Solicitations & Contract Conditions 
+ Wildlife Management 
+ Newsroom 
+ Newsroom sub-navigation 
+ Employment 
+ Event Calendars 
+ News Releases 
+ Social Media 
+ Iowa Outdoors Magazine 
+ Take It Outside, Blog 
+ Agencies A-Z 
+ Online Services 
+Breadcrumbs 
+ Home 
+ Environmental Protection 
+ Water Quality 
+ Notice, State of Iowa Offices - Holiday Closures 
+Details 
+All State offices, including the Iowa DNR, will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. 
+ Wastewater Permitting - NPDES 
+ Topics:
+ Wastewater Permitting
+NPDES Section Overview 
+The NPDES Section of the Iowa DNR issues discharge permits under delegation of a federal program known as the National Pollutant Discharge Elimination System (NPDES) permit program. The NPDES program regulates the direct discharge of wastewater to surface waters. For more information on the DNR's NPDES Program, please see the links under Wastewater Permitting - NPDES on the right hand side of the page, and see the discussion in the accordion below. 
+Hot Topics 
+Renewal of General Permits (GPs) #1 - #9 
+ The DNR hosted informal stakeholder meetings on February 4 (GP #4), March 3 (GPs #5, #6, and #7), March 12 (GPs #8 and #9), and April 14 (stormwater GPs #1, #2, and #3) regarding the proposed five-year renewals of the noted general permits. GPs #1, #2, #3, and #4 will expire on February 28, 2028, and GPs #5 - #9 will all expire on June 30, 2028. 
+ Formal rulemaking to renew these GPs is expected to begin in mid 2026. More information on the meeting and a redline-stakeout version of each of the informal draft renewal permits is available on the Stormwater Program , General Permit #4 , General Permit #5 , General Permit #6 , General Permit #7 , General Permit #8 and General Permit #9 webpages. 
+ NPDES Email Contacts 
+The NPDES Section accepts all mail electronically. Please submit all documents, except permit applications and fees, to [email&#160;protected] . 
+Individual NPDES and operation permit applications should be submitted via e-mail to [email&#160;protected] . Please see the individual NPDES application forms page for more information. 
+ Electronic Permit Notifications 
+Draft public notices and notifications for final individual NPDES and operation permits are available via email. Sign up for email notifications in the Wastewater Permit information Exchange (WWPIE) database . Sign up instructions are available in the WWPIE section of the NPDES Databases page . 
+ Electronic Fee Payments 
+The NPDES Section accepts electronic payments for individual annual, application, and amendment fees. To make an electronic payment, proceed to DNR Payment Portal and choose “Pay Individual NPDES and Operation Wastewater Permit Fees”. Search for your fee using the permit number or facility name, and follow the on screen instructions. For more information on the fees, please see the NPDES Fees page. 
+ NPDES Program
+ Program Basics 
+Iowa was delegated authority to administer the NPDES program by the EPA in 1978. Under Iowa's NPDES program, all facilities that discharge pollutants from any point source into waters of the United States or waters of the state are required to obtain an NPDES or operation permit, respectively. These permits require compliance with all federal and state standards and may require additional controls based on local conditions. 
+The term pollutant includes any type of industrial, municipal, and agricultural waste discharged into water. Pollutants can enter waters from a variety of sources, and the sources are categorized as either point sources or non-point sources . Point source discharges include those from publicly owned treatment works (POTWs), from industrial facilities, and from urban runoff. While some provisions of the NPDES program address certain agricultural activities, most agricultural facilities are defined as non-point sources and are exempt from NPDES regulation. 
+Pollutant contributions may come from both direct and indirect sources. Direct sources discharge wastewater directly into a waterbody, whereas indirect sources discharge wastewater to a POTW, which in turn discharges into a waterbody. 
+Because POTWs are direct dischargers, they must obtain and comply with an NPDES permit. If the concentration of pollutants leaving a POTW is too high, or if a POTW's discharges endanger public health or the environment, the facility can violate its permit and can be fined and/or required to upgrade. A POTW may have trouble complying with its NPDES permit if the pollutant amounts in the wastewater flowing into the treatment plant (influent wastewater) are too high. Pollutants in influent wastewater can often be reduced by pretreatment. Some larger cities in Iowa have accepted responsibility for administering local pretreatment programs that regulate industrial discharges in their community. 
+Industries that are direct dischargers to surface waters must also obtain and comply with an NPDES permit. Industries who discharge wastewater directly to a municipal sewer system may be required to have a treatment agreement . The NPDES Section reviews treatment agreements for conformance to federal and state pretreatment requirements. 
+ Types of Permits 
+An NPDES permit is a license for a facility to discharge a specified amount of pollutants into a receiving water under certain conditions. A permit limits the amount of pollutants a wastewater treatment plant may discharge. The two basic types of NPDES permits are individual and general permits. 
+An individual permit is specifically tailored to an individual facility. Once a facility submits the appropriate permit application(s) (available on the NPDES Permit Application Forms webpage), the DNR develops a specific permit based on the application and issues the permit to the facility for a specific time period (usually five years) with a requirement that the facility reapply prior to the expiration date. 
+A general permit covers multiple facilities within a specific category. NPDES General Permits are a cost-effective option because a large number of facilities that can be covered under a single permit. General permits may cover categories of point sources having common elements, such as: 
+Facilities that involve the same or substantially similar types of operations; 
+Facilities that discharge the same types of wastes; 
+Facilities that require the same effluent limits or operating conditions; and 
+Facilities that require the same or similar monitoring. 
+General permits allow the DNR to allocate resources in a more efficient manner and provide more timely permit coverage. For example, a large number of facilities with common elements may be covered under a general permit without expending the time and money necessary to issue many individual permits. In addition, using a general permit ensures consistency of permit conditions for similar facilities. 
+ Major Components of a Permit 
+All NPDES permits, at a minimum, consist of five general sections: 
+ Cover Pages - Contains the permittee's name and location, a statement authorizing the discharge, and the specific discharge locations that are authorized. 
+ Effluent Limits - Primary means of controlling pollutant discharges. Permit writers spend a majority of their time deriving appropriate effluent limits based on applicable technology-based and water quality-based standards. 
+ Monitoring and Reporting - Used to characterize waste streams and receiving waters, evaluate treatment efficiency, and determine permit compliance. 
+ Special Conditions - Conditions developed to supplement effluent limits, such as best management practices (BMPs) and additional monitoring. 
+ Standard Conditions - Preestablished conditions that apply to all NPDES permits and delineate the legal, administrative, and procedural requirements. 
+The NPDES permitting process begins when a facility owner (permittee) submits an application. After receiving an application and making a decision to proceed with the permit, a permit writer reviews the application for accuracy. When an application is complete, a permit writer develops a draft permit and the justification for the permit conditions (referred to as a permit rationale). 
+The first major step in the permit development process is deriving technology-based effluent limits (TBELs) based on federal standards. Next a permit writer derives effluent limits that are protective of state water quality standards (i.e., water quality-based effluent limits or WQBELs). The permit writer then compares the TBELs and WQBELs and places the more stringent limits in the permit. The decision-making process for deriving limits is documented in the permit rationale. A permit may have TBELs for some parameters and WQBELs for others. 
+Following the development of effluent limits, a permit writer develops appropriate monitoring and reporting conditions, facility-specific special conditions, and includes the standard permit conditions. After a draft permit is complete, it is sent to the facility. A public notice announces that a draft permit is available for review, and interested parties may submit comments regarding the draft permit. The public can sign up for email notifications for new draft individual permits on the Wastewater Permit Information Exchange (WWPIE) system. After the comment period ends, the permit writer considers any comments, develops a final permit, documents the decisions for the record, and issues the final permit to the facility. All final individual NPDES and operation permits can be viewed on WWPIE, and a list is available on the Current Permits webpage. 
+ Secondary Navigation Menu
+ Water Quality 
+ Certification & Licensing Programs 
+ Drinking Water & Wastewater Operator Certification 
+ Drinking Water 
+ Annual Compliance Report 
+ Area Wide Optimization Program 
+ Health Advisories 
+ Lead & Service Line Inventories 
+ Public Notice Templates 
+ Rules, Statutes & Resources 
+ Training Videos 
+ Viability & Capacity Building Strategy 
+ Water Supply Forms 
+ Water Supply Engineering 
+ Construction Permits 
+ Drinking Water State Revolving Loan Fund 
+ Water Allocation & Use 
+ Water Use Draft & Final Permits 
+ Environmental Laboratory Certification Program 
+ Iowa&#039;s Water Plan 
+ Lake Restoration 
+ Habitat & Lake Projects 
+ Nutrient Reduction Strategy 
+ PFAS 
+ Private Sewage Disposal and Septage 
+ General Permit 4 
+ Septic Tank Cleaning 
+ Time of Transfer 
+ ToT Inspector Certification 
+ Private Well Program 
+ Abandoned Wells & Plugging 
+ Floods & Water Wells 
+ General Permit 6 and Well Construction Discharges 
+ Ground-source Heat Exchange Borehole Drilling 
+ Private Well Construction Permits 
+ Private Well Forms & Guidance 
+ Water Supply Wells 
+ Well Contractor Certification 
+ Well Logs & Reports 
+ Well Testing 
+ Frequency 
+ Karst Bedrock & Well Contamination 
+ Reports & Next Steps 
+ Why Test? 
+ River Restoration 
+ Rural Community Sewers 
+ Source Water Protection 
+ Stormwater Program 
+ ISWMM Manual 
+ MS4 Required Permitees 
+ Stormwater General Permit Database 
+ Stormwater Permit Information 
+ Permits, Guidance & Forms 
+ Wasteload Allocations 
+ Wastewater Construction 
+ Biosolids (Sewage Sludge) Disposal 
+ Clean Water State Revolving Fund 
+ Design Standards & Guidance 
+ Design Waivers 
+ Staff Directory 
+ Wastewater Construction Permits 
+ Land Application Permits 
+ Wastewater Permitting - NPDES 
+ Current Permits 
+ General Permits 
+ GP5 - Mining/Processing 
+ GP6 - Water Wells 
+ GP7 - Pesticides 
+ GP8 - Hydrostatic, Ballasting & Water Lines 
+ GP9 - Dewatering & Geothermal 
+ NPDES Databases 
+ NPDES Fees 
+ NPDES Forms 
+ DMR Forms 
+ NPDES Permit Application Forms 
+ NPDES Rules & Regulations 
+ NPDES Staff & Contacts 
+ Permittee Resources 
+ Bacteria Sampling 
+ Treatment Agreements 
+ Pretreatment 
+ WQB Rulemaking 
+ Water Quality Bureau Staff 
+ Water Quality Monitoring & Assessment 
+ Ambient Lake Monitoring 
+ Ambient Stream Monitoring 
+ Fish Consumption & Safety 
+ Fish Kills 
+ Groundwater 
+ Impaired Waters 
+ Staff & Contacts 
+ Wetlands 
+ Water Quality Standards 
+ Antidegradation 
+ OIW Maps 
+ Section 401 Water Quality Certification 
+ UAA Writeups 
+ Water Security 
+ Watershed Improvement 
+ Basics of Watersheds 
+ Nonpoint Source Plan 
+ Resources for Local Groups 
+ Stormwater 
+ Watershed Management Authorities 
+ Current Iowa WMAs 
+ Watershed Planning 
+ Management Plans 
+ Water Quality Improvement Plans 
+ Watershed Success 
+ Staff & Contacts 
+ Department of Natural Resources
+Footer Social Media Menu 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+Iowa DNR Customer Service 
+ 6200 Park Avenue 
+ Suite 200 
+ Des Moines , IA 50321 
+Phone 
+ 515-725-8200 
+How can we help? 
+ Share feedback with us 
+Footer Menu 
+Footer 
+ Contact DNR 
+ Newsroom 
+ Accessibility Assistance 
+ Archived Documents 
+Contact Menu 
+ Send Feedback 
+ © 2026 State of Iowa - Read our accessibility, data, privacy, and other policies .
+
+LINKS (label -> address):
+Skip to main content -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes
+Natural Resources License Plates -> https://www.iowadnr.gov/programs-services/natural-resources-license-plates
+Go Outdoors Iowa -> https://www.iowadnr.gov/about/go-outdoors-iowa
+License Vendors -> https://www.iowadnr.gov/about/license-vendors
+General Permit #4 -> https://www.iowadnr.gov/environmental-protection/water-quality/private-sewage-disposal-and-septage/general-permit-4
+General Permit #5 -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp5-miningprocessing
+General Permit #6 -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp6-water-wells
+General Permit #7 -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp7-pesticides
+General Permit #8 -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp8-hydrostatic-ballasting-water-lines
+General Permit #9 -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp9-dewatering-geothermal
+NPDES application forms -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-forms/npdes-permit-application-forms
+Wastewater Permit information Exchange (WWPIE) database -> https://programs.iowadnr.gov/wwpie/
+NPDES Databases page -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-databases
+NPDES Fees -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-fees
+pretreatment. -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/pretreatment
+treatment agreement -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/permittee-resources/treatment-agreements
+NPDES Permit Application Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-forms/npdes-permit-application-forms
+NPDES General Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits
+Wastewater Permit Information Exchange (WWPIE) -> https://programs.iowadnr.gov/wwpie/
+Current Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/current-permits
+Construction Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/construction-permits
+Water Use Draft & Final Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/water-supply-engineering/water-allocation-use/water-use-draft-final-permits
+General Permit 4 -> https://www.iowadnr.gov/environmental-protection/water-quality/private-sewage-disposal-and-septage/general-permit-4
+General Permit 6 and Well Construction Discharges -> https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program/general-permit-6-and-well-construction-discharges
+Private Well Construction Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/private-well-program/private-well-construction-permits
+MS4 Required Permitees -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/ms4-permittees
+Stormwater General Permit Database -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-general-permit-database
+Stormwater Permit Information -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+Permits, Guidance & Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information/permits-guidance-forms
+Wastewater Construction Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-construction/wastewater-construction-permits
+Land Application Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-construction/wastewater-construction-permits/land-application-permits
+Wastewater Permitting - NPDES -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes
+General Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits
+GP5 - Mining/Processing -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp5-miningprocessing
+GP6 - Water Wells -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp6-water-wells
+GP7 - Pesticides -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp7-pesticides
+GP8 - Hydrostatic, Ballasting & Water Lines -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp8-hydrostatic-ballasting-water-lines
+GP9 - Dewatering & Geothermal -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/general-permits/gp9-dewatering-geothermal
+NPDES Databases -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-databases
+NPDES Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-forms
+DMR Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-forms/dmr-forms
+NPDES Rules & Regulations -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-rules-regulations
+NPDES Staff & Contacts -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-staff-contacts
+Permittee Resources -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/permittee-resources
+Bacteria Sampling -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/permittee-resources/bacteria-sampling
+Treatment Agreements -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/permittee-resources/treatment-agreements
+Pretreatment -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/pretreatment

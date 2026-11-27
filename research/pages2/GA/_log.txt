@@ -1,0 +1,22 @@
+200 https://georgiawildlife.com/ 
+200 https://georgiawildlife.com/licenses-permits-passes/choose 
+200 https://georgiawildlife.com/licenses-permits-passes 
+200 https://georgiawildlife.com/hunting/huntereducation 
+200 https://georgiawildlife.com/become-an-instructor 
+200 http://georgiawildlife.com/hunting/huntereducation -> https://georgiawildlife.com/hunting/huntereducation 
+200 https://georgiawildlife.com/lifetimelicense 
+200 https://georgiawildlife.com/licenses-permits-passes/save 
+200 https://georgiawildlife.com/licenseplates 
+200 https://georgiawildlife.com/licenses-permits-passes/disability 
+200 https://www.fws.gov/service/buy-duck-stamp-or-e-stamp -> https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp 
+200 https://www.fws.gov/services/purchase-hunting-license 
+200 https://www.fws.gov/services/purchase-fishing-license 
+200 https://www.fws.gov/service/buy-duck-stamp-commemorative-products 
+200 https://fwp.mt.gov/buyandapply/hunting-licenses 
+200 https://gf.nd.gov/buy-apply 
+200 https://gf.nd.gov/licensing/resident 
+200 https://gf.nd.gov/licensing/nonresident 
+200 https://gf.nd.gov/watercraft/registration 
+200 https://fwp.mt.gov/buyandapply 
+200 https://fwp.mt.gov/buyandapply/fishinglicenses 

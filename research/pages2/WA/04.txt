@@ -1,0 +1,250 @@
+URL: https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+
+Reporting your harvest | Washington Department of Fish & Wildlife 
+ Skip to main content
+ Menu 
+ Search
+ Search 
+ Site search 
+ Home 
+ Close 
+Main navigation 
+ Home 
+ Species & Habitats 
+ Species in Washington 
+ Ecosystems in Washington 
+ Biodiversity in Washington 
+ Living with wildlife 
+ At-risk species 
+ Habitat recovery and protection 
+ Aquatic invasive species 
+ Wildlife diseases 
+ Amphibians and reptiles of Washington 
+ Marine toxic contaminants 
+ Wildlife viewing 
+ Climate change and sustainability 
+ Fishing & Shellfishing 
+ Fishing regulations 
+ Shellfishing regulations 
+ Places to go fishing 
+ Fishing and stocking reports 
+ Fishing and shellfishing basics 
+ Managing fish populations 
+ Tribal fishing 
+ Commercial fishing 
+ Fishing events 
+ Monofilament recovery and recycling program 
+ Where to buy Washington seafood 
+ Hunting 
+ Hunting seasons and regulations 
+ Managing game populations 
+ Hunting education and requirements 
+ Special hunt permits and raffles 
+ Places to go hunting 
+ Licenses & Permits 
+ Fishing and shellfishing licenses 
+ Hunting licenses 
+ Construction and environmental permits 
+ Parking and access passes 
+ License plates 
+ License dealers 
+ Commercial licensing 
+ Roadkill salvage permit 
+ Places to go 
+ Life Outdoors Report 
+ WDFW event calendar 
+ Alerts 
+ Wildlife areas 
+ Water access areas 
+ Clam, mussel, and oyster harvest 
+ Public fishing piers 
+ Salmon viewing locations 
+ Lowland lakes 
+ High lakes 
+ Marine areas 
+ License dealers 
+Top menu 
+ About WDFW 
+ Newsroom 
+ Get involved 
+ Civil Rights/Accessibility 
+ Hunting 
+ Hunting education and requirements 
+Reporting your harvest 
+ Reporting your harvest 
+ Wildlife Control Operators: New online reporting option now available! Review information available on this page under "Information for Wildlife Control Operators." 
+ Photo by Heather Curtis 
+Hunter harvest reporting allows the Washington Department of Fish and Wildlife (WDFW) to better manage game species throughout the state and set permit levels for upcoming seasons. This in turn allows for more hunting opportunities. 
+Hunter reports can be submitted online through WDFW's WILD licensing system . Do not mail* or email your hunter reports , as they will not be accepted and you will be assessed a $10 administrative fee for any unsubmitted mandatory (big game, turkey and some migratory bird) report. (* Exception: Migratory Bird Harvest Cards can be mailed. For more information, review the "Small game, pheasant, and migratory bird reporting information" section .) 
+If you hold a trapping license (recreational or commercial), or a Wildlife Control Operator (WCO) Certification, you can now submit your trapping activity online through WDFW's WILD System . Please note that there are two separate reports : one for licensed trapping and a separate one for Wildlife Control Operator (WCO) activity. Please review the "Information for Wildlife Control Operators" section for more information. 
+If you were required to submit a tooth as part of your harvest, you can use WDFW's tooth lookup tool to see results. 
+If you need additional assistance with hunter reporting, please contact the Wildlife Program by email , or by phone at 360-902-2515. 
+Tooth submission requirements 
+If you harvest a deer, black bear, cougar, bobcat, or moose in Washington, WDFW asks that you submit a tooth (or the lower jaw, for bobcat) from your harvested wildlife to help gather biological data. This helps biologists estimate population size, growth rate, health, and mortality rates of Washington's game populations. Learn more about tooth submission requirements and how to look up the age of your harvested wildlife by visiting our Tooth age lookup webpage . 
+Information for Wildlife Control Operators 
+If you hold a wildlife control operator (WCO) certification, you must submit a trapping activity report even if you did not capture, trap for, haze, deter, or otherwise control wildlife. 
+To add a harvest report entry for the 2025-2026 season, follow these steps: 
+The report will not be available to you unless your WCO certification is active in WILD. 
+If you already have a WILD profile, reach out to SpecialTrapping@dfw.wa.gov to validate your profile with your WCO certification. 
+If you don’t have a WILD profile, you can create one at fishhunt.dfw.wa.gov . 
+Once your account is created, please contact SpecialTrapping@dfw.wa.gov to validate your profile with your WCO certification. 
+Once active: 
+Log in to your WILD account at fishhunt.dfw.wa.gov . 
+You must "purchase" the survey on WILD to trigger the reporting option (there is no fee, but the system must register a “purchase” to work). 
+Select the Harvest Reporting link under the Licenses, Permits, Tags & Applications block. 
+Select Submit Report to the right of the harvest report you want to input an entry for. 
+Answer the questions provided, documenting one entry per species/location. 
+Once you have completed the entry, you can select Submit Another at any point during the harvest submission timeframe (April 1 – March 31) to input another entry or select View to see all previous entries. 
+Edits cannot be made to previous entries after the entry was originally input, with one exception: if you report that you did not hunt for a species (or species group), you can edit that response any time during the reporting timeframe to add hunting activity. 
+Deadline to “purchase” the online report on WILD is March 31, 2026. 
+Deadline to submit reports is April 20, 2026. 
+Remember that all WCOs must report their trapping activity by April 20 or will be considered noncompliant (WAC 220-440-120). Failure to report trapping activity is an infraction punishable under RCW 77.15.160. Starting in 2026, the Department will be examining report compliance and will contact those in violation of this rule with intent to administer incremental warning, probation, and revocation for continued non-compliance. 
+Special permit hunt reporting information 
+My special permit hunt extends beyond the January 31 deadline. When do I need to submit that hunter report? 
+If you drew a special hunt that extends beyond the January 31 deadline, you must report your hunting activity for that hunt within ten days of the close of that season. 
+You will still need to submit reports for all of your other hunts by the deadline date. 
+How do I submit my hunter report if my special permit hunt dates overlap the general season? 
+Please do not double report your hunting activity. You want to report your hunting effort and harvest only under the correct category. 
+For example, if your deer special permit overlaps with the general season dates for the same Game Management Unit (GMU), you will have opportunity to harvest under either category (your special permit or the general season). If you harvest a deer under the special permit restrictions, you will want to report that harvest under the special permit category. To report your general season activity, you would enter that you did not harvest, but would still report the number of general season days in the GMUs you hunted the most.. 
+If you were to harvest under the general season rules, you would report under the general season category and say that you did not harvest under the special permit. However, you would still enter the number of days you hunted the permit. 
+Big game and turkey reporting information 
+How can I submit my big game or turkey hunter reports? 
+Hunter reports can be submitted online through WDFW's WILD licensing system . Hunters will need to create an account with a user name and password before they are able to report online. 
+The deadline for big game and turkey reporting is Jan. 31. After the deadline date, the system will not allow you to report. Failure to report by the deadline will cause a $10 administrative fee to be assessed. 
+If I hunt in a deer or elk area, what location do I submit for my hunter report? 
+You would report the Game Management Unit (GMU) number where the deer or elk area is located. Use the Hunt Planner webmap to help figure out the GMU. 
+How do I submit my cougar report? 
+Like other big game hunter reports, you must report your cougar hunting activity online through the WILD system. Cougar reporting is required if you purchased a cougar tag, regardless of whether or not you hunted or harvested a cougar. 
+For season information, hunter requirements, mandatory reporting, and hide sealing information, please visit our cougar hunting webpage . 
+Small game, pheasant, and migratory bird reporting information 
+How do I submit my small game license, western Washington pheasant license, and Migratory Bird Permit reports? 
+If you have a small game license, western Washington pheasant license, or migratory bird permit, you can now complete your harvest reports in your online WILD account through WDFW's WILD licensing system . 
+You can submit reports for these licenses from Sept 1, 2025 to March 31, 2026. You can continue to add additional hunting days, species, locations, and harvests throughout the reporting timeframe as a log. At the end of the reporting timeframe (March 31), all entries will be automatically submitted. 
+To add a harvest report entry, follow these steps: 
+Log in to your WILD account at fishhunt.dfw.wa.gov . 
+Select the Harvest Reporting link under the Licenses, Permits, Tags & Applications block 
+Select Submit Report to the right of the harvest report you want to input an entry for 
+Answer the questions provided, documenting one entry per species/location. 
+Once you have completed the entry, you can select Submit Another at any point during the harvest submission timeframe (Sept 1- March 31) to input another entry or select View to see all previous entries 
+Edits cannot be made to previous entries after day the entry was originally input, with one exception: if you report that you did not hunt for a species (or species group), you can edit that response any time during the reporting timeframe to add hunting activity. 
+How can I submit my Migratory Bird harvest cards? 
+You must report band-tailed pigeon, southwest Canada goose, brant, sea duck, and snow goose harvest cards by deadline dates either online through WDFW's WILD licensing system or by mail to:
+WDFW Waterfowl Section
+PO Box 43141
+Olympia, WA 98504 
+If you mail your reports, they must be postmarked by the deadline date. 
+Report deadline dates can be found on the WDFW website . 
+Licensed trapping reporting information 
+How do I report my licensed trapping activity? 
+If you have a recreational or commercial trapping license, you can now complete your harvest reporting surveys in your online WILD accounts . 
+These surveys will be available for trapping license holders annually starting Nov. 1 until twenty days after the close of that trapping season. Trappers can add to their reporting survey throughout the reporting timeframe as a log. At the end of the reporting time frame, all entries will be automatically submitted. Please update the surveys fully by April 20 annually to ensure your report is accurate. 
+Please note: Wildlife Control Operators (WCO) must submit a separate report for their WCO activity. Please review the "Information for Wildlife Control Operators" section for more information. 
+To add a licensed trapper report entry, follow these steps: 
+Log in to your WILD account at fishhunt.dfw.wa.gov . 
+Select the Harvest Reporting link under the Licenses, Permits, Tags & Applications block 
+Select Submit Report to the right of the harvest report you want to input an entry for 
+Answer the questions provided, documenting one entry per species/location. 
+Once you have completed the entry, you can select Submit Another at any point during the harvest submission timeframe (Nov 1- April 20) to input another entry or select View to see all previous entries 
+Edits cannot be made to previous entries after the day the entry was originally input 
+ Edit exception: If you answer “No” to the first question “Did you trap…” but end up trapping later in the season, you can edit the “No” answer to “Yes” anytime during the harvest reporting timeframe. 
+Remember that all trappers purchasing a license must report their trapping activity by April 20, or they will be considered noncompliant (WAC 220-417-020). Failure to report trapping activity is an infraction, punishable under RCW 77.15.160. 
+Frequently asked questions 
+Do I need to submit a report even if I didn't hunt? 
+Reporting even when you did not hunt or harvest provides critical information for estimating total harvest and hunting effort. These reports are just as important as reports of harvest. 
+If you purchased a hunting license and tag(s) or permits for big game, turkey, or migratory birds, you must submit a hunter report even if you did not hunt. Failing to report by the deadline will result in a $10 administrative fee for mandatory big game, turkey, and migratory bird reports. 
+Can I submit my hunter report after the deadline? 
+You cannot report after the deadline. The deadline is important in order to give WDFW time to collate the data, develop preliminary reports, and provide the information to department biologists across the state to set permit levels for the coming hunting season. Permit recommendations are presented to the public and a hearing is conducted in early March each year with adoption by the Fish and Wildlife Commission scheduled for early April. These timelines are tight. 
+Following the reporting deadline, WDFW conducts a telephone survey of randomly selected individuals who failed to report their hunting activity by the deadline. It is the random nature of the survey that allows WDFW to accurately estimate hunter effort, harvest, and success rates compared to previous years. While reports provided by hunters before the deadline are critical, once the deadline passes, WDFW no longer accepts sporadic reports because they reduce the statistical strength of the harvest estimate. 
+For this reason, you still may be contacted for information in a subsequent hunter survey. If so, WDFW would appreciate you taking the time to participate in this phone survey, even though it is not a substitute for the hunter reporting requirement and will not release you from the $10 administrative fee for big game, turkey, or migratory bird reports. WDFW strongly encourages you to submit your reports on time because it is important for management of wildlife in Washington and support for hunting opportunity. 
+Why impose a fee for failure to report? 
+The hunter report administrative fee encourages hunter reporting. Hunter reports are important for improving the accuracy of harvest statistics and providing information to WDFW biologists across the state so they can prepare for setting permit levels for the coming hunting season. 
+For more information on the hunter report fee, see WAC 220-413-100 . 
+Can I fix a mistake on my hunter report? 
+If you made a mistake on your hunter report, contact the Wildlife Program before the deadline date so your report information can be adjusted. You can reach the Wildlife Program by email , or by phone at 360-902-2515. 
+How do I challenge the hunter report fee? 
+If you believe you have been assessed the hunter report administrative fee in error, please contact the Wildlife Program by email , or by phone at 360-902-2515. 
+If I paid a hunter report fee, do I still need to submit a report? 
+You will not be able to submit a report after the deadline date. If you pay the hunter report administrative fee, you have missed the deadline and are no longer required to report for that season's hunting activity.
+WDFW encourages you to report on all future hunting activity because it is important for the management of wildlife and hunting opportunity. 
+How can I check my hunter reports? 
+You can check your hunter report information through WDFW's WILD licensing system . Log in to your account and click the hunter reporting link to see your reporting record. 
+After reporting successfully, you will receive a confirmation number. Write down this confirmation number and treat it like a receipt. 
+If you need additional assistance with hunter reporting, please contact the Wildlife Program by email , or by phone at 360-902-2515. 
+Why did the system not find my record when I tried to report? 
+There are a number of reasons this might occur. The most common error is the result of information being entered incorrectly at the point of license sale. If you find a mistake in your information, submit your hunter report by logging in with the incorrect information on your license. When you finish your report, contact the WDFW Licensing Division to update your profile. 
+You can contact WDFW Licensing by email , or by phone at 360-902-2464. If you find no errors and are still having problems with the reporting system, please contact the Wildlife Program by email , or by phone at 360-902-2515. 
+Why did I receive a notice to complete my hunter reports when I already completed all my reports? 
+There are several reasons this might have occurred. The three most common reasons are: 
+You completed your report after we created the notice. Check the date of the notice to verify. 
+Your report did not go through correctly. 
+Another hunter uses the same email address. 
+You can verify or submit hunter reports through WDFW's WILD licensing system . If you need additional assistance with hunter reporting, please contact the Wildlife Program by email , or by phone at 360-902-2515. 
+Why do I have multiple hunter reports due for some species? 
+You must report on each special permit and each additional tag purchased. This results in multiple reports for certain species. For example, if you drew both a quality deer and second deer special permit, you would owe hunter reports for your general season deer tag, the quality deer special permit, and the second deer special permit. 
+Why do I not see all of my transport tags listed when trying to submit my hunter reports? 
+There are several reasons this might be the case, but the most common include: 
+You bought a hunting package, but did not pick up your transport tag. 
+You have more than one WILD ID number in the system and you purchased your transport tags under a second number. For assistance in fixing this, contact WDFW Licensing by email at licensing@dfw.wa.gov or by phone at 360-902-2464. 
+ Also in this section 
+Hunting 
+ Hunting seasons and regulations 
+ Managing game populations 
+ Hunting education and requirements 
+ Special hunt permits and raffles 
+ Places to go hunting 
+Top tasks 
+ Log in to the WILD licensing website 
+ Get razor clam information 
+ Find a wildlife area 
+ Event calendar 
+ Submit a photo 
+ Report a website error 
+About WDFW 
+ Contact us 
+ Regional offices 
+ Enforcement 
+ Media resources 
+ Fish and Wildlife Commission 
+ Public Records Requests 
+ Jobs at WDFW 
+ Rule making 
+ Website accessibility 
+ Recursos en Español 
+ Request translations or interpretation 
+Stay connected 
+ WDFW on Facebook 
+ @TheWDFW on Instagram 
+ WDFW Police on Facebook 
+ @WDFW on Twitter 
+ TheWDFW on YouTube 
+ WDFW Blog on Medium 
+ Join our email lists 
+ WDFW on LinkedIn 
+ &copy; 2026 All rights reserved.
+
+LINKS (label -> address):
+Skip to main content -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Where to buy Washington seafood -> https://wdfw.wa.gov/fishing/where-to-buy-local-seafood
+Hunting education and requirements -> https://wdfw.wa.gov/hunting/requirements
+Special hunt permits and raffles -> https://wdfw.wa.gov/hunting/special-hunts
+Licenses & Permits -> https://wdfw.wa.gov/licenses
+Fishing and shellfishing licenses -> https://wdfw.wa.gov/licenses/fishing
+Hunting licenses -> https://wdfw.wa.gov/licenses/hunting
+Construction and environmental permits -> https://wdfw.wa.gov/licenses/environmental
+Parking and access passes -> https://wdfw.wa.gov/licenses/parking
+License plates -> https://wdfw.wa.gov/licenses/license-plates
+License dealers -> https://wdfw.wa.gov/licenses/dealers
+Commercial licensing -> https://wdfw.wa.gov/licenses/commercial
+Roadkill salvage permit -> https://wdfw.wa.gov/licenses/roadkill-salvage
+WILD licensing system -> https://fishhunt.dfw.wa.gov/
+"Small game, pheasant, and migratory bird reporting information" section -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+"Information for Wildlife Control Operators" section -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+tooth lookup tool -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting/tooth-lookup
+Tooth submission requirements -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Tooth age lookup webpage -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting/tooth-lookup
+Information for Wildlife Control Operators -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Special permit hunt reporting information -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Big game and turkey reporting information -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Small game, pheasant, and migratory bird reporting information -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Licensed trapping reporting information -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting
+Frequently asked questions -> https://wdfw.wa.gov/hunting/requirements/harvest-reporting

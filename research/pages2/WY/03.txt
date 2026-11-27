@@ -1,0 +1,597 @@
+URL: https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+
+Hunter Education Exemption | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ Hunter Education Exemption
+ Anyone born on or after January 1, 1966, must complete a hunter education course to hunt with a firearm in Wyoming. They must carry proof of that hunter education with them in the field while hunting. 
+Anyone born before January 1, 1966, does not need hunter education to hunt with a firearm in Wyoming, except for hunting in Teton National Park and the Elk National Refuge. A few more exemptions to the hunter education requirement can be found below.
+ Home 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Exemption 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Types of hunter education exemptions 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Accepted Proof of Hunter Education Certificates
+ Click this option if you are curious if your hunter education from a different state, province, or country is valid in Wyoming. 
+ Learn more
+ Hunter Education Temporary Exception
+ Click this option if you are trying to hunt in Wyoming but weren&#039;t able to take hunter education and can&#039;t find any available classes before you need to hunt. 
+ Learn more
+ Law Enforcement and Military Exemption
+ Click this option if you are an active or retired Wyoming peace officer. Also click here if you are an active, retired, or honorably discharged member of the military. 
+ Learn more
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Accepted proof of hunter education certificates 
+ Wyoming Game and Fish will accept any original, duplicate or replacement hunter education certificate or card issued by : 
+A wildlife agency from any U.S. state, Guam and Puerto Rico. 
+A Minnesota driver's license with a hunter education number endorsement on the back. 
+A Missouri Conservation Heritage Card with a hunter education number printed on the lower left corner. 
+Canadian provinces or Mexican states. 
+ For hunters who have a hunter education certificate issued from another state, Wyoming Game and Fish can permanently validate your out-of-state hunter education certificate. 
+In order to get your out-of-state hunter education certificate validated at this time: 
+You must bring a physical or digital copy of your out-of-state hunter education certificate to a regional Game and Fish office to be verified by Game and Fish staff in person. 
+The physical or digital copy must have the state wildlife agency seal and a certificate number. 
+A hunting license from another state is not sufficient unless there is an indication that you have a hunter education certificate printed on that license. 
+Game and Fish personnel will add your out-of-state hunter education certificate record to your Game and Fish Dashboard . 
+This will also print on your Wyoming hunting licenses in the future, which will suffice as proof in the field while you are hunting in Wyoming. 
+You must carry proof of your hunter education certificate in the field while hunting in Wyoming. 
+Wyoming does NOT require proof of hunter education to apply or buy a hunting license or preference point. 
+ Wyoming Game and Fish also accepts hunter education certificates from various countries. 
+Please email wgfhuntered@wyo.gov to see if your country is accepted for valid hunter education in Wyoming. 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Hunter Education Temporary Exception 
+The Hunter Education Temporary Exception (HETE) is a one-year exception to individuals who have not taken a hunter education course yet. 
+Wyoming's temporary exception allows a person who still needs to earn their hunter education certification to hunt while accompanied by a hunting mentor. This temporary exception creates opportunities for those interested in hunting to experience a hunt before committing to the hunter education coursework, while being mentored by a hunter who has a hunter education certificate. 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Who can be a Hunter Mentee or Mentor? 
+ Mentee
+ Mentor
+Anyone who plans to hunt in Wyoming may participate in the hunter education temporary exception. A mentee can hunt for any species with appropriate licenses but must be at least 12 years of age to hunt big game in Wyoming. A mentee shall apply for one special authorization valid for one year from the issue date. A mentee can hunt with multiple mentors when enrolled with special authorization as long as the mentors meet the above-listed requirements. A new copy of the special authorization shall be printed out and signed by each mentor. After enrolling in the HETE, the mentees are encouraged to check the Game and Fish website hunter education course schedule to enroll in a class so they may continue with a lifetime of hunting.
+If the hunter mentee is under 18, he or she must obtain parental/guardian permission to apply for special authorization. The mentee must always carry the special authorization certificate while hunting, just as hunters must carry their hunter education cards. The hunter mentee is also responsible for obtaining all necessary licenses, stamps or permits for the hunt. 
+Serving as a hunter mentor is a great way to recruit new hunters and provides seasoned hunters with a way to give back to the hunting community. Being a mentor can be a great experience, but it carries some responsibilities. Mentors should be prepared to provide a safe and memorable first-time hunting experience by conducting themselves in a safe, legal, ethical, and responsible manner at all times. The mentor is responsible for ensuring his or her mentee hunter understands the appropriate hunting regulations, safe hunting practices, and ethical considerations during any mentored hunting experience.
+ To qualify as a mentor in the Wyoming Hunter Education Temporary Exception, the mentor must: 
+Be at least 18 years of age. 
+Possess a valid hunter education certificate while in the field with the mentee. 
+Possess a current and valid Wyoming hunting license while in the field with the mentee. 
+Sign the mentee's special authorization certificate. 
+Document the hunting license type/number on the mentee's special authorization certificate. 
+Supervise only one (1) hunter mentee at a time in the field (a family member may mentor multiple immediate family members). 
+Maintain direct supervision (within sight and direct voice contact) of the hunter mentee at all times while in the field. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Register for the Hunter Education Temporary Exception 
+The HETE program is free, immediate, and must be completed online. 
+To register for HETE, the hunter MENTEE must complete the application using the link below. 
+Once the information is entered and the MENTEE is registered, the MENTEE must: 
+Print the special authorization certificate. 
+Sign the special authorization certificate. 
+The MENTOR must: 
+Sign the special authorization 
+Provide their hunting license type and number 
+Provide their hunter education certificate number. 
+The mentee's legal guardian if the mentee is under 18. The signed special authorization certificate must be carried by the mentee while hunting. 
+If you misplaced your certificate, a Duplicate HMP certificates can be reprinted through the same system at no charge. Find my HETE certificate . 
+This special authorization is not valid to hunt in Elk Hunt Areas 75 and 79. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Apply for the Hunter Education Temporary Exception 
+Image 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Law Enforcement and Military Exemption
+The following individuals qualify for a hunter education exemption: 
+An active member of the armed forces of the United States 
+An honorably discharged member or veteran 
+An active Wyoming peace officer 
+A retired Wyoming peace officer 
+Individuals may be asked to provide credentials, including a military identification card, DD214 form, peace officer credentials or retired officer documentation. 
+To apply for the Law Enforcement or Military exemption: 
+Click on the link below to get the application. 
+Fill out and print the application. 
+Sign the application. 
+Drop off the application at a Regional Game and Fish Office in CASPER, CODY, GREEN RIVER, JACKSON, LANDER, LARAMIE, PINEDALE, SHERIDAN or CHEYENNE HEADQUARTERS. 
+OR mail the original application with wet signature to: Wyoming Game and Fish Deapertment, License Section, 5400 Bishop Blvd, Cheyenne, WY, 82006-0001. 
+ Hunter Education Exemption Application form
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+
+LINKS (label -> address):
+Skip to main content -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Apply or Buy -> https://wgfd.wyo.gov/licenses-applications
+Gov Wild Bison Raffle -> https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle
+Super Tag Raffle -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Licenses & Applications -> https://wgfd.wyo.gov/licenses-applications
+Application Dates & Deadlines -> https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines
+Application Process -> https://wgfd.wyo.gov/licenses-applications/application-process
+Draw Results & Odds -> https://wgfd.wyo.gov/licenses-applications/draw-results-odds
+License Fee List -> https://wgfd.wyo.gov/licenses-applications/license-fee-list
+Leftover Licenses -> https://wgfd.wyo.gov/licenses-applications/leftover-licenses
+User Account Information -> https://wgfd.wyo.gov/licenses-applications/user-account-information
+Governor and Commissioner Licenses -> https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+Shooting Range Grant Application -> https://wgfd.wyo.gov/licenses-applications/shooting-range-grants
+Licensing for Veterans -> https://wgfd.wyo.gov/licenses-applications/licensing-veterans
+Landowner Licenses -> https://wgfd.wyo.gov/licenses-applications/landowner-licenses
+License Selling Agents -> https://wgfd.wyo.gov/licenses-applications/license-selling-agents
+Am I a Wyoming Resident -> https://wgfd.wyo.gov/licenses-applications/am-i-wyoming-resident
+Super Tag -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Permits -> https://wgfd.wyo.gov/licenses-applications/permits
+Falconry Permits -> https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits
+Permit Form & Applications -> https://wgfd.wyo.gov/licenses-applications/permits/permit-forms-applications
+Possessing Wildlife -> https://wgfd.wyo.gov/licenses-applications/permits/possessing-wildlife
+Roadkill Collection -> https://wgfd.wyo.gov/licenses-applications/permits/roadkill-collection
+FAQs -> https://wgfd.wyo.gov/licenses-applications/licensing-and-applications-faqs
+What do I Need to Hunt? -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Purchase a Fishing License -> https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx
+Purchase an AIS Decal -> https://wgfapps.wyo.gov/elso/elsoaiswelcome.aspx
+Hunter Education -> https://wgfd.wyo.gov/education-camps/hunter-education
+Hunter Education Courses -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-courses
+Hunter Education Exemptions -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Replacement Hunter Education Card -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-cards
+Become a Hunter Education Instructor -> https://wgfd.wyo.gov/education-camps/hunter-education/become-hunter-education-instructor
+Bowhunter Education -> https://wgfd.wyo.gov/education-camps/bowhunter-education
+Hunter Education in Schools Program -> https://wgfd.wyo.gov/education-camps/conservation-education/conservation-education-schools/hunter-education-schools
+Licenses & Applications Overview -> https://wgfd.wyo.gov/licenses-applications
+Permits Overview -> https://wgfd.wyo.gov/licenses-applications/permits
+Hunter Education Overview -> https://wgfd.wyo.gov/education-camps/hunter-education
+Learn more -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Find my HETE certificate -> https://wgfapps.wyo.gov/huntermentor/application/frmConfirmation.aspx
+Apply for the Hunter Education Temporary Exception -> https://wgfapps.wyo.gov/huntermentor/application/frmMainPage.aspx
+Hunter Education Exemption Application form -> https://wgfd.wyo.gov/sites/default/files/content/PDF/Licensing/WGFD_HunterSafetyExemption_App.pdf

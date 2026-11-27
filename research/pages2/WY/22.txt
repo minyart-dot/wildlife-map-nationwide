@@ -1,0 +1,580 @@
+URL: https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+
+Commissioner and Governor Licenses | Wyoming Game & Fish Department 
+ Skip to main content
+ {
+ container.style.height = height;
+ console.log('height:' + height);
+ console.log(parentContainer);
+ console.log(parentContainer.classList);
+ console.log(grandParentContainer);
+ console.log(grandParentContainer.classList);
+ if (parentContainer.classList.contains('active')) {
+ console.log('parent is active');
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ console.log('parentHeight:' + parentHeight);
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ console.log('grandParentContainer:' + grandParentHeight);
+ }, 800);
+ }
+ }, 0)
+ /** Slide up. */
+ } else {
+ /** Set the height as 0px to trigger the slide up animation. */
+ container.style.height = '0px'
+ if (parentContainer.classList.contains('active')) {
+ parentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var parentHeight = parentContainer.children[0].offsetHeight + 'px';
+ parentContainer.style.height = parentHeight;
+ }, 500);
+ }
+ if (grandParentContainer.classList.contains('active')) {
+ grandParentContainer.style.height = 'auto';
+ setTimeout(() => {
+ var grandParentHeight = grandParentContainer.children[0].offsetHeight + 'px';
+ grandParentContainer.style.height = grandParentHeight;
+ }, 800);
+ }
+ /** Remove the `active` class when the animation ends. */
+ container.addEventListener('transitionend', () => {
+ container.classList.remove('active')
+ }, {once: true})
+ }
+ }
+ }">
+Sign In 
+ Apply or Buy
+ Apply or Buy
+ News & Events 
+ Regional Information 
+ Casper Region 
+ Cody Region 
+ Green River Region 
+ Jackson Region 
+ Lander Region 
+ Laramie Region 
+ Pinedale Region 
+ Sheridan Region 
+ Regulations 
+ Get Involved 
+ Public Input 
+ Commission 
+ Season Setting 
+ Volunteer 
+ Public Working Groups 
+ Contests & Awards 
+ Conservation Stamp Art Show 
+ Hall of Fame 
+ Landowner of the Year 
+ Photo Contests 
+ Raffles 
+ Gov Wild Bison Raffle 
+ Super Tag Raffle 
+Sign In 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications 
+ Application Dates & Deadlines 
+ Application Process 
+ Draw Results & Odds 
+ License Fee List 
+ Leftover Licenses 
+ User Account Information 
+ Governor and Commissioner Licenses 
+ Shooting Range Grant Application 
+ Licensing for Veterans 
+ Landowner Licenses 
+ License Selling Agents 
+ Am I a Wyoming Resident 
+ Super Tag 
+ Permits 
+ Falconry Permits 
+ Permit Form & Applications 
+ Possessing Wildlife 
+ Roadkill Collection 
+ FAQs 
+ Hunting & Trapping 
+ What do I Need to Hunt? 
+ Carcass Disposal Sites 
+ Hunt Planner 
+ Trapping 
+ Recreationists 
+ Trappers 
+ Harvest Reports & Surveys 
+ Job Completion Reports 
+ Preference Points 
+ Trophy Game Harvest Limits 
+ Wild Bison Hunting Information 
+ FAQs 
+ Tooth Aging 
+ Fishing & Boating 
+ Purchase a Fishing License 
+ Fishing Regulations 
+ Places to Fish in Wyoming 
+ Fish Stocking Report 
+ Fishing Challenges 
+ Wyoming Cutt-Slam 
+ XStream Angler 
+ Master Angler 
+ Youth Fishing Challenges 
+ Boating & Watercraft 
+ Aquatic Invasive Species Prevention 
+ AIS Boating & Decal Information 
+ Purchase an AIS Decal 
+ AIS Inspection Locations 
+ Fish Hatcheries 
+ Fish of Wyoming 
+ Fish Consumption Advice 
+ State Record Fish 
+ Fishing in the Heat 
+ Fishing News 
+ Private Fish Stocking 
+ Fishing Contests 
+ Live Baitfish 
+ Stream Categorization 
+ Fishing Outfitters and Guides 
+ FAQs 
+ Public Access 
+ Wildlife Habitat Management Areas 
+ Public Access Areas 
+ Fire Bans on Game and Fish Land 
+ Hunter Landowner Assistance Program 
+ Walk-In Area Rules 
+ Walk-In Fishing 
+ Walk-In Hunting 
+ Hunter Management Areas 
+ National Elk Refuge Hunting 
+ Access Yes Reports 
+ Access Summary 
+ Donate to Access Yes 
+ Wyoming Wildlife 
+ Large Carnivore 
+ Bear Wise Wyoming 
+ How to React in an Encounter 
+ Camping in Bear Country 
+ Hunting & Fishing in Bear Country 
+ Living in Bear Country 
+ Black Bears in Wyoming 
+ Grizzly Bears in Wyoming 
+ Mountain Lions in Wyoming 
+ Wolves in Wyoming 
+ Nongame Wildlife 
+ Wildlife Disease and Health 
+ Brucellosis 
+ Chronic Wasting Disease 
+ Carcass Disposal 
+ Chronic Wasting Disease Testing 
+ Movement Matters 
+ Big Game Migration 
+ Wildlife Crossings 
+ Fish Passage 
+ Urban & Nuisance Wildlife 
+ Species in Wyoming 
+ Wyoming State Wildlife Action Plan 
+ Wyoming Wildlife Magazine 
+ Sage-Grouse Management 
+ Sage-Grouse Executive Order 
+ Sage-Grouse Data 
+ Sage-Grouse Lek Viewing Guide 
+ Handbook of Biological Techniques 
+ FAQs 
+ Education & Camps 
+ Hunter Education 
+ Hunter Education Courses 
+ Hunter Education Exemptions 
+ Replacement Hunter Education Card 
+ Become a Hunter Education Instructor 
+ FAQs 
+ Bowhunter Education 
+ Conservation Education 
+ Inspire a Kid 
+ Conservation Education in Schools 
+ Conservation Crates 
+ Hunter Education in Schools Program 
+ Trout in the Classroom 
+ Project Wild 
+ National Archery in the Schools Program 
+ Request a Program or Event 
+ Camps 
+ Becoming an Outdoors-Woman 
+ Family Camps 
+ Youth Camps 
+ Collegiate Programs 
+ Wyoming Collegiate Conservation Academy 
+ WY Hunt Fish 
+ WY Hunt Fish Programs 
+main 
+ Search 
+ Filter by Content Type 
+ All Page Directors Column Event Hunt Forecast News Public Access: HMA Public Access: Public Access Areas Public Access: Wildlife Habitat Management Area Public Access: Walk in Fishing Public Access: Walk in Hunting Species Profiles Wyoming Wildlife Story 
+ Licenses & Applications
+ Licenses & Applications Overview
+ Application Dates & Deadlines
+ Application Process
+ Draw Results & Odds
+ License Fee List
+ Leftover Licenses
+ User Account Information
+ Governor and Commissioner Licenses
+ Shooting Range Grant Application
+ Licensing for Veterans
+ Landowner Licenses
+ License Selling Agents
+ Am I a Wyoming Resident
+ Super Tag
+ Permits
+ Permits Overview
+ Falconry Permits
+ Permit Form & Applications
+ Possessing Wildlife
+ Roadkill Collection
+ FAQs
+ Hunting & Trapping
+ Hunting & Trapping Overview
+ What do I Need to Hunt?
+ Carcass Disposal Sites
+ Hunt Planner
+ Trapping
+ Trapping Overview
+ Recreationists
+ Trappers
+ Harvest Reports & Surveys
+ Job Completion Reports
+ Preference Points
+ Trophy Game Harvest Limits
+ Wild Bison Hunting Information
+ FAQs
+ Tooth Aging
+ Fishing & Boating
+ Fishing & Boating Overview
+ Purchase a Fishing License
+ Fishing Regulations
+ Places to Fish in Wyoming
+ Fish Stocking Report
+ Fishing Challenges
+ Fishing Challenges Overview
+ Wyoming Cutt-Slam
+ XStream Angler
+ Master Angler
+ Youth Fishing Challenges
+ Boating & Watercraft
+ Aquatic Invasive Species Prevention
+ Aquatic Invasive Species Prevention Overview
+ AIS Boating & Decal Information
+ Purchase an AIS Decal
+ AIS Inspection Locations
+ Fish Hatcheries
+ Fish of Wyoming
+ Fish Consumption Advice
+ State Record Fish
+ Fishing in the Heat
+ Fishing News
+ Private Fish Stocking
+ Fishing Contests
+ Live Baitfish
+ Stream Categorization
+ Fishing Outfitters and Guides
+ FAQs
+ Public Access
+ Public Access Overview
+ Wildlife Habitat Management Areas
+ Public Access Areas
+ Fire Bans on Game and Fish Land
+ Hunter Landowner Assistance Program
+ Walk-In Area Rules
+ Walk-In Fishing
+ Walk-In Hunting
+ Hunter Management Areas
+ National Elk Refuge Hunting
+ Access Yes Reports
+ Access Summary
+ Donate to Access Yes
+ Wyoming Wildlife
+ Wyoming Wildlife Overview
+ Large Carnivore
+ Large Carnivore Overview
+ Bear Wise Wyoming
+ Bear Wise Wyoming Overview
+ How to React in an Encounter
+ Camping in Bear Country
+ Hunting & Fishing in Bear Country
+ Living in Bear Country
+ Black Bears in Wyoming
+ Grizzly Bears in Wyoming
+ Mountain Lions in Wyoming
+ Wolves in Wyoming
+ Nongame Wildlife
+ Wildlife Disease and Health
+ Wildlife Disease and Health Overview
+ Brucellosis
+ Chronic Wasting Disease
+ Chronic Wasting Disease Overview
+ Carcass Disposal
+ Chronic Wasting Disease Testing
+ Movement Matters
+ Movement Matters Overview
+ Big Game Migration
+ Wildlife Crossings
+ Fish Passage
+ Urban & Nuisance Wildlife
+ Species in Wyoming
+ Wyoming State Wildlife Action Plan
+ Wyoming Wildlife Magazine
+ Sage-Grouse Management
+ Sage-Grouse Management Overview
+ Sage-Grouse Executive Order
+ Sage-Grouse Data
+ Sage-Grouse Lek Viewing Guide
+ Handbook of Biological Techniques
+ FAQs
+ Education & Camps
+ Education & Camps Overview
+ Hunter Education
+ Hunter Education Overview
+ Hunter Education Courses
+ Hunter Education Exemptions
+ Replacement Hunter Education Card
+ Become a Hunter Education Instructor
+ FAQs
+ Bowhunter Education
+ Conservation Education
+ Conservation Education Overview
+ Inspire a Kid
+ Conservation Education in Schools
+ Conservation Education in Schools Overview
+ Conservation Crates
+ Hunter Education in Schools Program
+ Trout in the Classroom
+ Project Wild
+ National Archery in the Schools Program
+ Request a Program or Event
+ Camps
+ Camps Overview
+ Becoming an Outdoors-Woman
+ Family Camps
+ Youth Camps
+ Collegiate Programs
+ Collegiate Programs Overview
+ Wyoming Collegiate Conservation Academy
+ WY Hunt Fish
+ WY Hunt Fish Overview
+ WY Hunt Fish Programs
+main 
+ News & Events
+ Regional Information
+ Regional Information Overview
+ Casper Region
+ Cody Region
+ Green River Region
+ Jackson Region
+ Lander Region
+ Laramie Region
+ Pinedale Region
+ Sheridan Region
+ Regulations
+ Get Involved
+ Get Involved Overview
+ Public Input
+ Public Input Overview
+ Commission
+ Season Setting
+ Volunteer
+ Public Working Groups
+ Contests & Awards
+ Contests & Awards Overview
+ Conservation Stamp Art Show
+ Hall of Fame
+ Landowner of the Year
+ Photo Contests
+ Raffles
+ Raffles Overview
+ Gov Wild Bison Raffle
+ Super Tag Raffle
+ Commissioner and Governor’s License Information
+Access information to learn about the Commissioner and Governor’s License below. 
+ Home 
+ Licenses & Applications 
+ Commissioner and Governor Licenses 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Commissioner License Authorizations
+Each appointed commissioner may cause to be issued at cost not more than a total of eight (8) elk, deer, or antelope designated licenses per year. 
+ Download Commissioner Licenses Information
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Governor’s Licenses
+At the request of the governor, the commission shall annually issue up to twenty five (25) complimentary hunting and (25) complimentary fishing licenses. Not more than five (5) bighorn sheep, five (5) moose and five (5) wild bison licenses shall be issued in one calendar year. 
+ Learn more
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Commissioner Complimentary Licenses 
+ Chapter 44, Section 12 
+Wyoming statutes provide that each appointed commissioner may cause, through the issuance of license authorizations to nonprofit charitable organizations, to be issued at full price, complimentary elk, deer, or antelope licenses. All big game licenses authorized under this section are valid for a specific region or hunt area as designated by the license holder at the time of application. Holders of Commissioner Complimentary licenses shall be exempt from the provisions in this Chapter limiting the number of licenses an individual can possess in any one calendar year. As a condition to issuance of a Commissioner Complimentary license, the Department shall require an authorized officer of the recipient organization to certify under penalty of law that the respective organization is a non-profit, charitable organization as defined in this regulation and eligible to receive the Commissioner Complimentary license authorization. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Commission Licenses
+ Commission Licenses for 2027 
+ Commission Licenses for 2026 
+ Commission Licenses for 2025 
+ Commission Licenses for 2024 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Image 
+ Wyoming Governor&#039;s Big Game License Coalition
+Application 
+ The 2026 application period: 
+ December 1, 2025 - January 31, 2026 
+ All applications (and attachments) need to be submitted via email to wgf-wgbglcgrants@wyo.gov. 
+ Grant Report Form 
+ 2026 WGBGLC - Funded Projects 
+ 2027 Governor's License Sale Dates and Venues will be posted after the election for the new Governor. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Coalition Partners
+Mule Deer Foundation
+Muley Fanatics Foundation
+Rocky Mountain Elk Foundation
+Wyoming Wild Sheep Foundation
+ Members
+Mule Deer Foundation
+Muley Fanatics Foundation
+Rocky Mountain Elk Foundation
+Wyoming Wild Sheep Foundation
+Wyoming Game and Fish Department
+Wyoming Wildlife Federation
+Audubon Rockies 
+ Members Contact List 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+Wyoming Governor’s Big Game License Coalition 
+ There are 5 priority areas of funding for the wyoming governor’s big game license coalition grants. Read about each category below to make sure your application aligns with the goals of the specified category you are applying for. 
+= this.breakpoints.fallback && screenWidth = this.breakpoints.small && screenWidth = this.breakpoints.med && screenWidth = this.breakpoints.large && screenWidth 
+ Elk Committee
+ Mule Deer Committee
+ Bighorn Sheep Committee
+ Moose Committee
+ All Wildlife Committee
+Priority funding for projects that have a clear benefit for elk and elk habitats, and that include but are not limited to the following: 
+Habitat enhancement (prescribed burning, conifer thinning, weed treatment, fencing, seeding and restoration, mechanical treatments, etc.); 
+Land protection (conservation easements, land acquisitions, migration corridor enhancement and protection); Land access (hunting access to facilitate proper elk management); 
+Elk research (collar studies to elucidate migration corridors, seasonal habitat selection, general elk ecology, disease epidemiology, or to improve elk management); 
+Education and outreach (publications to promote conservation, signage, interpretive displays, etc.). 
+The elk committee typically receives numerous project funding requests that, when combined, far exceed available annual funding. Approved individual project funding amounts vary but generally range from $2,500 to $10,000 dollars. Project funding derived from the wgbglc elk account is often a small but important component of larger projects. Elk account funds are generally leveraged at a five to one ratio, maximizing the benefit from the fund’s expenditures. Requests falling into one or more of the categories outlined above, containing well-written narratives and evidence of strong partnerships have the best chance of funding. 
+The mule deer committee is comprised of membership from two ngos (the mule deer foundation and muley fanatic foundation) and two members of the wyoming game and fish department. The committee reviews project proposals annually and has historically funded projects that fall into the following categories: 
+Conservation easements; 
+Habitat improvement (rx fire, weed treatments, reseeding, mowing, aspen work, etc.); 
+Fence removal or conversion to wildlife friendly specifications; 
+Research resulting in further understanding of mule deer management questions. 
+Given the long-term nature of conservation easements in protecting important mule deer habitats these projects are often ranked near the top. Habitat projects designed to improve early seral habitats are well received and habitat treatment in documented mule deer transitional range is a preferred strategy. Reducing barriers to movement through fence removal or wildlife friendly retrofitting is a common and well supported project type. Research intended to address relevant management questions is generally looked upon favorably. As a general rule, projects benefitting multi-species are scored higher than single-species projects. 
+The mule deer committee typically receives numerous project funding requests that, when combined, far exceed available annual funding. Approved individual project funding amounts vary but generally range from $5,000 to $10,000 dollars. Project funding derived from the wgbglc mule deer account is often a small but important component of larger projects. Mule deer account funds are generally leveraged at a five to one ratio, maximizing the benefit from the fund’s expenditures. Requests falling into one or more of the categories outlined above, containing well-written narratives and evidence of strong partnerships have the best chance of funding. 
+The wgbglc bighorn sheep committee is committed to restoring, enhancing, and maintaining bighorn sheep populations in wyoming by considering any appropriate and beneficial project proposals. Primarily the committee is interested in projects focused on bighorn sheep that address issues and opportunities associated with habitat, diseases, conservation education, trapping/transplants, creating separation between domestic sheep/domestic goats/wild mountain goats and bighorn sheep, research, management/population monitoring, and migration/vehicle collisions. Project proposal requests containing well-written narratives and evidence of strong partnerships have the best chance of funding. 
+The wgbglc moose committee is committed to supporting projects that have a clear benefit for moose, moose habitats, and similar wildlife species. Projects funded in the past have focused on habitat inventory and management, research, population management, and education, in that order. Projects likely to receive consideration for funding include but are not limited to the following: 
+Population management; 
+Moose research – focus on factors driving vital rates, population survey techniques, habitat selection and use, movement/migration routes, and general moose ecology; 
+Habitat inventory/enhancement; 
+Land protection (primarily through conservation easements); 
+Education and outreach. 
+The moose committee typically receives numerous project funding requests that, when combined, may exceed available annual funding. Approved individual project funding amounts vary but generally range from $5,000 to $20,000 dollars. Project funding derived from the wgbglc moose account is often a small but important component of larger projects. Moose account funds are generally leveraged at up to a five to one ratio, maximizing the benefit from the fund’s expenditures. Well-written proposals, falling into one or more of the categories outlined above, and demonstrating evidence of strong partnerships, have the best chance of funding. 
+The wgbglc all wildlife committee considers projects that benefit any fish and wildlife species other than bighorn sheep, mule deer, elk, and moose. However, the committee will consider proposals for projects targeting those species if additional benefits to other species or their habitats are clearly articulated. Although the all wildlife fund is the primary wgbglc funding source for projects focusing on pronghorn and state wildlife action plan (swap) priorities, the committee has chosen not to identify specific project or species priorities when accepting proposals. The committee has funded projects that focus on research, monitoring, species or habitat restoration, equipment purchases, public outreach and education, and conservation easements, but retains the flexibility to entertain other requests. Project funding derived from the wgbglc all wildlife fund sometimes accounts for a small, but important, component of larger projects and is often leveraged to obtain additional matching funds. Funding awards from the all wildlife committee are generally less than $20,000. Project proposals containing well-written narratives, clear and concise budgets, evidence of strong partnerships, and well-defined objectives and timelines for project completion have the best chance of funding. Swap implementation projects should note the species of greatest conservation need most likely to benefit from the project and any relevant priorities identified in the swap that will be addressed. 
+Wyoming Game & Fish Department 
+Department Headquarters 
+5400 Bishop Blvd 
+ Cheyenne, WY 82006 
+ Donate 
+Tel: 
+ (307) 777-4600 
+ Contact Us
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ About Us
+ Commission
+ Habitat
+ Enforcement
+ Gift Shop
+ Accessibility & Non-Discrimination Policy
+ Archives
+ Careers
+ Privacy Policy
+ Public Records Requests
+ Stop Poaching
+ State of Wyoming
+ Wyo.gov
+ Citizen
+ Business
+ Government
+ Tourism
+ Wyoming State Parks
+ Stay up to Date
+Stay up to date on all Wyoming Game and Fish news and happenings by subscribing to our email list.
+ Subscribe to our email list 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+Follow Us 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+Icon 
+Image 
+ ©2026 Wyoming Game & Fish Department. All Rights Reserved.
+
+LINKS (label -> address):
+Skip to main content -> https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+Apply or Buy -> https://wgfd.wyo.gov/licenses-applications
+Gov Wild Bison Raffle -> https://wgfd.wyo.gov/get-involved/raffles/gov-wild-bison-license-raffle
+Super Tag Raffle -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Licenses & Applications -> https://wgfd.wyo.gov/licenses-applications
+Application Dates & Deadlines -> https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines
+Application Process -> https://wgfd.wyo.gov/licenses-applications/application-process
+Draw Results & Odds -> https://wgfd.wyo.gov/licenses-applications/draw-results-odds
+License Fee List -> https://wgfd.wyo.gov/licenses-applications/license-fee-list
+Leftover Licenses -> https://wgfd.wyo.gov/licenses-applications/leftover-licenses
+User Account Information -> https://wgfd.wyo.gov/licenses-applications/user-account-information
+Governor and Commissioner Licenses -> https://wgfd.wyo.gov/licenses-applications/commissioner-and-governor-licenses
+Shooting Range Grant Application -> https://wgfd.wyo.gov/licenses-applications/shooting-range-grants
+Licensing for Veterans -> https://wgfd.wyo.gov/licenses-applications/licensing-veterans
+Landowner Licenses -> https://wgfd.wyo.gov/licenses-applications/landowner-licenses
+License Selling Agents -> https://wgfd.wyo.gov/licenses-applications/license-selling-agents
+Am I a Wyoming Resident -> https://wgfd.wyo.gov/licenses-applications/am-i-wyoming-resident
+Super Tag -> https://wgfd.wyo.gov/licenses-applications/wyoming-super-tag-raffle
+Permits -> https://wgfd.wyo.gov/licenses-applications/permits
+Falconry Permits -> https://wgfd.wyo.gov/licenses-applications/permits/falconry-permits
+Permit Form & Applications -> https://wgfd.wyo.gov/licenses-applications/permits/permit-forms-applications
+Possessing Wildlife -> https://wgfd.wyo.gov/licenses-applications/permits/possessing-wildlife
+Roadkill Collection -> https://wgfd.wyo.gov/licenses-applications/permits/roadkill-collection
+FAQs -> https://wgfd.wyo.gov/licenses-applications/licensing-and-applications-faqs
+What do I Need to Hunt? -> https://wgfd.wyo.gov/hunting-trapping/what-do-i-need-hunt
+Purchase a Fishing License -> https://wgfapps.wyo.gov/elso/ELSOWelcome.aspx
+Purchase an AIS Decal -> https://wgfapps.wyo.gov/elso/elsoaiswelcome.aspx
+Hunter Education -> https://wgfd.wyo.gov/education-camps/hunter-education
+Hunter Education Courses -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-courses
+Hunter Education Exemptions -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-exemption
+Replacement Hunter Education Card -> https://wgfd.wyo.gov/education-camps/hunter-education/hunter-education-cards
+Become a Hunter Education Instructor -> https://wgfd.wyo.gov/education-camps/hunter-education/become-hunter-education-instructor
+Bowhunter Education -> https://wgfd.wyo.gov/education-camps/bowhunter-education
+Hunter Education in Schools Program -> https://wgfd.wyo.gov/education-camps/conservation-education/conservation-education-schools/hunter-education-schools
+Licenses & Applications Overview -> https://wgfd.wyo.gov/licenses-applications
+Permits Overview -> https://wgfd.wyo.gov/licenses-applications/permits
+Hunter Education Overview -> https://wgfd.wyo.gov/education-camps/hunter-education
+Download Commissioner Licenses Information -> https://wgfd.wyo.gov/media/34169/download?inline
+Commission Licenses for 2027 -> https://wgfapps.wyo.gov/commlicenses/commissionlicense.aspx?year=2027
+Commission Licenses for 2026 -> https://wgfapps.wyo.gov/commlicenses/commissionlicense.aspx?year=2026
+Commission Licenses for 2025 -> https://wgfapps.wyo.gov/commlicenses/commissionlicense.aspx?year=2025
+Commission Licenses for 2024 -> https://wgfapps.wyo.gov/commlicenses/commissionlicense.aspx?year=2024

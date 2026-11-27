@@ -1,0 +1,24 @@
+200 https://www.outdooralabama.com/ 
+200 https://www.outdooralabama.com/FreeFishingDay 
+200 https://www.outdooralabama.com/HunterSafetyEducation 
+200 https://www.outdooralabama.com/hunting/adult-mentored-hunting-program -> https://www.outdooralabama.com/LearnToHunt 
+200 https://www.outdooralabama.com/hunting/hunter-education-alabama -> https://www.outdooralabama.com/HunterSafetyEducation 
+200 https://huntered.dcnr.alabama.gov/public/cardreplacement.aspx 
+200 https://huntered.dcnr.alabama.gov/Public/ 
+200 https://www.outdooralabama.com/hunter-safety-education/become-hunter-education-instructor 
+200 https://www.outdooralabama.com/hunter-education-alabama/bowhunter-education 
+200 https://www.outdooralabama.com/adult-mentored-hunting-program/selection-process-adult-mentored-hunts -> https://www.outdooralabama.com/selection-process-adult-mentored-hunts 
+200 https://www.outdooralabama.com/residency/alabama-residency-requirements 
+200 https://www.outdooralabama.com/residency/non-resident-requirements 
+200 https://www.outdooralabama.com/license-info/exempt-purchasing-rec-lic 
+200 https://www.outdooralabama.com/adult-mentored-hunting-program/adult-mentored-hunt-sample-schedule -> https://www.outdooralabama.com/learn-hunt-workshops-sample-schedules 
+200 https://huntered.dcnr.alabama.gov/Public/cardReplacement.aspx 
+200 https://huntered.dcnr.alabama.gov/Public/changerequest.aspx 
+200 https://huntered.dcnr.alabama.gov/ 
+200 https://www.outdooralabama.com/selection-process-adult-mentored-hunts 
+200 https://www.outdooralabama.com/adult-mentored-hunting-program/owning-firearm-requires-responsibility 
+200 https://huntered.dcnr.alabama.gov/public/ 
+200 https://huntered.dcnr.alabama.gov/instructors/ -> https://huntered.dcnr.alabama.gov/Instructors/WebEntry/Login.aspx?ReturnUrl=%2finstructors%2f 
+401 https://huntered.dcnr.alabama.gov/admin/ 
+401 https://huntered.dcnr.alabama.gov/Number/ 
+200 https://huntered.dcnr.alabama.gov/Public -> https://huntered.dcnr.alabama.gov/Public/ 

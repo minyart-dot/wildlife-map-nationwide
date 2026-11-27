@@ -1,0 +1,236 @@
+URL: https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+
+Stormwater Permit Information | Department of Natural Resources 
+ Skip to main content
+ Official State of Iowa Website 
+ Agencies A-Z 
+ Programs & Services 
+ Department of Natural Resources 
+ Search 
+ Menu 
+Main navigation 
+ Programs & Services 
+ Programs & Services sub-navigation 
+ Aquatic Invasive Species 
+ Beach Monitoring 
+ Beginning Farming & Habitat Leases 
+ Business Regulatory Assistance 
+ Conservation Law Enforcement 
+ Disaster Assistance 
+ Education & Learning 
+ Engineering 
+ Forestry Resources 
+ Forms & Applications 
+ GIS Analysis & Support 
+ Geology & Oil Regulation 
+ Help Us Stop Hunger (HUSH) 
+ Iowa&#039;s Wildlife 
+ Lake Restoration 
+ Natural Resources License Plates 
+ Prairie Resource Center 
+ Realty & Land Services 
+ Resource Enhancement & Protection (REAP) 
+ Section 401 Water Quality Certification 
+ Vehicle Registration & Bonding 
+ Volunteer Opportunities 
+ Wildlife Diversity Program 
+ Wildlife Landowner Assistance 
+ Wildlife Rehabilitation 
+ Places to Go 
+ Places to Go sub-navigation 
+ Lakes, Ponds, and Reservoirs 
+ State Forests 
+ State Parks 
+ State Preserves 
+ Shooting Ranges 
+ OHV Parks & Riding Areas 
+ Water Trails 
+ Wildlife Management Areas 
+ Things to Do 
+ Things to Do sub-navigation 
+ Bird Watching 
+ Boating 
+ Camping 
+ Equestrian 
+ Iowa’s Accessible Outdoors 
+ Paddling & River Recreation 
+ Create a Backyard Habitat 
+ Fishing 
+ Geocaching 
+ Hiking & Biking 
+ Hunting & Trapping 
+ Off-Highway Vehicles 
+ Shooting Sports 
+ Snowmobiling 
+ Swimming 
+ Environmental Protection 
+ Environmental Protection sub-navigation 
+ Air Quality 
+ Animal Feeding Operations 
+ Environmental Field Offices 
+ Household Hazardous Materials 
+ Land Quality 
+ Spills & Emergency Planning 
+ Water Quality 
+ About 
+ About sub-navigation 
+ Go Outdoors Iowa 
+ Iowa DNR Staff Org Chart 
+ Administrative Rules 
+ Boards & Commissions 
+ Contact 
+ Donations 
+ Employment 
+ Enforcement Actions 
+ Environmental Field Offices 
+ Fisheries Management 
+ Fisheries Research Teams 
+ Forestry Services 
+ Forms & Applications 
+ Grants & Funding 
+ Hatcheries 
+ Land Donors Reception 
+ License Vendors 
+ Mission, Vision & Leadership 
+ Nondiscrimination, Accessibility & Language Access 
+ Solicitations & Contract Conditions 
+ Wildlife Management 
+ Newsroom 
+ Newsroom sub-navigation 
+ Employment 
+ Event Calendars 
+ News Releases 
+ Social Media 
+ Iowa Outdoors Magazine 
+ Take It Outside, Blog 
+ Agencies A-Z 
+ Online Services 
+Breadcrumbs 
+ Home 
+ Environmental Protection 
+ Water Quality 
+ Stormwater Program 
+ Notice, State of Iowa Offices - Holiday Closures 
+Details 
+All State offices, including the Iowa DNR, will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. 
+ Stormwater Permit Information 
+ Topics:
+ Forms & Applications
+On this page... 
+ Stormwater Permit Requirements 
+ No Exposure Exemption 
+ General Stormwater NPDES Permits 
+ Individual NPDES Permits for Stormwater 
+ Back to top
+Stormwater Permit Requirements 
+The NPDES stormwater program regulates stormwater discharges from three potential sources: 
+Construction activity that disturbs one or more acres or which is part of a larger project that disturbs one or more acres in total. 
+Certain types of industrial or commercial activities. 
+Many city storm sewer systems in larger communities or those near larger communities. 
+There are two options available when applying for an NPDES permit for a stormwater discharge: 
+Apply for coverage under a general stormwater permit by submitting a Notice of Intent (NOI, a.k.a. application). Submit NOIs online using the Stormwater General Permit Database . 
+Apply for an individual permit. 
+More information on these options is available below. 
+ List items for Permit Activities
+ Construction activity that disturbs one or more acres 
+Stormwater discharges from construction activity that disturbs one or more acres must be covered by a stormwater permit. Disturbance of less than one acre is included when part of a larger common plan of development or sale if the larger common plan will disturb more than one acre (e.g. half acre commercial lot that is part of a 5 acre development). Construction activities are covered under NPDES General Permit #2 (GP #2) (375.71 KB) .pdf . 
+To apply for coverage under GP #2, use the Stormwater General Permit Database . 
+Paper application forms (Notices of Intent) and information may also be found on the Guidance & Forms page . 
+ Industrial and commercial activities (stormwater discharge associated with industrial activity) 
+Industrial and commercial activities that are classified as having "stormwater discharge associated with industrial activity" are required to obtain permit coverage. EPA's definition of "stormwater discharge associated with industrial activity" from 40 CFR 122.26 and in Iowa Administrative Code 567 IAC Chapter 60 can be found at this link: Definition - Stormwater Discharge (117.94 KB) .pdf . 
+Most industrial activities are covered under General Permit #1 (GP #1) (465.34 KB) .pdf or by individual permits. 
+Facilities such as asphalt plants, concrete batch plants, quarries, sand and gravel pits, and rock crushers are covered under General Permit #3 (GP #3) (406.14 KB) .pdf . 
+A summary of the types of industrial facilities and activities subject to the regulations are provided in Table 1 , "Facilities or Activities Defined as Industrial Activities Subject to Stormwater Discharge Application Requirements". 
+To apply for coverage under GP #1 or GP #3, use the Stormwater General Permit Database . 
+Paper application forms (Notices of Intent) and information may also be found on the Guidance & Forms page. 
+ Municipal Separate Storm Sewer System (MS4) NPDES Permits 
+Many cities and universities in Iowa are required to have individual NPDES permits for their Municipal Separate Storm Sewer Systems (MS4s). The determination of which cities and universities are required to obtain individual MS4 permits involves a combination of population, proximity to large, urbanized areas, and the water quality of receiving streams. 
+MS4 permits require permittees to implement measures to reduce pollutants in stormwater from illicit discharges and construction sites, provide public education, allow for public participation, minimize pollutants from municipal operations, and address post-construction runoff. 
+Please refer to the MS4 Permittees for a list of MS4 permit holders in Iowa. 
+ Back to top
+No Exposure Exemption 
+If all industrial materials and activities at your facility are protected by a storm resistant shelter that prevents exposure to rain, snow, snowmelt, and/or runoff, you may not need stormwater permit coverage. 
+To qualify for a no exposure exemption, complete and submit the No Exposure Certification Form (1.13 MB) .pdf . A No-Exposure Certification must be provided for each qualifying facility. 
+The no exposure exemption is ONLY available on a facility-wide basis; it is not for individual outfalls. If any industrial activities or materials at your facility are exposed to precipitation, the facility is not eligible for the exemption. 
+ Back to top
+General Stormwater NPDES Permits 
+General NPDES permits contain terms and conditions for a certain class of facilities. These permits are not specific to any one discharger; rather, the general permit identifies which dischargers may be eligible for coverage under the permit. The stormwater general permits are applicable to discharges composed of only stormwater. Mixtures of stormwater and non-stormwater where the non-stormwater would require an individual NPDES permit are not covered by Iowa's stormwater general permits (refer to the general permits for additional details). 
+The Iowa DNR has adopted three general permits for stormwater, as follows: 
+ General Permit #1 (465.34 KB) .pdf - Stormwater Discharge Associated With Industrial Activity (Excludes Construction) 
+ General Permit #2 (375.71 KB) .pdf - Stormwater Associated With Industrial Activity For Construction Activities (Land Disturbing 1 Acre Or More) 
+ General Permit #3 (406.14 KB) .pdf - Stormwater Discharge Associated With Industrial Activity From Asphalt Plants, Concrete Batch Plants, Rock Crushing Plants, And Construction Sand And Gravel Facilities 
+Additional forms and permit guidance is available on the Stormwater Permits, Guidance & Forms webpage. 
+Activities Not Covered Under the Stormwater General Permits: 
+Any discharge with a federal effluent limit must be permitted by an individual NPDES permit. 
+Any discharge from a facility or construction site that may temporarily degrade an Outstanding National Resource Water or an Outstanding Iowa Water (OIW) must be permitted by an individual NPDES permit, as stipulated in 567 IAC Chapter 64 and in the Iowa Antidegradation Implementation Procedure (781.09 KB) .pdf . General permit coverage is not available for these discharges. 
+General Permit NOI Submittal and Fees: 
+Stormwater dischargers applying for coverage under a general permit must submit a Notice of Intended Action (NOI). A complete NOI includes an online or paper form, proof of public notification, and the general permit fee. 
+Submit NOIs online using the Stormwater General Permit Database . 
+For coverage under a stormwater general permit, a complete NOI must be submitted and an authorization approved and issued by the DNR prior to the start of operations or soil disturbing activities. 
+All stormwater general permit applications (NOIs) must be accompanied by the following fees: 
+ SW GP Fees 
+ 1 year - $175.00 3 years - $350.00 4 years - $525.00 5 years - $700.00 ⤢ 
+ Back to top
+Individual NPDES Permits for Stormwater 
+An individual NPDES permit is only applicable to one discharger and is issued for a specific discharge. Only one individual permit will be issued to a facility. If a discharger has an existing individual NPDES permit, that permit will be modified to include its stormwater outfalls. 
+Individual Permit Application Forms: 
+Stormwater dischargers applying for an individual permit must complete NPDES Industrial Application Forms 1, 2F, and 5, available on the NPDES Permit Application Forms webpage. Additional forms may be required if the stormwater is mixed with non-process wastewater (Form 2); process wastewater from existing sources (Form 3); or process wastewater from new sources (Form 4). 
+Individual permit application forms must be submitted 180 days prior to the start of operation. 
+Individual Permit Application Fees: 
+For individual stormwater only permits, a one-time, multiple-year fee must be submitted at the time of application. 
+For a discharge that will not reach an Outstanding Iowa Water (OIW): a five-year permit fee of $1,250. 
+For a discharge that will reach an OIW: a two-year permit fee of $500. 
+ Back to top
+ Secondary Navigation Menu
+ Stormwater Program 
+ ISWMM Manual 
+ MS4 Required Permitees 
+ Stormwater General Permit Database 
+ Stormwater Permit Information 
+ Permits, Guidance & Forms 
+ Department of Natural Resources
+Footer Social Media Menu 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+ Opens in a new window. 
+Iowa DNR Customer Service 
+ 6200 Park Avenue 
+ Suite 200 
+ Des Moines , IA 50321 
+Phone 
+ 515-725-8200 
+How can we help? 
+ Share feedback with us 
+Footer Menu 
+Footer 
+ Contact DNR 
+ Newsroom 
+ Accessibility Assistance 
+ Archived Documents 
+Contact Menu 
+ Send Feedback 
+ © 2026 State of Iowa - Read our accessibility, data, privacy, and other policies .
+
+LINKS (label -> address):
+Skip to main content -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+Natural Resources License Plates -> https://www.iowadnr.gov/programs-services/natural-resources-license-plates
+Go Outdoors Iowa -> https://www.iowadnr.gov/about/go-outdoors-iowa
+License Vendors -> https://www.iowadnr.gov/about/license-vendors
+Stormwater Permit Requirements -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+No Exposure Exemption -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+General Stormwater NPDES Permits -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+Individual NPDES Permits for Stormwater -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+Stormwater General Permit Database -> https://programs.iowadnr.gov/stormwater/Home/
+Guidance & Forms page -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information/permits-guidance-forms
+Guidance & Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information/permits-guidance-forms
+MS4 Permittees -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/ms4-permittees
+Stormwater Permits, Guidance & Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information/permits-guidance-forms
+Stormwater General Permit Database -> https://programs.iowadnr.gov/stormwater/
+NPDES Permit Application Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/wastewater-permitting-npdes/npdes-forms/npdes-permit-application-forms
+MS4 Required Permitees -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/ms4-permittees
+Stormwater General Permit Database -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-general-permit-database
+Stormwater Permit Information -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information
+Permits, Guidance & Forms -> https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/stormwater-permit-information/permits-guidance-forms

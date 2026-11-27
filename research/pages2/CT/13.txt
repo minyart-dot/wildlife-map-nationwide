@@ -1,0 +1,75 @@
+URL: https://portal.ct.gov/SERC/Facility-Information/Facility-Information/Reporting-Requirements-Under-EPCRA
+
+Reporting Requirements Under EPCRA 
+ Skip to Content 
+ Skip to Chat 
+ &times; 
+Settings Menu 
+ Language 
+ High Contrast 
+ High Contrast Mode On or Off switch 
+ On 
+ Off 
+ Font Size 
+ regular
+ font size
+ large font size 
+ Disclaimer 
+ Close
+ Connecticut's Official 
+State Website
+ Search Bar for CT.gov 
+ Search 
+ Language + Settings
+ Top 
+ Connecticut 
+ State Emergency Response Commission
+ CT.gov Home 
+ State Emergency Response Commission 
+ Current: Reporting Requirements Under EPCRA 
+ Meetings 
+ LEPCs 
+ Emergency Planning Tools 
+ EPCRA Reporting Requirements: Info for Facilities 
+ Laws and Regulations 
+ Training Resources and Links 
+ Search State Emergency Response Commission 
+ Search the current Agency with a Keyword 
+ Filtered Topic Search 
+Reporting Requirements Under EPCRA 
+Connecticut Tier II Reporting 
+The Connecticut State Emergency Response Commission and the Department of Energy and Environmental Protection uses the Hazconnect&reg; Tier II Manager system to manage EPCRA Tier II chemical inventory reports due March 1 of each year. 
+To use the Hazconnect&reg; Tier II Manager platform please first register for a system user account. This allows us to link your facility's account data to your user account so that you can work from your existing information when submitting your next report. Here's how: 
+ Sign up as a User 
+Click on the REGISTER button in the middle of the page. 
+Choose Reporting Facility/Business User then click Next. 
+Enter your information. Please be sure you enter information in the "Facility Details" text box at the bottom of the screen to inform CT DEEP of facility reports you have submitted in the past. Using this information CT DEEP can link the previous year's report for that facility to your new user account so you can start with data pre-populated. 
+Once your User account is approved, you will receive a notification and then you can begin submitting the next year's report. If you don't see previously submitted reports in your account, please contact us at DEEP.CTEPCRA@ct.gov . 
+ Click to access Tier II Manager platform 
+ Tutorial for How to Submit Tier II Reports Online in Tier II Manager 
+Facilities are still required to directly submit reports to their Local Emergency Planning Committee and local Fire Department, with Site Plan and SDS attachments. 
+The LEPC contacts list is on the LEPC page. The LEPC for your facility and a selection of town-specific fire departments are pre-populated in the Hazconnect Tier II Manager reporting system. 
+Note: Hazconnect Tier II Manager reports can be exported to CAMEO and to Tier2 Submit.
+Connecticut will accept submittal of reports via EPA's Tier2 Submit&trade; Software with electronic file submissions sent to DEEP.CTEPCRA@ct.gov only f needed due to unique circumstances preventing use of the Hazconnect platform. 
+EPA/CT DEEP Webinars on Tier II Reporting 
+ EPCRA Reporting in Connecticut Reporting Year 2024 for 2025 Presentation Overview PDF 
+For questions on reporting, please send an email to DEEP.CTEPCRA@ct.gov 
+ Last updated January 14, 2026 
+ Policies 
+ Accessibility 
+ About CT 
+ Directories 
+ Social Media 
+ For State Employees 
+ United States 
+ FULL
+ Connecticut
+ FULL
+ &copy;
+ 2016 CT.gov | Connecticut's Official State Website
+
+LINKS (label -> address):
+Skip to Content -> https://portal.ct.gov/SERC/Facility-Information/Facility-Information/Reporting-Requirements-Under-EPCRA
+Skip to Chat -> https://portal.ct.gov/SERC/Facility-Information/Facility-Information/Reporting-Requirements-Under-EPCRA
+Top -> https://portal.ct.gov/SERC/Facility-Information/Facility-Information/Reporting-Requirements-Under-EPCRA
+EPCRA Reporting Requirements: Info for Facilities -> https://portal.ct.gov/serc/facility-information/facility-information/reporting-requirements-under-epcra

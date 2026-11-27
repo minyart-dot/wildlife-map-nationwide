@@ -1,0 +1,2 @@
+403 https://ksoutdoors.com/ -> https://www.ksoutdoors.gov/ 
+403 https://ksoutdoors.com/Hunting -> https://www.ksoutdoors.gov/Hunting 

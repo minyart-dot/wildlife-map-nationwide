@@ -1,0 +1,38 @@
+URL: https://huntered.dcnr.alabama.gov/Instructors/WebEntry/Login.aspx?ReturnUrl=%2finstructors%2f
+
+Hunter Education - Instructors
+ Hunter Education Instructors 
+ - An Official Web site of Alabama Department of Conservation and Natural Resources
+ Hunter Education Instructors 
+ - An Official Web site of Alabama Department of Conservation and Natural Resources
+ Toggle navigation Welcome Page 
+ Membership 
+ Log In 
+ Create New User 
+ Forgotten Password 
+ New Instructor Application 
+ Membership 
+ Log In 
+ Create New User 
+ Forgotten Password 
+ New Instructor Application 
+ Public Hunter Education 
+ OutdoorAlabama 
+ Public Hunter Education 
+ Welcome Page 
+ OutdoorAlabama 
+ User Name
+ Password
+ Create New User 
+ I have forgotten my password. 
+ www.outdooralabama.com 
+ Accessibility Concerns 
+ Official Web site of Alabama Department of Conservation and Natural Resources
+ &copy; 2025 Alabama Department of Conservation and Natural Resources | 
+ 64 N. Union Street, Suite 468 - Montgomery, Alabama 36130
+ &copy; 2025 Alabama Department of Conservation and Natural Resources
+64 N. Union Street, Suite 468 
+Montgomery, Alabama 36130
+
+LINKS (label -> address):
+Public Hunter Education -> https://huntered.dcnr.alabama.gov/Public

@@ -1,0 +1,34 @@
+URL: https://idnraqrr.iowadnr.gov/ConPermitSearch
+
+Public Access Menu - AQRR 
+ Home 
+ Contact 
+ Help 
+ Public User Guide 
+ Video Tutorial 
+ Login and Account Setup 
+ Manage Account Functions 
+ Dashboard Tutorial 
+ Upload Compliance Reports 
+ Submit Compliance Reports 
+Construction Permit Search 
+Public Access Menu 
+ Construction Permit Search 
+ Spray Booth Search 
+ Prevention of Significant Deterioration (PSD) Permits 
+ Projects Out for Public Comment 
+ Construction Project Status Reports 
+ Send questions and comments to [email&#160;protected] 
+ State of Iowa 
+ DNR Home 
+ Site Policy 
+Leading Iowans in caring for our natural resources 
+ Version: 1.4.1.24383
+
+LINKS (label -> address):
+Help -> https://idnraqrr.iowadnr.gov/ConPermitSearch
+Video Tutorial -> https://idnraqrr.iowadnr.gov/ConPermitSearch
+Construction Permit Search -> https://idnraqrr.iowadnr.gov/ConPermitSearch/ConstructionPermit
+Spray Booth Search -> https://idnraqrr.iowadnr.gov/ConPermitSearch/SprayBooth
+Prevention of Significant Deterioration (PSD) Permits -> https://idnraqrr.iowadnr.gov/ConPermitSearch/PSDSearch
+Projects Out for Public Comment -> https://idnraqrr.iowadnr.gov/ConPermitSearch/PublicComment

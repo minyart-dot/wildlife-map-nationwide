@@ -1,0 +1,59 @@
+URL: https://huntered.dcnr.alabama.gov/public/cardreplacement.aspx
+
+Hunter Education
+ Hunter Education 
+ - An Official Web site of Alabama Department of Conservation and Natural Resources
+ Hunter Education 
+ - An Official Web site of Alabama Department of Conservation and Natural Resources
+ Toggle navigation Duplicate / Online Hunter Education Card 
+ Course Lookup 
+ School Courses 
+ Online/Duplicate Hunter Education Cards 
+ Cancel Registration 
+ Hunter Education Update Request 
+ Course Lookup 
+ School Courses 
+ Online/Duplicate Hunter Education Cards 
+ Cancel Registration 
+ Hunter Education Update Request 
+ Hunter Education 
+ OutdoorAlabama 
+ Hunter Education 
+ Duplicate / Online Hunter Education Card 
+ OutdoorAlabama 
+ Note: Complete all following fields with the same data
+ that you registered
+ with. For example, if you
+ didn't register with a suffix then do not select a suffix.
+ First Name
+ Last Name
+ Suffix 
+ - None - 
+ Sr. 
+ Jr. 
+ I 
+ II 
+ III 
+ IV 
+ V 
+ VI 
+ VII 
+ Esq. 
+ M.D. 
+ Ph.D. 
+if no suffix leave as "-None-" 
+ Date of Birth 
+ www.outdooralabama.com 
+ Accessibility Concerns 
+ Official Web site of Alabama Department of Conservation and Natural Resources
+ &copy; 2025 Alabama Department of Conservation and Natural Resources | 
+ 64 N. Union Street, Suite 468 - Montgomery, Alabama 36130
+ &copy; 2025 Alabama Department of Conservation and Natural Resources
+64 N. Union Street, Suite 468 
+Montgomery, Alabama 36130
+
+LINKS (label -> address):
+Duplicate / Online Hunter Education Card -> https://huntered.dcnr.alabama.gov/public/cardreplacement.aspx
+Online/Duplicate Hunter Education Cards -> https://huntered.dcnr.alabama.gov/Public/cardReplacement.aspx
+Hunter Education Update Request -> https://huntered.dcnr.alabama.gov/Public/changerequest.aspx
+Hunter Education -> https://huntered.dcnr.alabama.gov/

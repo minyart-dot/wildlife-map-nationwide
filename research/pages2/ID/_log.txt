@@ -1,0 +1,22 @@
+200 https://idfg.idaho.gov/ 
+200 https://idfg.idaho.gov/licenses/residency-requirements 
+200 https://idfg.idaho.gov/article/what-hunters-need-know-about-cwd-requirements-2026 
+200 https://idfg.idaho.gov/buy -> https://idfg.idaho.gov/licenses/purchase-options 
+200 https://idfg.idaho.gov/hunt/education 
+200 https://idfg.idaho.gov/hunt/education/instructor 
+200 https://idfg.idaho.gov/buy-online -> https://license.gooutdoorsidaho.com/Licensing/CustomerLookup.aspx 
+200 https://idfg.idaho.gov/buy_online -> https://license.gooutdoorsidaho.com/Licensing/CustomerLookup.aspx 
+200 https://idfg.idaho.gov/licenses/purchase-options 
+200 https://idfg.idaho.gov/article/upcoming-instructor-led-hunter-education-class-jerome 
+200 https://idfg.idaho.gov/article/register-now-upcoming-instructor-led-hunter-education-class-rupert 
+200 https://idfg.idaho.gov/article/upcoming-instructor-led-hunter-education-class-rupert 
+200 https://idfg.idaho.gov/article/hunter-education-day-camp-set-june-25-magic-valley-regional-office-jerome 
+200 https://idfg.idaho.gov/article/fish-and-game-offer-instructor-led-hunter-education-classes-magic-valley-during-spring 
+200 https://idfg.idaho.gov/licenses/applications 
+200 https://idfg.idaho.gov/licenses 
+200 https://idfg.idaho.gov/licenses/fees-resident 
+200 https://idfg.idaho.gov/licenses/lifetime 
+200 https://idfg.idaho.gov/licenses/tag/otc 
+200 https://idfg.idaho.gov/press/attention-elk-hunters-if-you-apply-controlled-elk-hunt-2020-you-will-be-ineligible-buy-capped 
+200 https://idfg.idaho.gov/licenses/tag/resident/elk 
+200 https://idfg.idaho.gov/licenses/fees-nonresident 

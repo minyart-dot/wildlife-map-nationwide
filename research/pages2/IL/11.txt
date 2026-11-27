@@ -1,0 +1,24 @@
+URL: https://dnr2.illinois.gov/SafetyEd/SearchPage
+
+Safety Education In-Person Course, Lost Card Search 
+ If your information is not in the data system you will be requested to submit required information for our staff to complete a physical search of files. Requests are handled in the order they are received. 
+ Search for your: 
+ Search for your safety card issued from these in-person course options: 
+ HUNTER Safety Card 
+ HUNTER Safety Card (Field Day Class or Veteran Only) 
+ TRAPPING Safety Card 
+ SNOWMOBILE Safety Card 
+ BOATING Safety Card 
+ For online issued certificates please visit https://www.ilostmycard.com/ 
+ Enter your Last Name, First Name, Middle Initial (optional) and Date of Birth: 
+ Last Name: 
+ *  
+ First Name: 
+ *  
+ Middle Initial: 
+ (optional) 
+ Birthdate: 
+ MM/DD/YYYY format
+
+LINKS (label -> address):
+

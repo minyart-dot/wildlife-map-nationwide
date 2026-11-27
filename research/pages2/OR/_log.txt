@@ -1,0 +1,14 @@
+200 https://www.dfw.state.or.us/ 
+200 https://www.dfw.state.or.us/education/hunter/ 
+200 https://www.dfw.state.or.us/resources/forms_applications/index.asp 
+200 https://www.dfw.state.or.us/wildlife/license_permits_apps/wildlife_control_operator_contacts.asp 
+200 https://dfw.state.or.us/resources/licenses_regs/agents.asp 
+200 https://dfw.state.or.us/resources/licenses_regs/training/group-purchase-in-els/index.html 
+404 https://www.dfw.state.or.us/online_license_sales/index.asp 
+404 https://dfw.state.or.us/resources/licenses_regs/Grants,%20Tax%20Incentives 
+200 https://dfw.state.or.us/resources/licenses_regs/training/big-game-apps-agent/index.html 
+403 https://www.dfw.state.or.us/resources/hunting/ 
+200 https://www.dfw.state.or.us/education/index.asp 
+200 https://www.dfw.state.or.us/education/angling/index.asp 
+200 https://www.dfw.state.or.us/education/hunter/archery/index.asp 
+200 https://www.dfw.state.or.us/education/hunter/range_development.asp 

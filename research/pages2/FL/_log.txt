@@ -1,0 +1,22 @@
+200 https://myfwc.com/ 
+200 https://myfwc.com/license/recreational/do-i-need-one/ 
+200 https://myfwc.com/license/recreational/do-i-need-one/disabled-veteran-event/ 
+200 https://myfwc.com/hunting/safety-education/ 
+200 https://myfwc.com/hunting/safety-education/courses/ 
+200 https://myfwc.com/hunting/safety-education/mentoring/ 
+200 https://myfwc.com/hunting/safety-education/bowhunter/ 
+200 https://myfwc.com/hunting/safety-education/contact/ 
+200 https://myfwc.com/license/ 
+200 https://myfwc.com/license/recreational/ 
+200 https://myfwc.com/license/recreational/how-to-order/ 
+200 https://myfwc.com/license/recreational/hunter-safety-requirement/ 
+200 https://myfwc.com/license/limited-entry/ 
+200 https://myfwc.com/license/public-land-use/ 
+200 https://myfwc.com/license/recreational/do-i-need-a-license/ -> https://myfwc.com/license/recreational/do-i-need-one/ 
+200 https://myfwc.com/license/accessibility/ 
+200 https://myfwc.com/license/commercial/ 
+200 https://myfwc.com/license/commercial/saltwater/ 
+200 https://myfwc.com/fishing/saltwater/commercial/traps/ 
+200 https://myfwc.com/research/saltwater/fishstats/commercial-fisheries/wholesale-retail-dealers/ 
+200 https://myfwc.com/license/commercial/freshwater/ 
+200 https://myfwc.com/license/commercial/saltwater/charter/ 

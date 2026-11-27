@@ -1,0 +1,68 @@
+URL: https://www.licenses.wildlife.ca.gov/internetsales/OutletSearch/FindOutlet
+
+Outlet Search
+ CA.gov 
+ Official website of the 
+ State of California 
+ Contact Us 
+State of California 
+Department of Fish and Wildlife 
+ Toggle navigation 
+ Home 
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Home 
+ Customer Login / Register 
+ Guest 
+ Tabs
+ Home 
+ Customer Login / Register 
+ Guest 
+ Quick Links
+ Find License Agent 
+ Find Licensed Guide 
+ Licensing & Fees 
+ CDFW Partners 
+ FAQ's 
+ Contact Us 
+Please correct the following issues on this page: 
+Find License Agent 
+Use the fields below to locate an authorized License Agent. To search by Location, enter an address, zip code, county, or state to display matching License Agents within the mileage range selected. To search by Business Name, enter the name of the business to display matching License Agents. To limit to License Agents that sell commercial fishing items, additionally select the Sells Commercial Fishing Items checkbox.
+ Search Type: 
+ Location 
+ Business Name 
+ Search By Location: 
+ Search By Business: 
+ Miles: 
+ 5 
+ 10 
+ 25 
+ 50 
+ 100 
+ 200 
+ Sells Commercial Fishing Items: 
+ Search this Area 
+ List 
+ Actions 
+ Number 
+ Name 
+ Address 
+ Phone Number 
+ Website 
+ Miles 
+ Map 
+ If you are experiencing difficulty using this application and need assistance,
+ Contact Aspira 
+ for support. (Support Hours: Mon-Friday 5AM to 4PM PST Sat – Sun 5AM to 2PM PST). 
+ Back to Top 
+ - Contact CDFW 
+ - Conditions of Use 
+ - Privacy Policy 
+ Copyright © 2026 State of California. All Rights Reserved. Version: 2610.4.9.6103
+
+LINKS (label -> address):
+Find License Agent -> https://www.licenses.wildlife.ca.gov/internetsales/OutletSearch/FindOutlet
+Find Licensed Guide -> https://www.licenses.wildlife.ca.gov/internetsales/PublicListSearch/SelectPermitType

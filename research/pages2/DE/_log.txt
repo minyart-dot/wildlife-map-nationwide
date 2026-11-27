@@ -1,0 +1,30 @@
+200 https://dnrec.delaware.gov/fish-wildlife/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-192/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-193/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-194/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/courses/ 
+200 https://epermitting.dnrec.delaware.gov/ 
+200 https://dnrec.delaware.gov/fish-wildlife/fishing/regulations/ 
+200 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions -> https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/ 
+200 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/ 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuOne 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuTwo 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuThree 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuFour 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuFive 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuSix 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuSeven 
+404 https://dnrec.delaware.gov/fish-wildlife/licenses/exemptions/.menuEight 
+200 https://dnrec.delaware.gov/fish-wildlife/licenses/ 
+200 https://dnrec.delaware.gov/tag/exemption/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/training-centers/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/course-calendar/ 
+200 https://dnrec.delaware.gov/tag/hunter-education/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunting/hunter-education/ -> https://dnrec.delaware.gov/fish-wildlife/hunter-education/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/ommelanden/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-195/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-196/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-197/ 
+200 https://dnrec.delaware.gov/events/basic-hunter-education-field-day-198/ 
+200 https://dnrec.delaware.gov/fish-wildlife/hunter-education/volunteer-instructors/ 

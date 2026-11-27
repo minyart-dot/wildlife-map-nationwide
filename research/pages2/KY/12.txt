@@ -1,0 +1,58 @@
+URL: https://app.fw.ky.gov/HECardLookup/Default.aspx
+
+HE Card Lookup | KDFWR
+ KY. gov 
+An Official Website of the Commonwealth of Kentucky 
+ Fish & Wildlife 
+ Kentucky.gov 
+ K ENTUCKY 
+ D EPARTMENT
+ of 
+ F ISH
+ & 
+ W ILDLIFE
+ R ESOURCES
+ Buy Licenses
+ Telecheck
+ Seasons
+ Maps
+ Gift Cert.
+ Contact Us
+ Seasons 
+ Maps 
+ Telecheck 
+ Contact Us 
+Hunter Education and Boater Education Card Reprint 
+For name changes and/or other problems please call 1-800-858-1549. 
+ First Name: (As it appeared on card) 
+ Last Name: (As it appeared on card) 
+ Date of Birth: mm/dd/yyyy 
+ Card Type: 
+ Hunter 
+ Boater 
+ Bowhunter 
+All Fields Are Required 
+ Buy License 
+ Hunt 
+ Wildlife 
+ Fish 
+ Boat 
+ Education 
+ Law Enforcement 
+ KY Afield 
+ Contact 
+ Careers 
+ About Us 
+ Maps 
+ Site Map 
+ Privacy 
+ Disclaimer 
+ Security 
+ KY.gov 
+ KY Parks 
+ KY Tourism 
+ KY Tourism, Arts & Heritage Cabinet
+
+LINKS (label -> address):
+Buy Licenses -> https://app.fw.ky.gov/license/waonlinefront.aspx
+Buy License -> https://app.fw.ky.gov/license/waonlinefront.aspx

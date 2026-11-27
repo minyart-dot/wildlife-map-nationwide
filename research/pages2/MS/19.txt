@@ -1,0 +1,18 @@
+URL: https://xnet2.mdwfp.com/homochitto/DogPermit/userlookup
+
+UserLookUp - My ASP.NET Application 
+ MDWFP WMA Draws 
+HNF Dog Hunting Permit 
+ From November 1- January31, all dog hunting groups or individuals hunting with dogs must obtain a permit to use dogs to hunt any animal or to train dogs on areaopen to deer hunting with dogs on Homochitto
+ National Forest. There is no cost for this permit. A permit will be issued to the dog hunting group. All hunters hunting with this group mustbe listed on the permit
+ prior to hunting, except youth 15 years of age and younger. All hunters hunting with dogs or with the dog hunting group must have a permiton their person while huntinging.
+Customer Lookup 
+ {{errorMessage}}
+ SSN 
+ Last Name 
+ D.O.B 
+ Search Customer 
+&copy; 2026 - My ASP.NET Application
+
+LINKS (label -> address):
+

@@ -1,0 +1,180 @@
+URL: https://www.dnr.state.mn.us/licenses/hunting/index.html
+
+Hunting licenses | Minnesota DNR 
+ Skip to main content This link opens in a new window. This link opens a new email. Unable to display map. Your browser doesn't support WebGL2. 
+Fraud banner 
+ Report Potential Fraud | DNR is committed to ensuring public funds are used for their lawful and intended purposes. 
+ Search the DNR Website 
+ Toggle navigation Toggle search 
+ Search the DNR Website Search 
+ Recreation 
+ Bicycling 
+ Boating 
+ Camping 
+ Canoeing/kayaking 
+ Cross-country skiing 
+ Fishing 
+ Hiking 
+ Horseback riding 
+ Hunting & trapping 
+ Nature viewing 
+ Off-highway vehicle riding 
+ Recreation compass 
+ Shooting sports 
+ Snowmobiling 
+ Snowshoeing 
+ More » 
+ Destinations 
+ LakeFinder 
+ Aquatic management areas 
+ Fishing piers 
+ Hunter walking trails 
+ Maps 
+ Off-highway vehicle trails 
+ Ruffed grouse management areas 
+ Scientific and natural areas 
+ Shooting ranges 
+ State forests 
+ State parks and recreation areas 
+ State trails 
+ State water trails 
+ Walk-in access 
+ Water accesses 
+ Wildlife management areas 
+ More » 
+ Nature 
+ Animals 
+ Living with wildlife 
+ Forests 
+ Invasive species 
+ Plants 
+ Prairies 
+ Rare species 
+ Rocks & minerals 
+ Water 
+ More » 
+ Education 
+ & Safety 
+ Boat & water safety 
+ Hunter education & safety classes 
+ Ice safety 
+ Natural resources education 
+ Recreational vehicle safety classes 
+ Safety training instructors 
+ More » 
+ Licenses, Permits
+ & Regulations 
+ Critical habitat license plates 
+ License information 
+ Where to buy a license 
+ Buy a license online 
+ Hunting lotteries 
+ Permits 
+ Regulations 
+ Military personnel benefits 
+ More » 
+ Events & 
+ Seasons 
+ Community events 
+ Environmental education 
+ Fishing seasons 
+ Hunting and trapping seasons 
+ Hunting and fishing events 
+ Safety training classes 
+ Scientific and natural area events 
+ State parks and trails events 
+ More » 
+ About
+ DNR 
+ Careers 
+ Contact us 
+ Office locator map 
+ Media inquiries 
+ Mission statement 
+ Public engagement 
+ Social media 
+ Volunteering 
+ More » 
+&zwnj; 
+ Home 
+ Licenses, permits, and regulations 
+ Licenses and vehicle registrations 
+ Hunting 
+ Licenses 
+ Where to buy a license 
+ Fishing 
+ Hunting 
+ Lifetime licenses 
+ Lotteries 
+ Commercial 
+ Off-highway vehicle 
+ Snowmobile 
+ Watercraft 
+ Military Personnel / Veteran Licensing 
+ Permits & licenses for people with disabilities 
+ Horse pass 
+ Ski pass 
+ Taxidermist 
+ License sales data 
+ Hunting information 
+ Hunting & trapping 
+ Deer hunting 
+ Pheasant hunting 
+ Waterfowl hunting 
+ Regulations 
+ Hunting 
+ Trapping 
+ Licenses 
+ Harvest registration 
+ Safety & education 
+ Seasons 
+ Turn in poachers (TIP) 
+ Page Menu 
+Hunting licenses 
+ Note: Minnesota Department of Natural Resources (DNR) will collect your social security number when you apply for a non-commercial hunting or fishing license. 
+ Commercial licenses applications require a Federal Employer Identification number, MN Tax Identification number or Social Security Number. Commercial licenses are issued at the DNR license center . 
+ To see license price, follow each link. Price does not include any additional fees charged ($1.00 agent fee). 
+ Hunting and fishing licenses are valid from March 1 through February 28 of the following year. Online sales | Hunting regulations | Hunting information | Small game hunting | Deer hunting 
+ Turkey hunting | Bear hunting | Waterfowl hunting | Prairie chicken hunting | Fishing regulations 
+ Filter items 
+ Type: All Residents Non-Residents Both 
+ Search: 
+ Code License Name Fee 
+ Back to top 
+ Questions? 
+ Call: 888-646-6367 (MINNDNR) or 651-296-6157 
+ Email: [email&#160;protected] 
+ Sign up for email updates 
+ Email address 
+ © 2026 Minnesota DNR | Equal opportunity employer | Data access | Disclaimers, legal notices and policies | A‑Z list
+
+LINKS (label -> address):
+' + this_type + row.name + ' -> https://www.dnr.state.mn.us/licenses/hunting/'%20+%20this_href%20+%20'
+Skip to main content -> https://www.dnr.state.mn.us/licenses/hunting/index.html
+Hunter education & safety classes -> https://www.dnr.state.mn.us/safety/index.html
+Licenses, Permits & Regulations -> https://www.dnr.state.mn.us/rlp/index.html
+Critical habitat license plates -> https://www.dnr.state.mn.us/features/plates/index.html
+License information -> https://www.dnr.state.mn.us/licenses/index.html
+Where to buy a license -> https://www.dnr.state.mn.us/licenses/agents.html
+Buy a license online -> https://www.dnr.state.mn.us/licenses/index.html
+Hunting lotteries -> https://www.dnr.state.mn.us/licenses/lotteries/index.html
+Permits -> https://www.dnr.state.mn.us/permits/index.html
+Military personnel benefits -> https://www.dnr.state.mn.us/licenses/military/index.html
+Licenses, permits, and regulations -> https://www.dnr.state.mn.us/rlp/index.html
+Licenses and vehicle registrations -> https://www.dnr.state.mn.us/licenses/index.html
+Hunting -> https://www.dnr.state.mn.us/licenses/hunting/index.html
+Fishing -> https://www.dnr.state.mn.us/licenses/fishing/index.html
+Lifetime licenses -> https://www.dnr.state.mn.us/licenses/lifetime/residents/index.html
+Lotteries -> https://www.dnr.state.mn.us/licenses/lotteries/index.html
+Commercial -> https://www.dnr.state.mn.us/licenses/commercial/index.html
+Off-highway vehicle -> https://www.dnr.state.mn.us/licenses/ohv/index.html
+Snowmobile -> https://www.dnr.state.mn.us/licenses/snowmobile/index.html
+Watercraft -> https://www.dnr.state.mn.us/licenses/watercraft/index.html
+Military Personnel / Veteran Licensing -> https://www.dnr.state.mn.us/licenses/military/index.html
+Permits & licenses for people with disabilities -> https://www.dnr.state.mn.us/licenses/special/index.html
+License sales data -> https://www.dnr.state.mn.us/licenses/license-sales-data.html
+Licenses -> https://www.dnr.state.mn.us/licenses/hunting/index.html
+social security number -> https://www.dnr.state.mn.us/licenses/ssn.html
+DNR license center -> https://www.dnr.state.mn.us/contact/index.html
+Online sales -> https://www.dnr.state.mn.us/licenses/online-sales.html
+Back to top -> https://www.dnr.state.mn.us/licenses/hunting/index.html
