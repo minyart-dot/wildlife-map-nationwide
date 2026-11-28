@@ -68,6 +68,9 @@ body {
 .wm-panel {
   position: absolute; z-index: 3; left: 0; right: 0; bottom: 0;
   max-height: 55%; overflow-y: auto; overscroll-behavior: contain;
+  /* Without a stable scrollbar gutter Chromium can paint this scrolling sheet over the map
+     canvas above it (the map area turns blank white on phone widths). */
+  scrollbar-gutter: stable;
   background: var(--wm-panel); color: var(--wm-fg);
   border-radius: 16px 16px 0 0; box-shadow: var(--wm-shadow);
   padding: 6px 16px 16px;
