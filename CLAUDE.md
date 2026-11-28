@@ -200,7 +200,7 @@ all from the same repo:
 2. Layer engine + feral hogs end-to-end — **built** (hogs: Texas only, from the spec; rest of the U.S. waits for the prototype seed)
 3. Port all seed layers from `wildlife-map-prototype.html` (needs that file in the repo)
 4. Find a place (dropdowns, ZIP/town search, my location, pins, share links) — **built** (done before Phase 3, which waits for the prototype file)
-5. Pipeline automation + refresh PRs + admin diff page — **built** for drought (USDM) and screwworm (TAHC). Fire ant blocked on a licensing decision; CWD blocked (ScienceBase bot check, needs manual download)
+5. Pipeline automation + refresh PRs + admin diff page — **built** for drought (USDM) and screwworm (TAHC). Fire ant: owner chose USDA APHIS's public quarantine-list page (7 CFR 301.81-3 has no county list; it points there), but aphis.usda.gov blocks automated clients, so the owner will download the list by hand (manual raw snapshot); TODO owner: ask USDA for permission to use the PPQ quarantine map data. CWD blocked (ScienceBase bot check, needs manual download)
 6. Multi-site (hunting + ranch) — **built** (placeholder names/colors/logos)
 7. Links → real layers — **built**: county Links section (`packages/layers/src/links.ts`, verified
    URL patterns), `wildfire` (USFS WRC, weekly check), `endangered` (USFWS ECOS, monthly),
