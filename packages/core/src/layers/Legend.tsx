@@ -2,6 +2,10 @@ import type { LayerConfig } from "@wildlife/layers";
 import { CONFIDENCE_LABEL, formatDate, isStale, type Confidence, type LayerFile } from "./contract";
 import { Swatch } from "./Swatch";
 import type { Scheme } from "./paint";
+import { RssIcon } from "../icons";
+
+/** Help text for every "Follow updates" feed link (same wording as the county pages and feeds). */
+export const FEED_HELP = "Paste this link into any feed reader or email-digest app (many are free) to be notified when this layer changes.";
 
 const REFRESH_WORD: Record<LayerFile["refresh"], string> = {
   daily: "daily",
@@ -12,7 +16,7 @@ const REFRESH_WORD: Record<LayerFile["refresh"], string> = {
 };
 
 /** Legend generated entirely from the layer file (plus an optional note from the layer config). */
-export function Legend({ layer, config, scheme }: { layer: LayerFile; config?: LayerConfig; scheme: Scheme }) {
+export function Legend({ layer, config, scheme, feedHref }: { layer: LayerFile; config?: LayerConfig; scheme: Scheme; feedHref?: string }) {
   const stale = isStale(layer.asOf, layer.refresh);
   const used = new Set(Object.values(layer.counties).map((r) => r.confidence));
   const confidences = (["official", "regional", "state"] as Confidence[]).filter((c) => used.has(c));
@@ -59,6 +63,15 @@ export function Legend({ layer, config, scheme }: { layer: LayerFile; config?: L
       )}
       {config?.legendNote && <p className="wm-legend-note">{config.legendNote}</p>}
       {layer.coverageNote && <p className="wm-legend-note">{layer.coverageNote}</p>}
+      {feedHref && (
+        <p className="wm-legend-feed">
+          <a href={feedHref} type="application/rss+xml" title={FEED_HELP} aria-label={`Follow updates to ${layer.title} (RSS feed)`}>
+            <RssIcon width={16} height={16} />
+            Follow updates
+          </a>
+          <span className="wm-legend-feed-help">{FEED_HELP}</span>
+        </p>
+      )}
     </section>
   );
 }

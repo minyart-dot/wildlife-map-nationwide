@@ -39,6 +39,11 @@
 /robots.txt
   Cache-Control: public, max-age=3600
 
+# RSS change feeds (scripts/lib/feeds.mjs): same URLs across refreshes, so a short cache.
+/feeds/*
+  Cache-Control: public, max-age=3600
+  Content-Type: application/rss+xml; charset=utf-8
+
 # Review page and its report: never indexed, never cached.
 /admin.html
   X-Robots-Tag: noindex, nofollow

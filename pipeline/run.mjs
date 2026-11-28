@@ -4,6 +4,7 @@
 //   node pipeline/run.mjs drought cwd      build some layers
 //   node pipeline/run.mjs drought --review also write data/review/<id>.json (shown on /admin.html) and
 //                                          pipeline/last-run.md (the refresh pull request text)
+// Every build also updates data/changes/<id>.json (change history → RSS feeds at site build).
 // Fails (exit 1) on any validation error. Flags large changes for human review.
 // Layers with an automated source build from their latest snapshot in pipeline/raw/; a layer
 // with no snapshot yet is skipped with a warning (run pipeline/fetch.mjs first).
@@ -14,6 +15,7 @@ import { validateLayer, diffLayer } from "./lib/validate.mjs";
 import { readPublished, writeLayer } from "./lib/write.mjs";
 import { NoSnapshotError } from "./lib/raw.mjs";
 import { BY_FIPS } from "./lib/counties.mjs";
+import { recordChanges } from "./lib/changes.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(here, "..", "data");
@@ -64,6 +66,9 @@ for (const id of ids) {
   const d = diffLayer(prev, layer);
   for (const k of ["added", "removed", "changed"]) d[k].sort();
   const { file, bytes } = writeLayer(dataDir, layer);
+  // Change history (data/changes/<id>.json), turned into RSS feeds by the site build.
+  const history = recordChanges(dataDir, prev, layer, d, place);
+  if (history) console.log(`  ${id}: change history ${history === "first" ? "started" : "updated"} (data/changes/${id}.json)`);
   console.log(
     `${d.flagged ? "⚠" : "✓"} ${id}: ${Object.keys(layer.counties).length} counties, ${bytes} bytes → data/${file}` +
       ` (+${d.added.length} −${d.removed.length} ~${d.changed.length}${d.flagged ? `, ${(d.fraction * 100).toFixed(0)}% changed — needs review` : ""})`

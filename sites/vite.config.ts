@@ -55,6 +55,8 @@ function sitePlugin(): Plugin {
         `<meta name="twitter:card" content="${ogImage ? "summary_large_image" : "summary"}" />`,
         ogImage && `<meta name="twitter:image" content="${esc(ogImage)}" />`,
         icon,
+        // RSS change feeds (scripts/lib/feeds.mjs, written by scripts/county-pages.mjs).
+        `<link rel="alternate" type="application/rss+xml" title="${esc(site.name)} updates" href="${esc(base ? `${base}/feeds/all.xml` : "/feeds/all.xml")}" />`,
         `<style>:root{--wm-primary:${esc(color)};--wm-accent:${esc(color)}}</style>`,
       ]
         .filter(Boolean)

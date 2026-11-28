@@ -48,6 +48,30 @@ requests"** → Save. You can also run a refresh by hand: **Actions → Refresh 
 
 Scheduled runs only start once this code is on the default branch (`main`).
 
+## Updates and alerts (RSS + in-app notice)
+
+People can follow changes without accounts, email or any server:
+
+- **RSS feeds.** Every pipeline run that changes a layer adds an entry (counties added, removed or
+  changed, with before → after labels; asOf-only refreshes too) to `data/changes/<id>.json`
+  (newest first, at most 50 entries, 300 counties each). The site build turns these into static
+  RSS 2.0 files (`scripts/lib/feeds.mjs`): `/feeds/all.xml` (every layer the site shows),
+  `/feeds/<id>.xml` and `/feeds/<id>/<st>.xml` (one state; lowercase, 50 states + DC). The map's
+  legend has a **Follow updates** link for the active layer, each county page has **Follow
+  changes** per layer, and the page head advertises `/feeds/all.xml`. Anyone can paste a feed
+  link into a feed reader, or into a free RSS-to-email digest app to get emails. Feeds need the
+  site's `url` (or `SITE_URL`) for absolute links; without it they use relative links and the
+  build warns.
+- **"Changes since your last visit".** Saved pins (on the device only) remember their county's
+  status on each layer. On the next visit the app loads those layers' static files, compares, and
+  shows a dismissible notice listing what changed; tapping a line opens the pin, dismissing
+  marks it as seen. A layer that fails to load never counts as a change.
+
+**Why no email alerts:** sending email needs a server or a paid email service, a list of
+addresses (personal data) and sign-up/unsubscribe handling, all of which break the zero-cost,
+no-accounts rule. Feeds are static files, so they cost nothing at any traffic, and people who
+want email can use a feed-to-email app of their choice.
+
 ## Sites
 
 Every site is built from the same code and data; a site is just a config file.
@@ -204,6 +228,8 @@ previews, from the same layer data (`scripts/county-pages.mjs`, run by `scripts/
 - `robots.txt`, and `sitemap.xml` plus canonical / `og:url` links once the site's public address is
   known: set `url: "https://<project>.pages.dev"` in `site.config.ts` (or the `SITE_URL`
   environment variable in the Pages project). Without it the build prints a note and skips them.
+
+RSS change feeds are written here too (see "Updates and alerts"; about 52 files per layer).
 
 About 6,500 files per site, well under Cloudflare Pages' 20,000-file limit (the build warns
 above 15,000). County pages are cached for an hour and images for a day (`_headers`).

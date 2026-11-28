@@ -154,6 +154,13 @@ owner**.
   as the panel. Never change an existing slug (URLs are indexed). Site configs load via
   `scripts/lib/load-ts.mjs` (also used by `sites/vite.config.ts`). Keep each `dist` under 15,000
   files (Pages limit 20,000; `site.mjs` warns). `OG_IMAGES=0` skips images.
+- **Updates = RSS + in-app notice, never email.** `pipeline/run.mjs` appends to
+  `data/changes/<id>.json` (`pipeline/lib/changes.mjs`: only real changes or a new asOf, same asOf
+  replaces, ≤50 entries, ≤300 items, deterministic). The site build writes static RSS 2.0 from it
+  (`scripts/lib/feeds.mjs`: `/feeds/all.xml`, `/feeds/<id>.xml`, `/feeds/<id>/<st>.xml`; guid
+  `<id>-<asOf>[-<st>]`, pubDate = asOf noon UTC); changes JSON is not shipped to visitors. Saved
+  pins store `fips`, `county` and a `snap` `{layerId: code|null}`; `find/pinChanges.ts` compares
+  (unloaded/missing layers are never a change) and the lazy `PinChangesNotice` shows the notice.
 - **Region rules from the prototype are pipeline code that outputs FIPS lists, not runtime logic.**
 - **Data refreshes open a PR** for human review; nothing publishes data directly.
   `.github/workflows/refresh.yml` (screwworm daily, drought Thursdays) runs `pipeline/fetch.mjs`

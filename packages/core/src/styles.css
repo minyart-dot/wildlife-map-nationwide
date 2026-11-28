@@ -148,6 +148,13 @@ body {
 .wm-legend-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 0.88rem; }
 .wm-legend-list li { display: flex; align-items: center; gap: 8px; }
 .wm-legend-note { margin: 10px 0 0; font-size: 0.8rem; color: var(--wm-muted); }
+.wm-legend-feed { margin: 10px 0 0; font-size: 0.82rem; }
+.wm-legend-feed a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--wm-fg); font-weight: 600;
+  text-decoration: underline; text-underline-offset: 2px;
+}
+.wm-legend-feed a:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; border-radius: 2px; }
+.wm-legend-feed-help { display: block; color: var(--wm-muted); font-size: 0.78rem; }
 .wm-stale {
   margin: 8px 0 0; padding: 6px 10px; border-radius: 8px; font-size: 0.82rem;
   background: #fff4d6; color: #5c4300;
@@ -261,3 +268,16 @@ body {
 .wm-locate-btn:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
 .wm-locate-btn:disabled { opacity: 0.6; cursor: progress; }
 .wm-locate-btn svg { width: 22px; height: 22px; }
+
+/* "Changes since your last visit" (saved pins), over the top of the map. */
+.wm-changes {
+  position: absolute; z-index: 3; top: 8px; left: 56px; right: 8px; max-width: 480px; max-height: 50%; overflow-y: auto;
+  background: var(--wm-panel); color: var(--wm-fg); border: 2px solid var(--wm-accent); border-radius: 12px;
+  box-shadow: var(--wm-shadow); padding: 6px 4px 8px 12px;
+}
+.wm-changes-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.wm-changes-title { margin: 0; font-size: 0.95rem; }
+.wm-changes-close { border: 0; background: none; color: var(--wm-fg); min-width: 44px; display: grid; place-items: center; cursor: pointer; }
+.wm-changes-list { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 2px; }
+.wm-changes-item { text-align: left; padding: 6px 4px; color: var(--wm-fg); line-height: 1.35; }
+.wm-changes-foot { margin: 2px 0 0; font-size: 0.8rem; color: var(--wm-muted); }

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import { LAYERS, linksFor } from "@wildlife/layers";
 import type { CountyProps, SiteConfig } from "./types";
 import { MapView, type MapHandle } from "./MapView";
@@ -11,9 +11,13 @@ import { LayerPicker } from "./layers/LayerPicker";
 import { FindPanel } from "./find/FindPanel";
 import { bboxOf, countyFromRow, loadGeoIndex } from "./find/geoData";
 import type { SearchResult } from "./find/search";
-import { loadPins, removePin, samePlace, savePin, type SavedPin } from "./find/pins";
+import { loadPins, removePin, samePlace, savePin, updatePins, type SavedPin } from "./find/pins";
+import { nextSnapshot, snapshotFor } from "./find/pinChanges";
 import { buildUrl, readUrl, shareLink, writeUrl } from "./find/url";
 import { SearchIcon, LocateIcon } from "./icons";
+
+// "Changes since your last visit" for saved pins: its own small chunk, loaded only when needed.
+const PinChangesNotice = lazy(() => import("./find/PinChangesNotice"));
 
 function useColorScheme(): ColorScheme {
   const query = "(prefers-color-scheme: dark)";
@@ -90,6 +94,8 @@ export function App({ site }: { site: SiteConfig }) {
   const [findMsg, setFindMsg] = useState<string | null>(null);
   const [panelMsg, setPanelMsg] = useState<string | null>(null);
   const [pins, setPins] = useState<SavedPin[]>(() => loadPins());
+  // Check saved pins for changes once per load, only if one has a county snapshot to compare.
+  const [checkPins] = useState(() => pins.some((p) => p.fips && p.snap && Object.keys(p.snap).length > 0));
   const panelOpen = Boolean(county || pin);
   const pinRef = useRef(pin);
   pinRef.current = pin;
@@ -238,12 +244,27 @@ export function App({ site }: { site: SiteConfig }) {
   const onSavePin = useCallback(() => {
     if (!pin) return;
     const label = pin.label && pin.label !== "Your location" ? pin.label : county ? `Pin in ${county.full}, ${county.st}` : "Dropped pin";
-    const next = savePin(pin.lat, pin.lon, label);
+    // Remember the county's status on each loaded layer, for "changes since your last visit".
+    const extra = county ? { fips: county.fips, county: `${county.full}, ${county.st}`, snap: snapshotFor(county.fips, layerIds, data) } : {};
+    const next = savePin(pin.lat, pin.lon, label, extra);
     if (next) {
       setPins(next);
       setPanelMsg("Saved on this device.");
     } else setPanelMsg("This browser won't let the site save pins (private mode or blocked storage).");
-  }, [pin, county]);
+  }, [pin, county, layerIds, data]);
+
+  // A saved pin that is open with its county known: record the county (pins saved before this
+  // existed) and fill in layers its snapshot lacks, silently. Changes are only announced by the
+  // notice, which keeps them until the user dismisses it.
+  useEffect(() => {
+    if (!pin || !county) return;
+    const saved = pins.find((p) => samePlace(p, pin));
+    if (!saved || (saved.fips && saved.fips !== county.fips)) return;
+    const snap = nextSnapshot(saved.snap, county.fips, layerIds, data, false);
+    if (!snap && saved.fips) return;
+    const next = updatePins({ [saved.id]: { fips: county.fips, county: `${county.full}, ${county.st}`, snap: snap ?? saved.snap } });
+    if (next) setPins(next);
+  }, [pin, county, pins, layerIds, data]);
 
   const urlState = useMemo(
     () => ({ layer: activeId ?? undefined, lat: pin?.lat, lon: pin?.lon, label: pin?.label === "Your location" ? undefined : pin?.label, county: county?.fips }),
@@ -294,7 +315,7 @@ export function App({ site }: { site: SiteConfig }) {
   }, [findOpen, legendOpen, dropMode]);
 
   const active = activeId ? data[activeId] ?? null : null;
-  const legend = active ? <Legend layer={active} config={LAYERS[active.id]} scheme={scheme} /> : null;
+  const legend = active ? <Legend layer={active} config={LAYERS[active.id]} scheme={scheme} feedHref={`feeds/${active.id}.xml`} /> : null;
   const picker = (variant: "select" | "list") =>
     manifest && published.length > 0 ? (
       <LayerPicker ids={published} manifest={manifest} activeId={activeId} onChange={setActiveId} variant={variant} />
@@ -400,6 +421,20 @@ export function App({ site }: { site: SiteConfig }) {
             <div id="wm-legend-pop" ref={legendPopRef} tabIndex={-1} className="wm-legend-pop" hidden={!legendOpen}>
               {legendOpen && legend}
             </div>
+          )}
+          {checkPins && manifest && (
+            <Suspense fallback={null}>
+              <PinChangesNotice
+                manifest={manifest}
+                layerIds={layerIds}
+                onPinsChange={setPins}
+                onOpenPin={(p) => {
+                  setFindOpen(false);
+                  setLegendOpen(false);
+                  placePin(p.lon, p.lat, p.label);
+                }}
+              />
+            </Suspense>
           )}
           {!basemapOk && (
             <div className="wm-banner" role="status">

@@ -18,6 +18,9 @@ export const formatDate = contract.formatDate;
 const CONFIDENCE_LABEL = contract.CONFIDENCE_LABEL;
 const isStale = contract.isStale;
 
+/** Help text next to every "Follow updates" feed link (app, county pages, feeds). */
+export const FEED_HELP = "Paste this link into any feed reader or email-digest app (many are free) to be notified when this layer changes.";
+
 /** Escape text for HTML element content and quoted attribute values. */
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -221,6 +224,7 @@ ${credit}<p>Compiled data licensed <a href="https://creativecommons.org/licenses
  * @param {string} [o.baseUrl]
  * @param {boolean} [o.ogImages]
  * @param {Date} [o.now]  for the "may be out of date" check
+ * @param {Set<string>} [o.feedIds]  layers with an RSS feed (/feeds/<id>/<st>.xml): adds a "Follow changes" line
  */
 /**
  * "Licences in <state>" section from packages/layers/src/state-licenses.json (one state entry).
@@ -249,7 +253,7 @@ export function renderLicenses(lic, stateName) {
   ].join("\n");
 }
 
-export function renderCountyPage({ site, county, layers, links, slug, mapLayer, baseUrl, ogImages = true, now = new Date(), licenses = null }) {
+export function renderCountyPage({ site, county, layers, links, slug, mapLayer, baseUrl, ogImages = true, now = new Date(), licenses = null, feedIds = new Set() }) {
   const st = county.st.toLowerCase();
   const where = `${county.full}, ${county.state}`;
   const title = `${topicList(layers.map((l) => l.data.title))} in ${where} | ${site.name}`;
@@ -279,6 +283,11 @@ export function renderCountyPage({ site, county, layers, links, slug, mapLayer, 
     }
     if (l.legendNote) parts.push(`<p class="note">${esc(l.legendNote)}</p>`);
     if (isStale(d.asOf, d.refresh, now)) parts.push(`<p class="warn">This layer may be out of date: it is refreshed ${esc(d.refresh)} and was last updated ${esc(formatDate(d.asOf))}.</p>`);
+    if (feedIds.has(l.id)) {
+      parts.push(
+        `<p class="meta"><a href="${esc(`../../../feeds/${l.id}/${st}.xml`)}" type="application/rss+xml" title="${esc(FEED_HELP)}">Follow changes in ${esc(county.state)}</a> (RSS feed)</p>`
+      );
+    }
     parts.push(`</li>`);
     return parts.join("\n");
   });
@@ -304,6 +313,7 @@ export function renderCountyPage({ site, county, layers, links, slug, mapLayer, 
     `<p><a class="cta" href="${esc(mapHref(3, mapLayer, county.fips))}">Open this county on the map</a></p>`,
     `<section aria-labelledby="h-layers"><h2 id="h-layers">Status by layer</h2>`,
     rows.length ? `<ul class="layers">\n${rows.join("\n")}\n</ul>` : `<p>No data layers are published for this site yet.</p>`,
+    layers.some((l) => feedIds.has(l.id)) ? `<p class="meta">"Follow changes" links are RSS feeds. ${esc(FEED_HELP)}</p>` : "",
     `</section>`,
     renderLicenses(licenses, county.state),
     linkItems.length ? `<section aria-labelledby="h-links"><h2 id="h-links">Links</h2>\n<ul class="links">${linkItems.join("\n")}</ul>\n</section>` : "",

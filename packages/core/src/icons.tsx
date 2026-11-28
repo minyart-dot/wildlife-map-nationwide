@@ -76,3 +76,10 @@ export const PrintIcon = (p: SVGProps<SVGSVGElement>) => (
     <path d="M7 14h10v7H7z" />
   </svg>
 );
+
+export const RssIcon = (p: SVGProps<SVGSVGElement>) => (
+  <svg {...base} {...p}>
+    <path d="M5 11a8 8 0 0 1 8 8M5 4a15 15 0 0 1 15 15" />
+    <circle cx="6" cy="18" r="1.5" fill="currentColor" />
+  </svg>
+);
