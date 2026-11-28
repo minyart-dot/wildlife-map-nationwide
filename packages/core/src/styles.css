@@ -250,3 +250,14 @@ body {
 .wm-mobilebar .wm-textbtn { padding: 0 12px; }
 
 @media (prefers-reduced-motion: reduce) { .wm-panel { animation: none; } }
+
+/* One-tap "show my location", under the zoom buttons. */
+.wm-locate-btn {
+  position: absolute; z-index: 2; top: 80px; left: 10px; width: 40px; height: 40px;
+  display: grid; place-items: center; padding: 0; border-radius: 8px; cursor: pointer;
+  background: var(--wm-panel); color: var(--wm-fg); border: 0; box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+.wm-locate-btn:hover { background: var(--wm-bg-soft, var(--wm-panel)); }
+.wm-locate-btn:focus-visible { outline: 3px solid var(--wm-accent); outline-offset: 2px; }
+.wm-locate-btn:disabled { opacity: 0.6; cursor: progress; }
+.wm-locate-btn svg { width: 22px; height: 22px; }

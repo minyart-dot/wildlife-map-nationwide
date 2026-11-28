@@ -13,7 +13,7 @@ import { bboxOf, countyFromRow, loadGeoIndex } from "./find/geoData";
 import type { SearchResult } from "./find/search";
 import { loadPins, removePin, samePlace, savePin, type SavedPin } from "./find/pins";
 import { buildUrl, readUrl, shareLink, writeUrl } from "./find/url";
-import { SearchIcon } from "./icons";
+import { SearchIcon, LocateIcon } from "./icons";
 
 function useColorScheme(): ColorScheme {
   const query = "(prefers-color-scheme: dark)";
@@ -215,6 +215,7 @@ export function App({ site }: { site: SiteConfig }) {
       },
       (err) => {
         setLocating(false);
+        setFindOpen(true); // the message lives in Find; open it on phones (map button)
         setFindMsg(
           err.code === err.PERMISSION_DENIED
             ? "Location is turned off for this site. Allow it in your browser settings, or search instead."
@@ -381,6 +382,16 @@ export function App({ site }: { site: SiteConfig }) {
             dropMode={dropMode}
             onDropPin={onDropPin}
           />
+          <button
+            type="button"
+            className="wm-locate-btn"
+            onClick={onLocate}
+            disabled={locating}
+            aria-label={locating ? "Finding your location" : "Show my location"}
+            title="Show my location"
+          >
+            <LocateIcon />
+          </button>
           {/* Stays mounted while hidden so the chosen state and search text survive closing it. */}
           <div id="wm-find-pop" ref={findPopRef} tabIndex={-1} className="wm-legend-pop wm-find-pop" hidden={!findOpen}>
             {find}
